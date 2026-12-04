@@ -1,0 +1,16 @@
+model: efficientnetb0
+run_name: efficientnet_b0_288_fold1
+seed: 42
+img_size: 288
+batch_size: 16
+epochs: 8
+patience: 3
+num_classes: 4
+learning_rate: 5.0e-05
+dropout: 0.3
+augmentation: true
+split: data/splits/split_fold_1.csv
+output_dir: experiments/runs
+class_weights: true
+label_smoothing: 0.1
+init_checkpoint: experiments/runs/efficientnet_b0_fold1_cwls/best.pt

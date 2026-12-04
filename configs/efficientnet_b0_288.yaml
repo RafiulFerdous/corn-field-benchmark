@@ -1,0 +1,15 @@
+model: efficientnetb0
+run_name: efficientnet_b0_288
+seed: 42
+img_size: 288
+batch_size: 16          # 288 px at batch 32 would exceed 4 GB VRAM
+epochs: 8               # short fine-tune, warm-started from the 224 px cwls model
+patience: 3
+num_classes: 4
+learning_rate: 0.00005
+dropout: 0.3
+augmentation: true
+split: data/splits/split_fold_0.csv
+output_dir: experiments/runs
+class_weights: true
+label_smoothing: 0.1

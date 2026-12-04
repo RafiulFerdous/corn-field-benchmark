@@ -1,0 +1,11 @@
+{
+  "dataset_url": "https://data.mendeley.com/datasets/vy629dngm8/1",
+  "doi": "10.17632/vy629dngm8.1",
+  "license": "CC BY 4.0",
+  "citation": "Ahmad, M. H. (2025). Seasonal Corn Leaf Disease Dataset: A Multi-Year Collection for Robust Analysis. Mendeley Data, V1.",
+  "site": "Gurudaspur, Natore, Rajshahi, Bangladesh",
+  "zip_member_root": "Final corn dataset",
+  "cache_long_side": 1024,
+  "cache_jpeg_quality": 95,
+  "note": "Original field images only; the archive contains no augmented copies."
+}

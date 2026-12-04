@@ -1,0 +1,56 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Local scratch / secrets
+text.text
+*.tmp
+*.log
+nul
+.env
+.env.*
+*.local
+
+# Large figure artifacts (regeneratable; contain raw dataset image grids)
+docs/figures/error_audit_*.png
+docs/figures/*_samples.png
+docs/figures/fig_example_images.png
+
+# Personal application materials (contains grades, contact info, private drafts)
+application/
+
+# Large local data (regenerate via src/download_*.py / src/build_*.py)
+data/raw/
+data/external/*/raw/
+data/external/*/cache/
+data/external/*/images/
+data/external/*/download_progress.jsonl
+
+# Model weights, predictions, and exported models
+experiments/runs/
+experiments/probs/
+experiments/adaptation/
+experiments/**/cache*/
+experiments/stage_a_probs.log
+*.pth
+*.pt
+*.onnx
+*.tflite
+*.zip
+
+# Caches / test artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/

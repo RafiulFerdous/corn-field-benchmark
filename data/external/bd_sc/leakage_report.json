@@ -1,0 +1,5889 @@
+{
+  "thresholds": {
+    "phash_hamming": 10
+  },
+  "references": {
+    "internal": {
+      "reference": "internal_4188",
+      "reference_images": 4188,
+      "exact_sha256_matches": [],
+      "perceptual_matches": [
+        {
+          "bd_file_id": "1e63fd5fc79b",
+          "bd_class": "common_rust",
+          "reference_file_id": "5812b699d12c",
+          "reference_class": "common_rust",
+          "hamming": 10
+        }
+      ],
+      "summary": {
+        "exact_matches": 0,
+        "perceptual_matches": 1,
+        "bd_images_with_perceptual_match": 1
+      }
+    },
+    "cds": {
+      "reference": "cds_1571",
+      "reference_images": 1571,
+      "exact_sha256_matches": [],
+      "perceptual_matches": [],
+      "summary": {
+        "exact_matches": 0,
+        "perceptual_matches": 0,
+        "bd_images_with_perceptual_match": 0
+      }
+    }
+  },
+  "within_bd_duplicates": {
+    "threshold": 10,
+    "pairs": [
+      {
+        "a": "2dc7de9beb6e",
+        "b": "64d4bc4be4c2",
+        "hamming": 0
+      },
+      {
+        "a": "62217e72c193",
+        "b": "171e46581fd8",
+        "hamming": 5
+      },
+      {
+        "a": "f3a334dd62f5",
+        "b": "b529744af7f1",
+        "hamming": 10
+      },
+      {
+        "a": "a6df7d531f63",
+        "b": "1e414f05a464",
+        "hamming": 5
+      },
+      {
+        "a": "fe67ca296175",
+        "b": "6e9bb2a73667",
+        "hamming": 0
+      },
+      {
+        "a": "5cf58d05801a",
+        "b": "d9a30d5af021",
+        "hamming": 0
+      },
+      {
+        "a": "9e98e25264b1",
+        "b": "c9d6dd3501bb",
+        "hamming": 0
+      },
+      {
+        "a": "304c5e968c57",
+        "b": "d602e42b2355",
+        "hamming": 0
+      },
+      {
+        "a": "a13c249de77e",
+        "b": "8a31321ec133",
+        "hamming": 0
+      },
+      {
+        "a": "99733ba528b7",
+        "b": "3ef8361f8677",
+        "hamming": 0
+      },
+      {
+        "a": "aa2cc9d549eb",
+        "b": "6cbfe750a854",
+        "hamming": 0
+      },
+      {
+        "a": "0db2a3a5bbc7",
+        "b": "6e438a0ba442",
+        "hamming": 0
+      },
+      {
+        "a": "65bece8b0782",
+        "b": "402be762b051",
+        "hamming": 0
+      },
+      {
+        "a": "883c6a34604c",
+        "b": "5dfff4ebf344",
+        "hamming": 0
+      },
+      {
+        "a": "198b9ff1512b",
+        "b": "f1ca36aa59ba",
+        "hamming": 0
+      },
+      {
+        "a": "4c8442b96ae6",
+        "b": "8b1114ff7973",
+        "hamming": 0
+      },
+      {
+        "a": "cecee6a4a85a",
+        "b": "fbe3208242b6",
+        "hamming": 0
+      },
+      {
+        "a": "662d2f664935",
+        "b": "2264ee87692e",
+        "hamming": 0
+      },
+      {
+        "a": "f88a614bd5e9",
+        "b": "ac0e46af9322",
+        "hamming": 0
+      },
+      {
+        "a": "0b3451e6d952",
+        "b": "90ee9e6e93e8",
+        "hamming": 0
+      },
+      {
+        "a": "557f669b63a2",
+        "b": "3a472d5f9695",
+        "hamming": 0
+      },
+      {
+        "a": "a628c749f311",
+        "b": "665092589c8b",
+        "hamming": 0
+      },
+      {
+        "a": "98b81fa332e6",
+        "b": "c9fe93b6464f",
+        "hamming": 0
+      },
+      {
+        "a": "417cd2546ac0",
+        "b": "a59e40c27143",
+        "hamming": 0
+      },
+      {
+        "a": "a0a8322b245a",
+        "b": "18528a6680b4",
+        "hamming": 0
+      },
+      {
+        "a": "35b3c4b4abfe",
+        "b": "9b6135473967",
+        "hamming": 0
+      },
+      {
+        "a": "1509cadd79a9",
+        "b": "34e381cb38f7",
+        "hamming": 0
+      },
+      {
+        "a": "890afebb6b0b",
+        "b": "490977de4d26",
+        "hamming": 0
+      },
+      {
+        "a": "b45c90f49364",
+        "b": "10d36b8af680",
+        "hamming": 0
+      },
+      {
+        "a": "d1d77aefcbbc",
+        "b": "c8e5b3d8a8bd",
+        "hamming": 0
+      },
+      {
+        "a": "b940f9a9b9a1",
+        "b": "10de37880210",
+        "hamming": 0
+      },
+      {
+        "a": "829727580dbe",
+        "b": "328ee6cbfe62",
+        "hamming": 0
+      },
+      {
+        "a": "33e2241f6cef",
+        "b": "7b08cf59bff2",
+        "hamming": 0
+      },
+      {
+        "a": "91c949172be4",
+        "b": "dcebe67e5e3d",
+        "hamming": 0
+      },
+      {
+        "a": "e3cb60a8104d",
+        "b": "122b87220663",
+        "hamming": 0
+      },
+      {
+        "a": "5ef8484988a1",
+        "b": "2aff7395218f",
+        "hamming": 0
+      },
+      {
+        "a": "adb64cc25a7f",
+        "b": "930d8f2aa7b7",
+        "hamming": 0
+      },
+      {
+        "a": "0c8acbd343c8",
+        "b": "54db060bb6d9",
+        "hamming": 0
+      },
+      {
+        "a": "ecf3108c8d11",
+        "b": "b228c4eb25c4",
+        "hamming": 0
+      },
+      {
+        "a": "17fb1d54a069",
+        "b": "6a2915d4975f",
+        "hamming": 0
+      },
+      {
+        "a": "5d00b0d377d1",
+        "b": "e3dac6bda38d",
+        "hamming": 0
+      },
+      {
+        "a": "420cbb54f275",
+        "b": "c5bb08f8eebf",
+        "hamming": 0
+      },
+      {
+        "a": "72406ca45b43",
+        "b": "6f29b2be7b44",
+        "hamming": 0
+      },
+      {
+        "a": "3cb976ad7847",
+        "b": "ba8687032c54",
+        "hamming": 0
+      },
+      {
+        "a": "6e261691402f",
+        "b": "392859c40414",
+        "hamming": 0
+      },
+      {
+        "a": "16d669660140",
+        "b": "9fb60bc97046",
+        "hamming": 0
+      },
+      {
+        "a": "c57fc526f34f",
+        "b": "673be778f565",
+        "hamming": 0
+      },
+      {
+        "a": "1bc414f4d9f0",
+        "b": "e1c1cfcc0f62",
+        "hamming": 0
+      },
+      {
+        "a": "75967009d687",
+        "b": "c66d36289aa2",
+        "hamming": 0
+      },
+      {
+        "a": "dec1fc8e1bb2",
+        "b": "5e5dfb0004bd",
+        "hamming": 0
+      },
+      {
+        "a": "0367e0819fe1",
+        "b": "da94adeaebf7",
+        "hamming": 0
+      },
+      {
+        "a": "f135159254e2",
+        "b": "ac40f10c7586",
+        "hamming": 0
+      },
+      {
+        "a": "ee2475e74a8b",
+        "b": "e4d77113a3f7",
+        "hamming": 0
+      },
+      {
+        "a": "29c9ab1f1a01",
+        "b": "fc1aececc5fa",
+        "hamming": 0
+      },
+      {
+        "a": "9d2a27cd1f9d",
+        "b": "0b7cafa168f5",
+        "hamming": 0
+      },
+      {
+        "a": "22fe8ea723e5",
+        "b": "713b623f7576",
+        "hamming": 0
+      },
+      {
+        "a": "fa546c76a332",
+        "b": "bfb841acdf34",
+        "hamming": 0
+      },
+      {
+        "a": "b32fdc795c9c",
+        "b": "c8109887260e",
+        "hamming": 0
+      },
+      {
+        "a": "eb9f34941089",
+        "b": "d96b47b714c9",
+        "hamming": 0
+      },
+      {
+        "a": "e2d318b6e57c",
+        "b": "a7cd194d10ea",
+        "hamming": 0
+      },
+      {
+        "a": "67be1395c573",
+        "b": "6dd0a6ffa825",
+        "hamming": 0
+      },
+      {
+        "a": "50a18fae0724",
+        "b": "4dc4654056e6",
+        "hamming": 0
+      },
+      {
+        "a": "ee8f732a83f3",
+        "b": "96b736ab760b",
+        "hamming": 0
+      },
+      {
+        "a": "0f7aa8b8e273",
+        "b": "fac81376d9bb",
+        "hamming": 0
+      },
+      {
+        "a": "6af2f07b802d",
+        "b": "6cec95fa0d87",
+        "hamming": 0
+      },
+      {
+        "a": "fc769ba188f5",
+        "b": "a2a871589ca8",
+        "hamming": 0
+      },
+      {
+        "a": "71981d0756e1",
+        "b": "0e9e8847b5d3",
+        "hamming": 0
+      },
+      {
+        "a": "92744f7739b0",
+        "b": "9edfd65a9ea4",
+        "hamming": 0
+      },
+      {
+        "a": "8a87a50c3b85",
+        "b": "c5c43072d8f5",
+        "hamming": 0
+      },
+      {
+        "a": "c2b2d508f925",
+        "b": "bafd80c965d4",
+        "hamming": 0
+      },
+      {
+        "a": "73ec5de07f8e",
+        "b": "d3db6c5b89a2",
+        "hamming": 0
+      },
+      {
+        "a": "5045400fe6bd",
+        "b": "3493c6025bf2",
+        "hamming": 0
+      },
+      {
+        "a": "9db6e30ff9de",
+        "b": "7b1f4341a979",
+        "hamming": 0
+      },
+      {
+        "a": "b1e424fb03fc",
+        "b": "608010515b20",
+        "hamming": 0
+      },
+      {
+        "a": "168ec270f3fe",
+        "b": "86c0a823acdf",
+        "hamming": 0
+      },
+      {
+        "a": "842a9660b426",
+        "b": "04bcb083b035",
+        "hamming": 0
+      },
+      {
+        "a": "ccbfa3c2fd4b",
+        "b": "5e0be713583f",
+        "hamming": 0
+      },
+      {
+        "a": "1d7485454ae1",
+        "b": "3536dec520e7",
+        "hamming": 0
+      },
+      {
+        "a": "765fda6ad5d7",
+        "b": "639f02e495b2",
+        "hamming": 0
+      },
+      {
+        "a": "95a64993226d",
+        "b": "74067a523d74",
+        "hamming": 0
+      },
+      {
+        "a": "116a5fb75d97",
+        "b": "9d20ebc31ad9",
+        "hamming": 0
+      },
+      {
+        "a": "1fb10bbe47c0",
+        "b": "5d50556e5b29",
+        "hamming": 0
+      },
+      {
+        "a": "aefb91a58a03",
+        "b": "cb9d42a67eb9",
+        "hamming": 0
+      },
+      {
+        "a": "c3b85a71ec9d",
+        "b": "a73ee4869aea",
+        "hamming": 0
+      },
+      {
+        "a": "fd963af96773",
+        "b": "275604fbd37f",
+        "hamming": 0
+      },
+      {
+        "a": "ec89d1e9f13c",
+        "b": "c7a51d7f77d9",
+        "hamming": 0
+      },
+      {
+        "a": "d51853ecead1",
+        "b": "2ec841712f57",
+        "hamming": 0
+      },
+      {
+        "a": "9f7fcb54fb2c",
+        "b": "ebecce7f3ff0",
+        "hamming": 0
+      },
+      {
+        "a": "5bbf3fcb0889",
+        "b": "2347832b38e5",
+        "hamming": 0
+      },
+      {
+        "a": "3bd8cda9deb9",
+        "b": "27f73b4a74dd",
+        "hamming": 0
+      },
+      {
+        "a": "c3d3d6536597",
+        "b": "0df140ccb05e",
+        "hamming": 0
+      },
+      {
+        "a": "ad999b0c3eec",
+        "b": "46afdb142fc0",
+        "hamming": 0
+      },
+      {
+        "a": "f7c0a9f875b5",
+        "b": "5e558ff6f91e",
+        "hamming": 0
+      },
+      {
+        "a": "8f63da9b542e",
+        "b": "08ab42137eab",
+        "hamming": 0
+      },
+      {
+        "a": "86ccadba7498",
+        "b": "88bf1d7b0580",
+        "hamming": 0
+      },
+      {
+        "a": "1118100f324d",
+        "b": "25ec03701803",
+        "hamming": 0
+      },
+      {
+        "a": "4fdfcdd3057d",
+        "b": "8afd96aa7b54",
+        "hamming": 0
+      },
+      {
+        "a": "60caee765655",
+        "b": "2758dfda79bd",
+        "hamming": 0
+      },
+      {
+        "a": "c2aa565ff3f6",
+        "b": "cf88e604c6de",
+        "hamming": 0
+      },
+      {
+        "a": "2fdff775367b",
+        "b": "0ba1c10736b8",
+        "hamming": 0
+      },
+      {
+        "a": "e294e97eb233",
+        "b": "8453251b4554",
+        "hamming": 0
+      },
+      {
+        "a": "982bd96ac790",
+        "b": "0cb9da2859fd",
+        "hamming": 0
+      },
+      {
+        "a": "3ce5a737123d",
+        "b": "4204a47f55da",
+        "hamming": 0
+      },
+      {
+        "a": "739001df6b19",
+        "b": "351454532925",
+        "hamming": 0
+      },
+      {
+        "a": "4282df4555ab",
+        "b": "304b9087f914",
+        "hamming": 0
+      },
+      {
+        "a": "3920d244719e",
+        "b": "b65a8357e55a",
+        "hamming": 0
+      },
+      {
+        "a": "a67f87f0e3a9",
+        "b": "7f9c1c6eb319",
+        "hamming": 0
+      },
+      {
+        "a": "68a0f094447a",
+        "b": "684c6eba120f",
+        "hamming": 0
+      },
+      {
+        "a": "e861d8f6288e",
+        "b": "b30abd50d407",
+        "hamming": 0
+      },
+      {
+        "a": "dc3d9d453490",
+        "b": "4e38b67d5d2f",
+        "hamming": 0
+      },
+      {
+        "a": "71b04e333e14",
+        "b": "32453a259041",
+        "hamming": 0
+      },
+      {
+        "a": "a3c81ec68bfc",
+        "b": "f6a50e399096",
+        "hamming": 0
+      },
+      {
+        "a": "6c978a46aac1",
+        "b": "9065b7bcc2be",
+        "hamming": 0
+      },
+      {
+        "a": "e45d323425f9",
+        "b": "2937cb48e82a",
+        "hamming": 0
+      },
+      {
+        "a": "5ef3e3918934",
+        "b": "e37f5b21b74e",
+        "hamming": 0
+      },
+      {
+        "a": "68d7f7fe78b0",
+        "b": "0a90f222433e",
+        "hamming": 0
+      },
+      {
+        "a": "36687e207dc5",
+        "b": "676d1ef96784",
+        "hamming": 0
+      },
+      {
+        "a": "10b79b5e6812",
+        "b": "7383939b6d27",
+        "hamming": 0
+      },
+      {
+        "a": "ad40d080733e",
+        "b": "bef7541ce4cc",
+        "hamming": 0
+      },
+      {
+        "a": "5a4b0d7584b8",
+        "b": "49604e25a0ff",
+        "hamming": 0
+      },
+      {
+        "a": "ec2d5d883a48",
+        "b": "52dff454ba3a",
+        "hamming": 0
+      },
+      {
+        "a": "e6a4e7e91d3d",
+        "b": "c08edebf6620",
+        "hamming": 0
+      },
+      {
+        "a": "a96f2c3c86cd",
+        "b": "f54046d03c4c",
+        "hamming": 0
+      },
+      {
+        "a": "20daefcba356",
+        "b": "0d611ffa8e3d",
+        "hamming": 0
+      },
+      {
+        "a": "e16663f0e70e",
+        "b": "d0a2a992966c",
+        "hamming": 0
+      },
+      {
+        "a": "becb9ea1854b",
+        "b": "f4bbe80fa945",
+        "hamming": 0
+      },
+      {
+        "a": "f19780d91b22",
+        "b": "224a3e076577",
+        "hamming": 0
+      },
+      {
+        "a": "d5a29244a915",
+        "b": "e2f76804311d",
+        "hamming": 0
+      },
+      {
+        "a": "5b62865fe86a",
+        "b": "391285f04f1a",
+        "hamming": 0
+      },
+      {
+        "a": "a3d70b31378f",
+        "b": "fe294dc9b022",
+        "hamming": 0
+      },
+      {
+        "a": "a0166465f9ed",
+        "b": "91bd91b8bbd8",
+        "hamming": 0
+      },
+      {
+        "a": "1307c6a03956",
+        "b": "518155e5d352",
+        "hamming": 0
+      },
+      {
+        "a": "c9881473f037",
+        "b": "01d85046300b",
+        "hamming": 0
+      },
+      {
+        "a": "cc36a7e6aed7",
+        "b": "f2ab1f13533d",
+        "hamming": 0
+      },
+      {
+        "a": "953c9fda575e",
+        "b": "3f987548794b",
+        "hamming": 0
+      },
+      {
+        "a": "0d88d3820acf",
+        "b": "1620db796107",
+        "hamming": 0
+      },
+      {
+        "a": "c04c399dc402",
+        "b": "65a79ae9eb44",
+        "hamming": 0
+      },
+      {
+        "a": "196aa81de965",
+        "b": "ee8aa58b5042",
+        "hamming": 0
+      },
+      {
+        "a": "1dd362cf7d2d",
+        "b": "8104b1693f18",
+        "hamming": 0
+      },
+      {
+        "a": "68f9c44168fc",
+        "b": "a2d263afbfe7",
+        "hamming": 0
+      },
+      {
+        "a": "bc0510fca61a",
+        "b": "57db5b4ea9e6",
+        "hamming": 0
+      },
+      {
+        "a": "89a3f92583a1",
+        "b": "92c9c75bb211",
+        "hamming": 0
+      },
+      {
+        "a": "58424685f943",
+        "b": "b0214f3e685e",
+        "hamming": 0
+      },
+      {
+        "a": "c066b06492fa",
+        "b": "e16365a4dbc7",
+        "hamming": 0
+      },
+      {
+        "a": "62c2c5f51795",
+        "b": "7e9a1fd0f91c",
+        "hamming": 0
+      },
+      {
+        "a": "474d6142a661",
+        "b": "e42d2c8a7807",
+        "hamming": 0
+      },
+      {
+        "a": "3f80fbbea73c",
+        "b": "32cbc28ea973",
+        "hamming": 0
+      },
+      {
+        "a": "2a2c0d1d5d07",
+        "b": "69441f8b34f5",
+        "hamming": 0
+      },
+      {
+        "a": "97fc7469f745",
+        "b": "b8eef9087b0e",
+        "hamming": 0
+      },
+      {
+        "a": "616876f54d78",
+        "b": "9052c04c0708",
+        "hamming": 0
+      },
+      {
+        "a": "7eb9a23fea95",
+        "b": "05246ee38044",
+        "hamming": 0
+      },
+      {
+        "a": "4d6fc8c62565",
+        "b": "c6710ff94b93",
+        "hamming": 0
+      },
+      {
+        "a": "22df32e7d3db",
+        "b": "8da87b5042da",
+        "hamming": 0
+      },
+      {
+        "a": "85f21dadaf8c",
+        "b": "8932739b4d86",
+        "hamming": 0
+      },
+      {
+        "a": "85b16dfbcf55",
+        "b": "91dcc7a4b227",
+        "hamming": 0
+      },
+      {
+        "a": "d72da6ced9ff",
+        "b": "4ae2ccaec2c7",
+        "hamming": 0
+      },
+      {
+        "a": "c8db953ef233",
+        "b": "3c93d476fc78",
+        "hamming": 0
+      },
+      {
+        "a": "d46ba7e41b42",
+        "b": "5bbbaf784389",
+        "hamming": 0
+      },
+      {
+        "a": "04a470c99f63",
+        "b": "137d5e4e1688",
+        "hamming": 0
+      },
+      {
+        "a": "cc21d79ed425",
+        "b": "cb13e84b7d36",
+        "hamming": 0
+      },
+      {
+        "a": "c98310980fac",
+        "b": "03a37944184c",
+        "hamming": 0
+      },
+      {
+        "a": "31c4a402d952",
+        "b": "bfe8240bd641",
+        "hamming": 0
+      },
+      {
+        "a": "8f1953bb858c",
+        "b": "ce64c5242c4e",
+        "hamming": 0
+      },
+      {
+        "a": "31ddd1048172",
+        "b": "92e07e1194a7",
+        "hamming": 0
+      },
+      {
+        "a": "48be64579bbe",
+        "b": "b0713137745c",
+        "hamming": 0
+      },
+      {
+        "a": "dc2478ab70b2",
+        "b": "dd202ef3f5b1",
+        "hamming": 0
+      },
+      {
+        "a": "0533be69c859",
+        "b": "c3b41ff960d0",
+        "hamming": 0
+      },
+      {
+        "a": "a9073aec2fad",
+        "b": "844daf9fb650",
+        "hamming": 0
+      },
+      {
+        "a": "a8981a084808",
+        "b": "93e7a40b7159",
+        "hamming": 0
+      },
+      {
+        "a": "b0d2b5247e8e",
+        "b": "befb86b23404",
+        "hamming": 0
+      },
+      {
+        "a": "660ffcfe20a0",
+        "b": "532e97140f3a",
+        "hamming": 0
+      },
+      {
+        "a": "5190772d417f",
+        "b": "dc9023f13b0c",
+        "hamming": 0
+      },
+      {
+        "a": "a1e6527a2779",
+        "b": "19d4fa2f1721",
+        "hamming": 0
+      },
+      {
+        "a": "11594e580068",
+        "b": "48c13e08b058",
+        "hamming": 0
+      },
+      {
+        "a": "a1bb208863c2",
+        "b": "cd16b3bffe81",
+        "hamming": 0
+      },
+      {
+        "a": "927e79d88d92",
+        "b": "76dbc958d561",
+        "hamming": 0
+      },
+      {
+        "a": "7dc0df6a718f",
+        "b": "0f7d0389afe5",
+        "hamming": 0
+      },
+      {
+        "a": "8faffe79fd6a",
+        "b": "8f4c53dc2662",
+        "hamming": 0
+      },
+      {
+        "a": "af1c7b70e2a5",
+        "b": "5d14701d37f4",
+        "hamming": 0
+      },
+      {
+        "a": "0e02ad14175f",
+        "b": "1b56980cea0b",
+        "hamming": 0
+      },
+      {
+        "a": "ab120968edb2",
+        "b": "817ce73c534b",
+        "hamming": 0
+      },
+      {
+        "a": "92f025415de9",
+        "b": "f5abcabb27ac",
+        "hamming": 0
+      },
+      {
+        "a": "8ec6db8c29f7",
+        "b": "084f45acd9f1",
+        "hamming": 0
+      },
+      {
+        "a": "57cd7b1b8084",
+        "b": "9e43d8c2ac98",
+        "hamming": 0
+      },
+      {
+        "a": "b70ec74b9b92",
+        "b": "220521264d5b",
+        "hamming": 0
+      },
+      {
+        "a": "602c52b99ea6",
+        "b": "22a69e4ab77d",
+        "hamming": 0
+      },
+      {
+        "a": "f2e6220b2e80",
+        "b": "0e3412ea094d",
+        "hamming": 0
+      },
+      {
+        "a": "4919a719f8cd",
+        "b": "dbc665fc112e",
+        "hamming": 0
+      },
+      {
+        "a": "a29c9c640300",
+        "b": "c550b53e2135",
+        "hamming": 0
+      },
+      {
+        "a": "2b3213f002e0",
+        "b": "311c46410b9b",
+        "hamming": 0
+      },
+      {
+        "a": "53dde009a7af",
+        "b": "ac38a15dc9d4",
+        "hamming": 0
+      },
+      {
+        "a": "d8cd1cf8ae02",
+        "b": "4aa235b0f138",
+        "hamming": 0
+      },
+      {
+        "a": "d8d5ab5775e4",
+        "b": "1d96c4011b48",
+        "hamming": 0
+      },
+      {
+        "a": "cb25800ae345",
+        "b": "a2743eff0d75",
+        "hamming": 0
+      },
+      {
+        "a": "31528bd90159",
+        "b": "858d73431c37",
+        "hamming": 0
+      },
+      {
+        "a": "40f7935499ca",
+        "b": "4ba2d2c04208",
+        "hamming": 0
+      },
+      {
+        "a": "d91d8ccdcf9a",
+        "b": "87fb32b80c08",
+        "hamming": 0
+      },
+      {
+        "a": "bb13a9c4b19f",
+        "b": "3ac0288cb509",
+        "hamming": 0
+      },
+      {
+        "a": "964fcb72f257",
+        "b": "634bbd63960b",
+        "hamming": 0
+      },
+      {
+        "a": "7a5886c39448",
+        "b": "b93bd87aeb63",
+        "hamming": 0
+      },
+      {
+        "a": "45bf9a9ab88a",
+        "b": "cca49733bb8e",
+        "hamming": 0
+      },
+      {
+        "a": "8cef878e400f",
+        "b": "921e153804a4",
+        "hamming": 0
+      },
+      {
+        "a": "575c8fce0e10",
+        "b": "337786cb1fc5",
+        "hamming": 0
+      },
+      {
+        "a": "b542a8650a41",
+        "b": "e919fd6b60b4",
+        "hamming": 0
+      },
+      {
+        "a": "ea8b3840e340",
+        "b": "47de0df2b5bc",
+        "hamming": 0
+      },
+      {
+        "a": "66bc2c7041ea",
+        "b": "a25eb3afe6b6",
+        "hamming": 0
+      },
+      {
+        "a": "58a9b85da05b",
+        "b": "b3f0beccf293",
+        "hamming": 0
+      },
+      {
+        "a": "a1b254412e98",
+        "b": "f03a61108884",
+        "hamming": 0
+      },
+      {
+        "a": "4df438454170",
+        "b": "4f33ba765478",
+        "hamming": 0
+      },
+      {
+        "a": "47355c25403e",
+        "b": "efcd3a7b235d",
+        "hamming": 0
+      },
+      {
+        "a": "78e4bb9d9f56",
+        "b": "9a0655ddf665",
+        "hamming": 0
+      },
+      {
+        "a": "874867bc8bad",
+        "b": "b4fc5d351522",
+        "hamming": 0
+      },
+      {
+        "a": "8025a5710ef3",
+        "b": "f80e04458856",
+        "hamming": 0
+      },
+      {
+        "a": "206615ddffa6",
+        "b": "19526a4a3b74",
+        "hamming": 0
+      },
+      {
+        "a": "8b615b1cabf0",
+        "b": "6cebf55e6bcd",
+        "hamming": 0
+      },
+      {
+        "a": "36d57dada183",
+        "b": "57174a6de2c7",
+        "hamming": 0
+      },
+      {
+        "a": "270b89200721",
+        "b": "bfad69a199b8",
+        "hamming": 0
+      },
+      {
+        "a": "e6526f6abedd",
+        "b": "ffb5efd3ab53",
+        "hamming": 0
+      },
+      {
+        "a": "e7afa5db794f",
+        "b": "1647cddd1772",
+        "hamming": 0
+      },
+      {
+        "a": "2250fd15896d",
+        "b": "0483015c5085",
+        "hamming": 0
+      },
+      {
+        "a": "70113e0c3e74",
+        "b": "3b2a6091ed3e",
+        "hamming": 0
+      },
+      {
+        "a": "bcf70c3f5233",
+        "b": "fdcc20c8f010",
+        "hamming": 0
+      },
+      {
+        "a": "3cab6d1cdfaa",
+        "b": "d3a8d7c1a911",
+        "hamming": 0
+      },
+      {
+        "a": "9102ca7baf7c",
+        "b": "a666737b196d",
+        "hamming": 0
+      },
+      {
+        "a": "636c3bd1aade",
+        "b": "1a2a1ff26d4c",
+        "hamming": 0
+      },
+      {
+        "a": "82c8be48558b",
+        "b": "bc3f7205d0d9",
+        "hamming": 0
+      },
+      {
+        "a": "94d330eeb1a3",
+        "b": "743086c2e2d2",
+        "hamming": 0
+      },
+      {
+        "a": "67f4a4f8078b",
+        "b": "e46811facf26",
+        "hamming": 0
+      },
+      {
+        "a": "9d6d4d3ed8f9",
+        "b": "2f9a33f128d9",
+        "hamming": 0
+      },
+      {
+        "a": "dcf724c35a8b",
+        "b": "d2e02860cfd7",
+        "hamming": 0
+      },
+      {
+        "a": "1d337d3e06ee",
+        "b": "bf4488902498",
+        "hamming": 0
+      },
+      {
+        "a": "a35090976ae9",
+        "b": "9b8b78c48ebb",
+        "hamming": 0
+      },
+      {
+        "a": "525d38524c3f",
+        "b": "c3cb4fde9d9e",
+        "hamming": 0
+      },
+      {
+        "a": "29d1c68a805f",
+        "b": "90a83e8e1663",
+        "hamming": 0
+      },
+      {
+        "a": "64c6ca05f9ce",
+        "b": "549b3e95bf0e",
+        "hamming": 0
+      },
+      {
+        "a": "4d053c3926f7",
+        "b": "609c6334670c",
+        "hamming": 0
+      },
+      {
+        "a": "5403a4146422",
+        "b": "7b7c12454548",
+        "hamming": 0
+      },
+      {
+        "a": "745dd2c08c6b",
+        "b": "6bf02486a4b1",
+        "hamming": 0
+      },
+      {
+        "a": "23d628c90e79",
+        "b": "b6e2b0d462a7",
+        "hamming": 0
+      },
+      {
+        "a": "8dd74b83e291",
+        "b": "fe3b3c890e51",
+        "hamming": 0
+      },
+      {
+        "a": "109b4ba36c87",
+        "b": "7f8371493d57",
+        "hamming": 0
+      },
+      {
+        "a": "b6c03f14b076",
+        "b": "dbaf38793945",
+        "hamming": 0
+      },
+      {
+        "a": "6a54f6bf70d4",
+        "b": "8fe3192720f4",
+        "hamming": 0
+      },
+      {
+        "a": "029d89c7413a",
+        "b": "773e51554b56",
+        "hamming": 0
+      },
+      {
+        "a": "71c674cad0c5",
+        "b": "e9d3e4200cca",
+        "hamming": 0
+      },
+      {
+        "a": "27af871034dc",
+        "b": "f03a29410f90",
+        "hamming": 0
+      },
+      {
+        "a": "c72089957311",
+        "b": "267f3df228e7",
+        "hamming": 0
+      },
+      {
+        "a": "8785c8b838bf",
+        "b": "a7480b3a6ef2",
+        "hamming": 0
+      },
+      {
+        "a": "9db7292a7cc5",
+        "b": "1b70b5ca9172",
+        "hamming": 0
+      },
+      {
+        "a": "60db9131169d",
+        "b": "82a5f2d1a1e1",
+        "hamming": 0
+      },
+      {
+        "a": "4d37ed51571b",
+        "b": "9023cd98b4d6",
+        "hamming": 0
+      },
+      {
+        "a": "809cb28c821a",
+        "b": "948e4dcfbe83",
+        "hamming": 0
+      },
+      {
+        "a": "79291b39eb5b",
+        "b": "5ba0dbd3979c",
+        "hamming": 0
+      },
+      {
+        "a": "c697e217eb45",
+        "b": "67e3e27b3869",
+        "hamming": 0
+      },
+      {
+        "a": "94c9eff12743",
+        "b": "eb242562cec1",
+        "hamming": 0
+      },
+      {
+        "a": "64f9638de4cd",
+        "b": "8df556023722",
+        "hamming": 0
+      },
+      {
+        "a": "fec820ccfbef",
+        "b": "16d6cf4fdbff",
+        "hamming": 0
+      },
+      {
+        "a": "32f8167e5959",
+        "b": "97df669fb216",
+        "hamming": 0
+      },
+      {
+        "a": "1bf276afc8e9",
+        "b": "3e6b75a888dd",
+        "hamming": 0
+      },
+      {
+        "a": "88889c707b55",
+        "b": "9430293b9752",
+        "hamming": 0
+      },
+      {
+        "a": "b922b788b6de",
+        "b": "e6e8fd623d4b",
+        "hamming": 0
+      },
+      {
+        "a": "4926a42e6f5d",
+        "b": "272ca988dba7",
+        "hamming": 0
+      },
+      {
+        "a": "0b82f376c2b0",
+        "b": "3af18ff147cc",
+        "hamming": 0
+      },
+      {
+        "a": "207342c577b5",
+        "b": "8f3a8e93a4fa",
+        "hamming": 0
+      },
+      {
+        "a": "c3a79e4b5077",
+        "b": "ab7da7c23294",
+        "hamming": 0
+      },
+      {
+        "a": "e09cf297e178",
+        "b": "8c59a61f1808",
+        "hamming": 0
+      },
+      {
+        "a": "f4d4bd62d022",
+        "b": "3830c74bfe37",
+        "hamming": 0
+      },
+      {
+        "a": "b8afebf3ab42",
+        "b": "5cddfaaca9d7",
+        "hamming": 0
+      },
+      {
+        "a": "b1d4768307d7",
+        "b": "808177b6654a",
+        "hamming": 0
+      },
+      {
+        "a": "250e049d0b0b",
+        "b": "c47133d46661",
+        "hamming": 0
+      },
+      {
+        "a": "b3e0ce2991e0",
+        "b": "1bfcadca402c",
+        "hamming": 0
+      },
+      {
+        "a": "7a6881368d24",
+        "b": "4b63bc549fa2",
+        "hamming": 0
+      },
+      {
+        "a": "3903ca386b71",
+        "b": "5a79ccd03b7d",
+        "hamming": 0
+      },
+      {
+        "a": "6917cd45523a",
+        "b": "4eacc904babd",
+        "hamming": 0
+      },
+      {
+        "a": "c7ecc873e9fb",
+        "b": "7b061454b08d",
+        "hamming": 0
+      },
+      {
+        "a": "08227cafd60a",
+        "b": "75cc5cd5c63c",
+        "hamming": 0
+      },
+      {
+        "a": "29afd9a18ae8",
+        "b": "76edf45956ea",
+        "hamming": 0
+      },
+      {
+        "a": "486357e6594c",
+        "b": "70d4454a9b9b",
+        "hamming": 0
+      },
+      {
+        "a": "ac314885428e",
+        "b": "8f4f99f0e5c1",
+        "hamming": 0
+      },
+      {
+        "a": "b71b68f58257",
+        "b": "0f2a8e7d0f31",
+        "hamming": 0
+      },
+      {
+        "a": "5e4de29bf33c",
+        "b": "09d80e1803bb",
+        "hamming": 0
+      },
+      {
+        "a": "8005eeecc4d0",
+        "b": "0a1f549992cf",
+        "hamming": 0
+      },
+      {
+        "a": "c2ed83e15d9e",
+        "b": "99c758c4a317",
+        "hamming": 0
+      },
+      {
+        "a": "2284ec8d197f",
+        "b": "8a5eb2e8e2cb",
+        "hamming": 0
+      },
+      {
+        "a": "a0f66cccc7f9",
+        "b": "45bef381ca5d",
+        "hamming": 0
+      },
+      {
+        "a": "88c8c4f6a4bb",
+        "b": "a13596b41f9c",
+        "hamming": 0
+      },
+      {
+        "a": "0a9e742eb474",
+        "b": "11048a504c63",
+        "hamming": 0
+      },
+      {
+        "a": "799ddcaf2e58",
+        "b": "34ac09bc42f8",
+        "hamming": 0
+      },
+      {
+        "a": "593100dd2a9e",
+        "b": "d3e5407a4709",
+        "hamming": 0
+      },
+      {
+        "a": "e3901341dd35",
+        "b": "7a67d605c9a9",
+        "hamming": 0
+      },
+      {
+        "a": "da7a3fb55e3d",
+        "b": "89663e6e659e",
+        "hamming": 0
+      },
+      {
+        "a": "c215dff60fa0",
+        "b": "b792b6212eb1",
+        "hamming": 0
+      },
+      {
+        "a": "266131106e35",
+        "b": "244257f042a9",
+        "hamming": 0
+      },
+      {
+        "a": "b6f83c5b26b3",
+        "b": "63a4e7336a49",
+        "hamming": 0
+      },
+      {
+        "a": "adbda5008aab",
+        "b": "c666598bb874",
+        "hamming": 0
+      },
+      {
+        "a": "a28a2b02dfc6",
+        "b": "4afdeea42a70",
+        "hamming": 0
+      },
+      {
+        "a": "3ff78067b7f0",
+        "b": "d91ac47657f8",
+        "hamming": 0
+      },
+      {
+        "a": "deb816395624",
+        "b": "d9a3c95677b4",
+        "hamming": 0
+      },
+      {
+        "a": "eb8b958b198e",
+        "b": "57921f47011f",
+        "hamming": 0
+      },
+      {
+        "a": "8094788447bb",
+        "b": "537d488fd137",
+        "hamming": 0
+      },
+      {
+        "a": "f20eb55bb647",
+        "b": "b74fabcc4ba4",
+        "hamming": 0
+      },
+      {
+        "a": "3bd5aa85c650",
+        "b": "559dc441e07c",
+        "hamming": 0
+      },
+      {
+        "a": "73539ec789ea",
+        "b": "3f92c8a72083",
+        "hamming": 0
+      },
+      {
+        "a": "241c2b3b22f8",
+        "b": "d771cfbcc160",
+        "hamming": 0
+      },
+      {
+        "a": "575e8e040240",
+        "b": "74f431b811d2",
+        "hamming": 0
+      },
+      {
+        "a": "c3ed50dc51db",
+        "b": "7d799723a070",
+        "hamming": 0
+      },
+      {
+        "a": "8207ff83e845",
+        "b": "bce209ccc552",
+        "hamming": 0
+      },
+      {
+        "a": "e21798ce9309",
+        "b": "fdc7c19b2312",
+        "hamming": 0
+      },
+      {
+        "a": "c0c6cfd2af0c",
+        "b": "7d7150900ad1",
+        "hamming": 0
+      },
+      {
+        "a": "de4d182cf432",
+        "b": "d6c6b46da5ac",
+        "hamming": 0
+      },
+      {
+        "a": "b6e647037819",
+        "b": "8e23106a88d5",
+        "hamming": 0
+      },
+      {
+        "a": "c0182bd5f997",
+        "b": "a10c3b0c3d8c",
+        "hamming": 0
+      },
+      {
+        "a": "f86b88abda80",
+        "b": "be02daba877d",
+        "hamming": 0
+      },
+      {
+        "a": "d6ed8cb7aa36",
+        "b": "e58fe1dec575",
+        "hamming": 0
+      },
+      {
+        "a": "77fa0f987b3b",
+        "b": "afbe79daeb99",
+        "hamming": 0
+      },
+      {
+        "a": "995ff0f3b2ba",
+        "b": "e84ee35415a9",
+        "hamming": 0
+      },
+      {
+        "a": "9983f231b5af",
+        "b": "e8324cd3b3ff",
+        "hamming": 0
+      },
+      {
+        "a": "85a2172718af",
+        "b": "682bdf3400ce",
+        "hamming": 0
+      },
+      {
+        "a": "603a37242a5d",
+        "b": "27cdfe23e349",
+        "hamming": 0
+      },
+      {
+        "a": "bb4ec5b3462b",
+        "b": "3c297b4e4b69",
+        "hamming": 0
+      },
+      {
+        "a": "8a9f5c2c385d",
+        "b": "5faf2bd0f6ff",
+        "hamming": 0
+      },
+      {
+        "a": "935f596f7dbf",
+        "b": "fc3e9e07e310",
+        "hamming": 0
+      },
+      {
+        "a": "364a826dbc56",
+        "b": "ba1fc073aa7b",
+        "hamming": 0
+      },
+      {
+        "a": "160f3c4b49b6",
+        "b": "35b573ca03f0",
+        "hamming": 0
+      },
+      {
+        "a": "d8140f51c521",
+        "b": "536c40a4277e",
+        "hamming": 0
+      },
+      {
+        "a": "c5e11ac1a682",
+        "b": "e5fcb4c80bac",
+        "hamming": 0
+      },
+      {
+        "a": "06e3c4120a97",
+        "b": "388cabf7234b",
+        "hamming": 0
+      },
+      {
+        "a": "628c92c6df58",
+        "b": "e4a007638ec9",
+        "hamming": 0
+      },
+      {
+        "a": "1ef4c74325ac",
+        "b": "c3cbf5664237",
+        "hamming": 0
+      },
+      {
+        "a": "d9d3414ac796",
+        "b": "299053d91514",
+        "hamming": 0
+      },
+      {
+        "a": "5b3e5b4e05b9",
+        "b": "c21c878918e6",
+        "hamming": 0
+      },
+      {
+        "a": "691643d24354",
+        "b": "071bcb0c732c",
+        "hamming": 0
+      },
+      {
+        "a": "e9f29e62d853",
+        "b": "9dbe9746c855",
+        "hamming": 0
+      },
+      {
+        "a": "2f89a7c6f101",
+        "b": "c6b857208a25",
+        "hamming": 0
+      },
+      {
+        "a": "8ab5aeb7e903",
+        "b": "c983636d677c",
+        "hamming": 0
+      },
+      {
+        "a": "6d33df2e8e80",
+        "b": "fc78e34d5cad",
+        "hamming": 0
+      },
+      {
+        "a": "d0d8e9b2e201",
+        "b": "bdfe46fadca4",
+        "hamming": 0
+      },
+      {
+        "a": "3e00ecbf01dd",
+        "b": "c63e1da3b79c",
+        "hamming": 0
+      },
+      {
+        "a": "2cd0b5ff54fc",
+        "b": "3edaba1f2e0a",
+        "hamming": 0
+      },
+      {
+        "a": "9d7f60de9695",
+        "b": "e7706b9c5259",
+        "hamming": 0
+      },
+      {
+        "a": "9e405eafa5e0",
+        "b": "51026f9069ee",
+        "hamming": 0
+      },
+      {
+        "a": "9888f8ebfadd",
+        "b": "3cb67da19e5a",
+        "hamming": 0
+      },
+      {
+        "a": "05aff4508a00",
+        "b": "4c998f7fb790",
+        "hamming": 0
+      },
+      {
+        "a": "5f3050e0248f",
+        "b": "edbb9ab9229c",
+        "hamming": 0
+      },
+      {
+        "a": "66359c42a581",
+        "b": "545c4d102977",
+        "hamming": 0
+      },
+      {
+        "a": "ef3d8788c744",
+        "b": "9db19ef09df0",
+        "hamming": 0
+      },
+      {
+        "a": "931aeb42d2ac",
+        "b": "0df0584fa38a",
+        "hamming": 0
+      },
+      {
+        "a": "5a0201e08118",
+        "b": "22949c7c7c39",
+        "hamming": 0
+      },
+      {
+        "a": "0ca0143c03e3",
+        "b": "2edb2de4daeb",
+        "hamming": 0
+      },
+      {
+        "a": "b49d92c92c55",
+        "b": "610c0838fb31",
+        "hamming": 0
+      },
+      {
+        "a": "bf0f88203adb",
+        "b": "2b33ea293c46",
+        "hamming": 0
+      },
+      {
+        "a": "a1f0eef564a3",
+        "b": "b3b123433669",
+        "hamming": 0
+      },
+      {
+        "a": "4e4864911245",
+        "b": "d4246b820a99",
+        "hamming": 0
+      },
+      {
+        "a": "a9fc7c11598b",
+        "b": "8bde050f20dc",
+        "hamming": 0
+      },
+      {
+        "a": "8eb9d5456a0a",
+        "b": "912366a93fae",
+        "hamming": 0
+      },
+      {
+        "a": "450df4c5d7aa",
+        "b": "7fcb59d925aa",
+        "hamming": 0
+      },
+      {
+        "a": "86e32aff1236",
+        "b": "235a727ef90b",
+        "hamming": 0
+      },
+      {
+        "a": "a9493c02f324",
+        "b": "7ea5973a7c57",
+        "hamming": 0
+      },
+      {
+        "a": "bc7b4a03db96",
+        "b": "6da843368494",
+        "hamming": 0
+      },
+      {
+        "a": "e723c98daf80",
+        "b": "2bc19d7c8e4b",
+        "hamming": 0
+      },
+      {
+        "a": "2a89f278cab3",
+        "b": "f00e44d93b02",
+        "hamming": 0
+      },
+      {
+        "a": "ce29897c77a8",
+        "b": "937409ca674d",
+        "hamming": 0
+      },
+      {
+        "a": "45aba3f2ae28",
+        "b": "075c7d7de261",
+        "hamming": 0
+      },
+      {
+        "a": "c79e9e156050",
+        "b": "00d35b5cf542",
+        "hamming": 0
+      },
+      {
+        "a": "bd44baecf699",
+        "b": "1abe24127eec",
+        "hamming": 0
+      },
+      {
+        "a": "281eb197af66",
+        "b": "80b0bbba77a7",
+        "hamming": 0
+      },
+      {
+        "a": "8a6c7aa1e718",
+        "b": "58f7b1b4f389",
+        "hamming": 0
+      },
+      {
+        "a": "642c0582720d",
+        "b": "2f62fbc3cb0c",
+        "hamming": 0
+      },
+      {
+        "a": "fbb20d543e96",
+        "b": "db23919fa411",
+        "hamming": 0
+      },
+      {
+        "a": "da7e2d116cff",
+        "b": "250791b10031",
+        "hamming": 0
+      },
+      {
+        "a": "b15b4ae43cd2",
+        "b": "f2f0f0c8d09b",
+        "hamming": 0
+      },
+      {
+        "a": "60b0c03994a3",
+        "b": "fefe39fb7444",
+        "hamming": 0
+      },
+      {
+        "a": "251d02288fb0",
+        "b": "eae3fe329da9",
+        "hamming": 0
+      },
+      {
+        "a": "c4deddafdd19",
+        "b": "d671cc18da59",
+        "hamming": 0
+      },
+      {
+        "a": "0221c64d3baa",
+        "b": "8353267abdbd",
+        "hamming": 0
+      },
+      {
+        "a": "2b0766458e2a",
+        "b": "4abe4cf4500a",
+        "hamming": 0
+      },
+      {
+        "a": "aa1c15a365b2",
+        "b": "8611d63b5f13",
+        "hamming": 0
+      },
+      {
+        "a": "30e84a297b25",
+        "b": "b2c1df93d46e",
+        "hamming": 0
+      },
+      {
+        "a": "3647bd154dd7",
+        "b": "bedc20fffdfe",
+        "hamming": 0
+      },
+      {
+        "a": "ecda64643b48",
+        "b": "6b6a5994d7f4",
+        "hamming": 0
+      },
+      {
+        "a": "44e22469dcca",
+        "b": "ee3fb1806ae4",
+        "hamming": 0
+      },
+      {
+        "a": "dc9339c1c3eb",
+        "b": "e1f67625a38e",
+        "hamming": 0
+      },
+      {
+        "a": "5dc88943a95f",
+        "b": "c7425e8456fe",
+        "hamming": 0
+      },
+      {
+        "a": "4678c3391ceb",
+        "b": "79a36f2c57a2",
+        "hamming": 0
+      },
+      {
+        "a": "c1033412b313",
+        "b": "37fe65b236bb",
+        "hamming": 0
+      },
+      {
+        "a": "1952596cfdc1",
+        "b": "ec6c766224b4",
+        "hamming": 0
+      },
+      {
+        "a": "ae94f472d0d1",
+        "b": "319c5d102205",
+        "hamming": 0
+      },
+      {
+        "a": "e44abf711e2b",
+        "b": "7e5fe13bf768",
+        "hamming": 0
+      },
+      {
+        "a": "75b4f5a40e07",
+        "b": "1a2603316ca5",
+        "hamming": 0
+      },
+      {
+        "a": "e32aba02edf8",
+        "b": "7d0102bf2bd1",
+        "hamming": 0
+      },
+      {
+        "a": "edc34fbe4f35",
+        "b": "ad860ae69105",
+        "hamming": 0
+      },
+      {
+        "a": "9e3f475b0a2c",
+        "b": "ccbbdfefa789",
+        "hamming": 0
+      },
+      {
+        "a": "de71458c4195",
+        "b": "b4d2e705b603",
+        "hamming": 0
+      },
+      {
+        "a": "853e5a5dfcc3",
+        "b": "79da272fb656",
+        "hamming": 0
+      },
+      {
+        "a": "3ed6a99335ee",
+        "b": "c5446f3e7ee3",
+        "hamming": 0
+      },
+      {
+        "a": "d962f3b4f1f2",
+        "b": "138fc6657ff8",
+        "hamming": 0
+      },
+      {
+        "a": "4d2f85199012",
+        "b": "6bd5e20a62eb",
+        "hamming": 0
+      },
+      {
+        "a": "ccf22fd41a2a",
+        "b": "d0353d92e5cb",
+        "hamming": 0
+      },
+      {
+        "a": "1ca7fc32ce6f",
+        "b": "15bd68924304",
+        "hamming": 0
+      },
+      {
+        "a": "cbb60219a06e",
+        "b": "b2e396a064f2",
+        "hamming": 0
+      },
+      {
+        "a": "d8be56d573c7",
+        "b": "d6d53d5e9f97",
+        "hamming": 0
+      },
+      {
+        "a": "b681be225aa4",
+        "b": "dd0929dd6035",
+        "hamming": 0
+      },
+      {
+        "a": "aa67ef23cf90",
+        "b": "fbf0ae80af5e",
+        "hamming": 0
+      },
+      {
+        "a": "d1dff6042e26",
+        "b": "ecc669e710b1",
+        "hamming": 0
+      },
+      {
+        "a": "630e1205539f",
+        "b": "5cd30f564181",
+        "hamming": 0
+      },
+      {
+        "a": "a0c0a1c80dd5",
+        "b": "a9ea6a3d4d3f",
+        "hamming": 0
+      },
+      {
+        "a": "b6cd49cd093a",
+        "b": "9d0a70087689",
+        "hamming": 0
+      },
+      {
+        "a": "0c51722c88cd",
+        "b": "874f596ca2c5",
+        "hamming": 0
+      },
+      {
+        "a": "e801b084107d",
+        "b": "d9c122f13417",
+        "hamming": 0
+      },
+      {
+        "a": "2d082b29484c",
+        "b": "a8965711089b",
+        "hamming": 0
+      },
+      {
+        "a": "c08882dc0fe3",
+        "b": "393c24db3b5d",
+        "hamming": 0
+      },
+      {
+        "a": "7db3eff8be3d",
+        "b": "be2e50378f17",
+        "hamming": 0
+      },
+      {
+        "a": "9311e3234948",
+        "b": "e315314c4e30",
+        "hamming": 0
+      },
+      {
+        "a": "012bc7c5d2ca",
+        "b": "bcab00fa3979",
+        "hamming": 0
+      },
+      {
+        "a": "faca5391c3e9",
+        "b": "8dd4344d0b15",
+        "hamming": 0
+      },
+      {
+        "a": "5be563d15f60",
+        "b": "1f04da31ad38",
+        "hamming": 0
+      },
+      {
+        "a": "bcee4d9c854c",
+        "b": "32ec74b2b62c",
+        "hamming": 0
+      },
+      {
+        "a": "bfdeb4ab839f",
+        "b": "1b9bcc714ca8",
+        "hamming": 0
+      },
+      {
+        "a": "c239b3a8f2e4",
+        "b": "7f199789a8a9",
+        "hamming": 0
+      },
+      {
+        "a": "22a9c12489bc",
+        "b": "41ee8ba1e483",
+        "hamming": 0
+      },
+      {
+        "a": "54541f830766",
+        "b": "2453a0d79326",
+        "hamming": 0
+      },
+      {
+        "a": "004f102570d6",
+        "b": "0bea3a4e514e",
+        "hamming": 0
+      },
+      {
+        "a": "b7cdc34c1914",
+        "b": "a9fd0508b31b",
+        "hamming": 0
+      },
+      {
+        "a": "cc422edb8f71",
+        "b": "646f816dc2d2",
+        "hamming": 0
+      },
+      {
+        "a": "e794869003b0",
+        "b": "653c2694888e",
+        "hamming": 0
+      },
+      {
+        "a": "1e321ebe7a72",
+        "b": "dbc0641c2efc",
+        "hamming": 0
+      },
+      {
+        "a": "49fcba804c8e",
+        "b": "979e8395f74d",
+        "hamming": 0
+      },
+      {
+        "a": "cc11d91047f4",
+        "b": "9ba81fecd457",
+        "hamming": 0
+      },
+      {
+        "a": "8c9195c36bb5",
+        "b": "2358ac8c8a89",
+        "hamming": 0
+      },
+      {
+        "a": "a8f6eab9504b",
+        "b": "3df78b11a608",
+        "hamming": 0
+      },
+      {
+        "a": "875faf6f8941",
+        "b": "b59cc2f1a73d",
+        "hamming": 0
+      },
+      {
+        "a": "4b5c28a1af59",
+        "b": "aa162d92241e",
+        "hamming": 0
+      },
+      {
+        "a": "c57c954edbb3",
+        "b": "bd96a6f4a4fa",
+        "hamming": 0
+      },
+      {
+        "a": "8bb5726b3794",
+        "b": "0e46bfb83df5",
+        "hamming": 0
+      },
+      {
+        "a": "b1f2f8fc4d53",
+        "b": "cc27eb90fe7c",
+        "hamming": 0
+      },
+      {
+        "a": "12381e869818",
+        "b": "934666dbd03b",
+        "hamming": 0
+      },
+      {
+        "a": "18084f7d536f",
+        "b": "bd86c857314a",
+        "hamming": 0
+      },
+      {
+        "a": "2655d2df98ec",
+        "b": "c6dd46c5c0d5",
+        "hamming": 0
+      },
+      {
+        "a": "1c3cb2139c26",
+        "b": "a7cc816fa563",
+        "hamming": 0
+      },
+      {
+        "a": "54dad4a3121e",
+        "b": "e13fdbb8b38d",
+        "hamming": 0
+      },
+      {
+        "a": "e82b723354c9",
+        "b": "363429001462",
+        "hamming": 0
+      },
+      {
+        "a": "a00a4137a565",
+        "b": "7965cb52c737",
+        "hamming": 0
+      },
+      {
+        "a": "b1b9a4b7d8b3",
+        "b": "5c35ba07abce",
+        "hamming": 0
+      },
+      {
+        "a": "72023537c3dd",
+        "b": "c435518ad5fd",
+        "hamming": 0
+      },
+      {
+        "a": "ed071f4c08e4",
+        "b": "30960010455c",
+        "hamming": 0
+      },
+      {
+        "a": "2e0af486a223",
+        "b": "0bdb42805974",
+        "hamming": 0
+      },
+      {
+        "a": "a7c8eab510fc",
+        "b": "d8021f72db5d",
+        "hamming": 0
+      },
+      {
+        "a": "1a18c295547f",
+        "b": "921fd37251a3",
+        "hamming": 0
+      },
+      {
+        "a": "5bcb941cf92c",
+        "b": "6fc3e4b73e6e",
+        "hamming": 0
+      },
+      {
+        "a": "14c765ad4535",
+        "b": "fb487344d25a",
+        "hamming": 0
+      },
+      {
+        "a": "4b059a16f695",
+        "b": "7933bc950e2f",
+        "hamming": 0
+      },
+      {
+        "a": "03489c7d4113",
+        "b": "e557a50f8c61",
+        "hamming": 0
+      },
+      {
+        "a": "53fd7958dff6",
+        "b": "62955c081261",
+        "hamming": 0
+      },
+      {
+        "a": "b1ea3b5b2ff0",
+        "b": "33e349387f0a",
+        "hamming": 0
+      },
+      {
+        "a": "ad424334210e",
+        "b": "8cfd30f5bd51",
+        "hamming": 0
+      },
+      {
+        "a": "3f0e0f9574d7",
+        "b": "dfc18ad783b5",
+        "hamming": 0
+      },
+      {
+        "a": "f18bb555d58b",
+        "b": "6f02d561785e",
+        "hamming": 0
+      },
+      {
+        "a": "15e9e4d1638f",
+        "b": "f9ee64ec528a",
+        "hamming": 0
+      },
+      {
+        "a": "980ebf9c54f2",
+        "b": "438dd1ec5171",
+        "hamming": 0
+      },
+      {
+        "a": "10b4eaed386b",
+        "b": "5b992c87de76",
+        "hamming": 0
+      },
+      {
+        "a": "282a5d809ab6",
+        "b": "732472f9f4aa",
+        "hamming": 0
+      },
+      {
+        "a": "9e03cc0fe725",
+        "b": "8374a17d6660",
+        "hamming": 0
+      },
+      {
+        "a": "041b4b7d0d3e",
+        "b": "c200c48a0dc2",
+        "hamming": 0
+      },
+      {
+        "a": "06366ef77d26",
+        "b": "50f6eac66bf1",
+        "hamming": 0
+      },
+      {
+        "a": "386a9eefd5e2",
+        "b": "9b47aab1c912",
+        "hamming": 0
+      },
+      {
+        "a": "8ad5e9f35bfd",
+        "b": "4bd1b369a102",
+        "hamming": 0
+      },
+      {
+        "a": "bf7308db5d44",
+        "b": "83f0924c125b",
+        "hamming": 0
+      },
+      {
+        "a": "a748b58ac203",
+        "b": "ec515d279fc6",
+        "hamming": 0
+      },
+      {
+        "a": "c4f309e89e29",
+        "b": "aacc885d228e",
+        "hamming": 0
+      },
+      {
+        "a": "42529c23500c",
+        "b": "7151654fb68d",
+        "hamming": 0
+      },
+      {
+        "a": "7c60ec2b9260",
+        "b": "cc5825610ed1",
+        "hamming": 0
+      },
+      {
+        "a": "88a63b9592bb",
+        "b": "b9c84704b2de",
+        "hamming": 0
+      },
+      {
+        "a": "6b3854bb990a",
+        "b": "079375a6a9a7",
+        "hamming": 0
+      },
+      {
+        "a": "0f328f949f98",
+        "b": "600c735f0fa0",
+        "hamming": 0
+      },
+      {
+        "a": "c97a62dbd9a3",
+        "b": "f9e0181c2313",
+        "hamming": 0
+      },
+      {
+        "a": "dd33624e1d33",
+        "b": "9a639fd9cc58",
+        "hamming": 0
+      },
+      {
+        "a": "c5b1452b143c",
+        "b": "d6d39c894747",
+        "hamming": 0
+      },
+      {
+        "a": "c79d3ffcb24e",
+        "b": "bdf76bc8b3e1",
+        "hamming": 0
+      },
+      {
+        "a": "16be27eebcd9",
+        "b": "56e7aba6fd8c",
+        "hamming": 0
+      },
+      {
+        "a": "87125866f754",
+        "b": "a9c240707586",
+        "hamming": 0
+      },
+      {
+        "a": "f09789cbb6d7",
+        "b": "b5e2d832f387",
+        "hamming": 0
+      },
+      {
+        "a": "fe590d3411b3",
+        "b": "b20bd18f8512",
+        "hamming": 0
+      },
+      {
+        "a": "adaa0be10e11",
+        "b": "4c095c2b36a8",
+        "hamming": 0
+      },
+      {
+        "a": "c06fccbf8496",
+        "b": "1d05549d1670",
+        "hamming": 0
+      },
+      {
+        "a": "4e85b46199bf",
+        "b": "bf2e10a586e9",
+        "hamming": 0
+      },
+      {
+        "a": "dce637e12c91",
+        "b": "7ce480f0a305",
+        "hamming": 0
+      },
+      {
+        "a": "f740c99ac59c",
+        "b": "8c2d02053430",
+        "hamming": 0
+      },
+      {
+        "a": "41aabe4f07c6",
+        "b": "a3d556d2730b",
+        "hamming": 0
+      },
+      {
+        "a": "b96e906800eb",
+        "b": "4648410a11d9",
+        "hamming": 0
+      },
+      {
+        "a": "ef4c484f5197",
+        "b": "dae95c1fedbb",
+        "hamming": 0
+      },
+      {
+        "a": "781801dd6139",
+        "b": "844b474b1ac5",
+        "hamming": 0
+      },
+      {
+        "a": "2bd93dfdab99",
+        "b": "2c2c1bb20ff6",
+        "hamming": 0
+      },
+      {
+        "a": "d5e92002105d",
+        "b": "c812a2be53a5",
+        "hamming": 0
+      },
+      {
+        "a": "10fe967a14f3",
+        "b": "af76f655c50e",
+        "hamming": 0
+      },
+      {
+        "a": "49244518d552",
+        "b": "319298600e9d",
+        "hamming": 0
+      },
+      {
+        "a": "02d6afcf96d3",
+        "b": "19b8616b7bb7",
+        "hamming": 0
+      },
+      {
+        "a": "685da0a4e94f",
+        "b": "70c111e0e9a5",
+        "hamming": 0
+      },
+      {
+        "a": "1b50ce3208b9",
+        "b": "cc9993325223",
+        "hamming": 0
+      },
+      {
+        "a": "4523f780984c",
+        "b": "5d244daf5cf7",
+        "hamming": 0
+      },
+      {
+        "a": "26c7e7acecae",
+        "b": "44f4171a1f99",
+        "hamming": 0
+      },
+      {
+        "a": "7e165588feb8",
+        "b": "602d2b16be33",
+        "hamming": 0
+      },
+      {
+        "a": "ef22f494037e",
+        "b": "a8bcec7e23dc",
+        "hamming": 0
+      },
+      {
+        "a": "51d68b14e3b5",
+        "b": "471a9574f66c",
+        "hamming": 0
+      },
+      {
+        "a": "635ca5a155a1",
+        "b": "321187665e56",
+        "hamming": 0
+      },
+      {
+        "a": "d0b3a88cf0d0",
+        "b": "056b9fe7f8d9",
+        "hamming": 0
+      },
+      {
+        "a": "7c46985b71de",
+        "b": "2119393f2bb9",
+        "hamming": 0
+      },
+      {
+        "a": "01ee5ccb816d",
+        "b": "a3085c0253e8",
+        "hamming": 0
+      },
+      {
+        "a": "2b848fbad201",
+        "b": "8eae92bbf868",
+        "hamming": 0
+      },
+      {
+        "a": "cfa68538d979",
+        "b": "192d12c6e787",
+        "hamming": 0
+      },
+      {
+        "a": "84baa2e74d73",
+        "b": "41510a0f7feb",
+        "hamming": 0
+      },
+      {
+        "a": "5f0157c172f4",
+        "b": "d22edd2c85cc",
+        "hamming": 0
+      },
+      {
+        "a": "9f1cf875c6ad",
+        "b": "3f46a662e2e9",
+        "hamming": 0
+      },
+      {
+        "a": "06c246b85f1c",
+        "b": "b435d693f097",
+        "hamming": 0
+      },
+      {
+        "a": "0dc5100782f9",
+        "b": "0c91260e11f2",
+        "hamming": 0
+      },
+      {
+        "a": "6bc497f00978",
+        "b": "6236122f04a0",
+        "hamming": 0
+      },
+      {
+        "a": "6e0bdb8077ef",
+        "b": "509b9810921f",
+        "hamming": 0
+      },
+      {
+        "a": "039daaf9d008",
+        "b": "e0795eeffc13",
+        "hamming": 0
+      },
+      {
+        "a": "ac5821887027",
+        "b": "d4601e7c76d5",
+        "hamming": 0
+      },
+      {
+        "a": "50b237274d1f",
+        "b": "96e3bf48677b",
+        "hamming": 0
+      },
+      {
+        "a": "e8222dc4f6bf",
+        "b": "d4f456d6e19f",
+        "hamming": 0
+      },
+      {
+        "a": "253c69f1a260",
+        "b": "70f867d36ee6",
+        "hamming": 0
+      },
+      {
+        "a": "c3a43df4ae72",
+        "b": "869bc6a4d553",
+        "hamming": 0
+      },
+      {
+        "a": "19355ea1d391",
+        "b": "bce30df35df5",
+        "hamming": 0
+      },
+      {
+        "a": "ba06b019471b",
+        "b": "68e814385aa2",
+        "hamming": 0
+      },
+      {
+        "a": "5a8930c915a8",
+        "b": "fc55b1d05391",
+        "hamming": 0
+      },
+      {
+        "a": "d9933ef4dd4c",
+        "b": "db99c2554295",
+        "hamming": 0
+      },
+      {
+        "a": "7dbf2848a522",
+        "b": "121854ddec4f",
+        "hamming": 0
+      },
+      {
+        "a": "d071867bbffa",
+        "b": "a4e6dbd6655b",
+        "hamming": 0
+      },
+      {
+        "a": "6d90e35a2d20",
+        "b": "5c8b87768430",
+        "hamming": 0
+      },
+      {
+        "a": "d7b0e9f0c4df",
+        "b": "3ca6be218746",
+        "hamming": 0
+      },
+      {
+        "a": "6f3bdf631331",
+        "b": "19eb204954d3",
+        "hamming": 0
+      },
+      {
+        "a": "ea56f925e730",
+        "b": "c5ee8c7c630b",
+        "hamming": 0
+      },
+      {
+        "a": "b543c6e8bc7a",
+        "b": "920883d7db11",
+        "hamming": 0
+      },
+      {
+        "a": "01270ba58531",
+        "b": "1cbc18295d3b",
+        "hamming": 0
+      },
+      {
+        "a": "4d0d3a165c2b",
+        "b": "973773985c3a",
+        "hamming": 0
+      },
+      {
+        "a": "62cd9ca9c75e",
+        "b": "935e4cd01534",
+        "hamming": 0
+      },
+      {
+        "a": "e77d4760109c",
+        "b": "6c540d57d715",
+        "hamming": 0
+      },
+      {
+        "a": "8657b189d623",
+        "b": "de18d9e8e201",
+        "hamming": 0
+      },
+      {
+        "a": "46092f1bcd4a",
+        "b": "c0edce4a68de",
+        "hamming": 0
+      },
+      {
+        "a": "902eba44e5d9",
+        "b": "459cfb4bf395",
+        "hamming": 0
+      },
+      {
+        "a": "a5a126998326",
+        "b": "9999ed7d8f5d",
+        "hamming": 0
+      },
+      {
+        "a": "0137fea0308a",
+        "b": "487e9c620000",
+        "hamming": 0
+      },
+      {
+        "a": "aa37e631f887",
+        "b": "92e3f604c4ea",
+        "hamming": 0
+      },
+      {
+        "a": "7bad1d381588",
+        "b": "3bfd3977b742",
+        "hamming": 0
+      },
+      {
+        "a": "fe1db9fa6834",
+        "b": "35ddfb52529f",
+        "hamming": 0
+      },
+      {
+        "a": "8e6d0e35da96",
+        "b": "986d89bed7cb",
+        "hamming": 0
+      },
+      {
+        "a": "b1b8decb40f1",
+        "b": "1419133b7c51",
+        "hamming": 0
+      },
+      {
+        "a": "2de7fbc51b75",
+        "b": "2b5f290923ac",
+        "hamming": 0
+      },
+      {
+        "a": "1f02b5d84203",
+        "b": "eb77be4c55ea",
+        "hamming": 0
+      },
+      {
+        "a": "c4d5b9b57135",
+        "b": "d2dc533d7994",
+        "hamming": 0
+      },
+      {
+        "a": "3c7dc2b44c90",
+        "b": "3e357c7a6c7b",
+        "hamming": 0
+      },
+      {
+        "a": "056b5b851943",
+        "b": "dc6ddc908fa1",
+        "hamming": 0
+      },
+      {
+        "a": "cbd1477abe06",
+        "b": "1aeecf7e36f4",
+        "hamming": 0
+      },
+      {
+        "a": "0617d248ed30",
+        "b": "29f16a57d58d",
+        "hamming": 0
+      },
+      {
+        "a": "026daf417abc",
+        "b": "a3e64d1ce9ed",
+        "hamming": 0
+      },
+      {
+        "a": "3bbba8f11693",
+        "b": "321a9cd7c17d",
+        "hamming": 0
+      },
+      {
+        "a": "156e571edf29",
+        "b": "bc1b02bd0bcc",
+        "hamming": 0
+      },
+      {
+        "a": "4624e14a8b96",
+        "b": "d862a481ba71",
+        "hamming": 0
+      },
+      {
+        "a": "1fef33a8ecf0",
+        "b": "ce18e26a832e",
+        "hamming": 0
+      },
+      {
+        "a": "f0fa412ec3b5",
+        "b": "1a8d03aad4d8",
+        "hamming": 0
+      },
+      {
+        "a": "13f9f00738ef",
+        "b": "759e58574e10",
+        "hamming": 0
+      },
+      {
+        "a": "9bf2dec0da34",
+        "b": "bd399e8d10bb",
+        "hamming": 0
+      },
+      {
+        "a": "834139d37192",
+        "b": "4da4875ef21d",
+        "hamming": 0
+      },
+      {
+        "a": "1e73d2479ade",
+        "b": "826f05582e7a",
+        "hamming": 0
+      },
+      {
+        "a": "77a05f7eede4",
+        "b": "76665827f689",
+        "hamming": 0
+      },
+      {
+        "a": "7a7a5ff2a548",
+        "b": "e26066f500bb",
+        "hamming": 0
+      },
+      {
+        "a": "a8cde0f30413",
+        "b": "aa7f508ec982",
+        "hamming": 0
+      },
+      {
+        "a": "c1660d55b376",
+        "b": "ae0a8650a82d",
+        "hamming": 0
+      },
+      {
+        "a": "cc9e30c208f9",
+        "b": "c89fae93b471",
+        "hamming": 0
+      },
+      {
+        "a": "c350a5526e3c",
+        "b": "53b470ded247",
+        "hamming": 0
+      },
+      {
+        "a": "e7dc0be16927",
+        "b": "8acb705ba9bf",
+        "hamming": 0
+      },
+      {
+        "a": "0bf7b71882ca",
+        "b": "5afcd48ff4f6",
+        "hamming": 0
+      },
+      {
+        "a": "c010def4d632",
+        "b": "c8c43b5adc9b",
+        "hamming": 0
+      },
+      {
+        "a": "2322797b55b8",
+        "b": "d526b58db57d",
+        "hamming": 0
+      },
+      {
+        "a": "dbfca1c6537e",
+        "b": "fdef72687ad6",
+        "hamming": 0
+      },
+      {
+        "a": "6fe55eaa4be3",
+        "b": "767e1fb6c5bd",
+        "hamming": 0
+      },
+      {
+        "a": "c7a20f109d86",
+        "b": "d14570414f06",
+        "hamming": 0
+      },
+      {
+        "a": "9e1a5b1047a4",
+        "b": "d4dc0da89198",
+        "hamming": 0
+      },
+      {
+        "a": "bdf653e0f58d",
+        "b": "060be8ffedb5",
+        "hamming": 0
+      },
+      {
+        "a": "67b26979e77f",
+        "b": "f1afe5c67d86",
+        "hamming": 0
+      },
+      {
+        "a": "9601052e4d31",
+        "b": "c69a94b8a9c9",
+        "hamming": 0
+      },
+      {
+        "a": "4d23b1fc939d",
+        "b": "18eaa6ce3c56",
+        "hamming": 0
+      },
+      {
+        "a": "4949bc0fe54d",
+        "b": "ccaaaa35f00e",
+        "hamming": 0
+      },
+      {
+        "a": "0e51a113c162",
+        "b": "fbfb3c25b573",
+        "hamming": 0
+      },
+      {
+        "a": "c5e0d6e861ef",
+        "b": "e4124853b6de",
+        "hamming": 0
+      },
+      {
+        "a": "738f20c8c8ee",
+        "b": "46bdf0495ff3",
+        "hamming": 0
+      },
+      {
+        "a": "25cec7b0b774",
+        "b": "f25c95aaa262",
+        "hamming": 0
+      },
+      {
+        "a": "875d6c875bd2",
+        "b": "2e003917f09e",
+        "hamming": 0
+      },
+      {
+        "a": "4c409e8c4f3d",
+        "b": "963201cc64f3",
+        "hamming": 0
+      },
+      {
+        "a": "abe0e2fab9fc",
+        "b": "ed1b7f2d7128",
+        "hamming": 0
+      },
+      {
+        "a": "eccb66aaca29",
+        "b": "3dbc14ba348b",
+        "hamming": 0
+      },
+      {
+        "a": "06428bad50ef",
+        "b": "3473b1483ef7",
+        "hamming": 0
+      },
+      {
+        "a": "cc491ab2b318",
+        "b": "43e8b64a1ad5",
+        "hamming": 0
+      },
+      {
+        "a": "94674a440716",
+        "b": "356576df3061",
+        "hamming": 0
+      },
+      {
+        "a": "f5806ff500df",
+        "b": "b7455ac860d3",
+        "hamming": 0
+      },
+      {
+        "a": "8de7782035d0",
+        "b": "df3e1604cb76",
+        "hamming": 0
+      },
+      {
+        "a": "33b98d1ae524",
+        "b": "5a8fd1698ea1",
+        "hamming": 0
+      },
+      {
+        "a": "826ca626881a",
+        "b": "4d9fabd96217",
+        "hamming": 0
+      },
+      {
+        "a": "6fb33a4857d0",
+        "b": "ff22e1d835dc",
+        "hamming": 0
+      },
+      {
+        "a": "8ae4dbf87c88",
+        "b": "69fe21f3b839",
+        "hamming": 0
+      },
+      {
+        "a": "fa28d180c297",
+        "b": "b308b71827aa",
+        "hamming": 0
+      },
+      {
+        "a": "f91f27d384b4",
+        "b": "c0a9e827b5e1",
+        "hamming": 0
+      },
+      {
+        "a": "8affc091377a",
+        "b": "d8f561db7074",
+        "hamming": 0
+      },
+      {
+        "a": "20cc305e272b",
+        "b": "425d4dc46e5f",
+        "hamming": 0
+      },
+      {
+        "a": "3b448ac27a54",
+        "b": "3c3d58b0500f",
+        "hamming": 0
+      },
+      {
+        "a": "dbb278d05c3d",
+        "b": "95dd02c36cbd",
+        "hamming": 0
+      },
+      {
+        "a": "e3cde334d8b3",
+        "b": "e6384358ccfe",
+        "hamming": 0
+      },
+      {
+        "a": "c36840ba78cc",
+        "b": "1fcc22309200",
+        "hamming": 0
+      },
+      {
+        "a": "e4a6af1e2a2f",
+        "b": "eab80d95652d",
+        "hamming": 0
+      },
+      {
+        "a": "32b5fb970b3d",
+        "b": "71a29c239d4b",
+        "hamming": 0
+      },
+      {
+        "a": "660f922b1bbf",
+        "b": "e368f23d8a7c",
+        "hamming": 0
+      },
+      {
+        "a": "97fe4f0e912f",
+        "b": "d0dcbfc5b610",
+        "hamming": 0
+      },
+      {
+        "a": "301bcbb3e6ec",
+        "b": "8eb23a5b8659",
+        "hamming": 0
+      },
+      {
+        "a": "a8fa6d22dc2a",
+        "b": "ddff9d604a5b",
+        "hamming": 0
+      },
+      {
+        "a": "ee870fc1f8f4",
+        "b": "4aa92499569d",
+        "hamming": 0
+      },
+      {
+        "a": "a42eba3cd250",
+        "b": "06f9d19b11fc",
+        "hamming": 0
+      },
+      {
+        "a": "0880eb26b29a",
+        "b": "35dac3b1b702",
+        "hamming": 0
+      },
+      {
+        "a": "0aae1faabf28",
+        "b": "4d0348434fba",
+        "hamming": 0
+      },
+      {
+        "a": "3994a576b3cd",
+        "b": "ed1f20ae4d22",
+        "hamming": 0
+      },
+      {
+        "a": "bdcb844c2754",
+        "b": "7cbdc3a42a9e",
+        "hamming": 0
+      },
+      {
+        "a": "e42b3805aff2",
+        "b": "eea3c73d0657",
+        "hamming": 0
+      },
+      {
+        "a": "e93c52f547f2",
+        "b": "48c3d528e6d3",
+        "hamming": 0
+      },
+      {
+        "a": "ea54fe1fdcbe",
+        "b": "86ece4f67b8d",
+        "hamming": 0
+      },
+      {
+        "a": "6b67df2469c3",
+        "b": "bbe164cee57c",
+        "hamming": 0
+      },
+      {
+        "a": "4efb90d60bcc",
+        "b": "fe2b473e440d",
+        "hamming": 0
+      },
+      {
+        "a": "edcf8afeff79",
+        "b": "9e87db44b868",
+        "hamming": 0
+      },
+      {
+        "a": "555fedb1ec4c",
+        "b": "db04d6d516d6",
+        "hamming": 0
+      },
+      {
+        "a": "a60f3fd7227e",
+        "b": "3157231c5b1b",
+        "hamming": 5
+      },
+      {
+        "a": "96e045edc38d",
+        "b": "e78e58251cbf",
+        "hamming": 0
+      },
+      {
+        "a": "5df6a70d2738",
+        "b": "eca6ad4ff790",
+        "hamming": 0
+      },
+      {
+        "a": "b4ddc6dfd371",
+        "b": "79cc96bd2941",
+        "hamming": 0
+      },
+      {
+        "a": "b4ddc6dfd371",
+        "b": "d854b98acf24",
+        "hamming": 0
+      },
+      {
+        "a": "b4ddc6dfd371",
+        "b": "594107842046",
+        "hamming": 0
+      },
+      {
+        "a": "8694bbe986ae",
+        "b": "91bf37b5947c",
+        "hamming": 0
+      },
+      {
+        "a": "8694bbe986ae",
+        "b": "73ebf280e690",
+        "hamming": 5
+      },
+      {
+        "a": "8694bbe986ae",
+        "b": "c6d80d02d3ec",
+        "hamming": 0
+      },
+      {
+        "a": "8694bbe986ae",
+        "b": "cbf11abab21a",
+        "hamming": 2
+      },
+      {
+        "a": "8694bbe986ae",
+        "b": "8c37bfbf6d8a",
+        "hamming": 5
+      },
+      {
+        "a": "8694bbe986ae",
+        "b": "be4d5b9eb0d5",
+        "hamming": 5
+      },
+      {
+        "a": "6667ca3f5767",
+        "b": "1a784f66890e",
+        "hamming": 0
+      },
+      {
+        "a": "6667ca3f5767",
+        "b": "2cdaed4a2132",
+        "hamming": 0
+      },
+      {
+        "a": "6667ca3f5767",
+        "b": "520060bb2858",
+        "hamming": 0
+      },
+      {
+        "a": "734217f22cae",
+        "b": "44632129ae46",
+        "hamming": 0
+      },
+      {
+        "a": "f173c96214d3",
+        "b": "f3ead7cfce4d",
+        "hamming": 0
+      },
+      {
+        "a": "a4887af9a2a9",
+        "b": "89a337de6341",
+        "hamming": 7
+      },
+      {
+        "a": "af77c91d51d6",
+        "b": "5e490e59a2ae",
+        "hamming": 0
+      },
+      {
+        "a": "e1bbe61ffef1",
+        "b": "e6103667e950",
+        "hamming": 0
+      },
+      {
+        "a": "26ef4e0579ac",
+        "b": "5456237a8a4b",
+        "hamming": 0
+      },
+      {
+        "a": "accca5809694",
+        "b": "f305817dce25",
+        "hamming": 0
+      },
+      {
+        "a": "accca5809694",
+        "b": "5a085d2960da",
+        "hamming": 7
+      },
+      {
+        "a": "f1f5f354a943",
+        "b": "08c4e211d93b",
+        "hamming": 0
+      },
+      {
+        "a": "12539f255b11",
+        "b": "39758205cb02",
+        "hamming": 0
+      },
+      {
+        "a": "5e351ef66a53",
+        "b": "fd69895dc798",
+        "hamming": 0
+      },
+      {
+        "a": "75775eaefcb5",
+        "b": "1ff61f2c6446",
+        "hamming": 0
+      },
+      {
+        "a": "737d87354b78",
+        "b": "dce6524fd072",
+        "hamming": 2
+      },
+      {
+        "a": "309408116baf",
+        "b": "92d5f600009d",
+        "hamming": 0
+      },
+      {
+        "a": "508744cd3904",
+        "b": "e4b5f574204a",
+        "hamming": 0
+      },
+      {
+        "a": "af36599a3fd9",
+        "b": "83b9804c2ad2",
+        "hamming": 0
+      },
+      {
+        "a": "af36599a3fd9",
+        "b": "329f80ab8949",
+        "hamming": 0
+      },
+      {
+        "a": "83b9804c2ad2",
+        "b": "329f80ab8949",
+        "hamming": 0
+      },
+      {
+        "a": "9953b2951e68",
+        "b": "971285b6b010",
+        "hamming": 0
+      },
+      {
+        "a": "233e857a2dee",
+        "b": "ffa513e7c360",
+        "hamming": 0
+      },
+      {
+        "a": "23c7b734d6d7",
+        "b": "3122b47fd9a0",
+        "hamming": 0
+      },
+      {
+        "a": "12d4b1b95eb9",
+        "b": "860862de201e",
+        "hamming": 0
+      },
+      {
+        "a": "b76f19d35afa",
+        "b": "708ba465d35f",
+        "hamming": 0
+      },
+      {
+        "a": "15b593d4a110",
+        "b": "6ab35516530d",
+        "hamming": 0
+      },
+      {
+        "a": "5cc253275f38",
+        "b": "344221a52f7e",
+        "hamming": 0
+      },
+      {
+        "a": "72dcb1e4d018",
+        "b": "766be4b6adf5",
+        "hamming": 0
+      },
+      {
+        "a": "a191c1418eac",
+        "b": "a89c5b5ea58e",
+        "hamming": 0
+      },
+      {
+        "a": "a191c1418eac",
+        "b": "b33281d9817d",
+        "hamming": 2
+      },
+      {
+        "a": "a191c1418eac",
+        "b": "3de70be9acd6",
+        "hamming": 2
+      },
+      {
+        "a": "a89c5b5ea58e",
+        "b": "b33281d9817d",
+        "hamming": 2
+      },
+      {
+        "a": "a89c5b5ea58e",
+        "b": "3de70be9acd6",
+        "hamming": 2
+      },
+      {
+        "a": "b33281d9817d",
+        "b": "3de70be9acd6",
+        "hamming": 0
+      },
+      {
+        "a": "95996de388b9",
+        "b": "c74c03da7e72",
+        "hamming": 0
+      },
+      {
+        "a": "d784eb1d4d58",
+        "b": "857ead417c2e",
+        "hamming": 0
+      },
+      {
+        "a": "9e218ee9d3a4",
+        "b": "b2b620b6c4ee",
+        "hamming": 0
+      },
+      {
+        "a": "2ddee2a62c61",
+        "b": "d04ab9d76890",
+        "hamming": 0
+      },
+      {
+        "a": "ef26754d3f72",
+        "b": "bd4449b05219",
+        "hamming": 0
+      },
+      {
+        "a": "b612eece27cb",
+        "b": "743b94a4ea48",
+        "hamming": 0
+      },
+      {
+        "a": "56edc2a8875c",
+        "b": "e3f726ed8cf6",
+        "hamming": 0
+      },
+      {
+        "a": "5c6a4a7fd7d3",
+        "b": "8b934c684956",
+        "hamming": 0
+      },
+      {
+        "a": "0bf3b6361bc8",
+        "b": "c3ef3b2129d9",
+        "hamming": 2
+      },
+      {
+        "a": "d9243160c4f3",
+        "b": "a79d83ce9457",
+        "hamming": 0
+      },
+      {
+        "a": "754ac8497016",
+        "b": "0c0c6815d86d",
+        "hamming": 0
+      },
+      {
+        "a": "75e81821abba",
+        "b": "1123b51c2670",
+        "hamming": 0
+      },
+      {
+        "a": "79cc96bd2941",
+        "b": "d854b98acf24",
+        "hamming": 0
+      },
+      {
+        "a": "79cc96bd2941",
+        "b": "594107842046",
+        "hamming": 0
+      },
+      {
+        "a": "f305817dce25",
+        "b": "5a085d2960da",
+        "hamming": 7
+      },
+      {
+        "a": "91bf37b5947c",
+        "b": "73ebf280e690",
+        "hamming": 5
+      },
+      {
+        "a": "91bf37b5947c",
+        "b": "c6d80d02d3ec",
+        "hamming": 0
+      },
+      {
+        "a": "91bf37b5947c",
+        "b": "cbf11abab21a",
+        "hamming": 2
+      },
+      {
+        "a": "91bf37b5947c",
+        "b": "8c37bfbf6d8a",
+        "hamming": 5
+      },
+      {
+        "a": "91bf37b5947c",
+        "b": "be4d5b9eb0d5",
+        "hamming": 5
+      },
+      {
+        "a": "73ebf280e690",
+        "b": "c6d80d02d3ec",
+        "hamming": 5
+      },
+      {
+        "a": "73ebf280e690",
+        "b": "cbf11abab21a",
+        "hamming": 3
+      },
+      {
+        "a": "73ebf280e690",
+        "b": "8c37bfbf6d8a",
+        "hamming": 0
+      },
+      {
+        "a": "73ebf280e690",
+        "b": "be4d5b9eb0d5",
+        "hamming": 0
+      },
+      {
+        "a": "1a784f66890e",
+        "b": "2cdaed4a2132",
+        "hamming": 0
+      },
+      {
+        "a": "1a784f66890e",
+        "b": "520060bb2858",
+        "hamming": 0
+      },
+      {
+        "a": "e9cc4e2f382f",
+        "b": "e266088d905d",
+        "hamming": 0
+      },
+      {
+        "a": "bf10356aba9d",
+        "b": "99338a4c44b0",
+        "hamming": 0
+      },
+      {
+        "a": "b32e60259cad",
+        "b": "704089448425",
+        "hamming": 0
+      },
+      {
+        "a": "b32e60259cad",
+        "b": "183a91cee634",
+        "hamming": 9
+      },
+      {
+        "a": "b32e60259cad",
+        "b": "5c431896ee02",
+        "hamming": 9
+      },
+      {
+        "a": "704089448425",
+        "b": "183a91cee634",
+        "hamming": 9
+      },
+      {
+        "a": "704089448425",
+        "b": "5c431896ee02",
+        "hamming": 9
+      },
+      {
+        "a": "183a91cee634",
+        "b": "5c431896ee02",
+        "hamming": 0
+      },
+      {
+        "a": "c1f480acd959",
+        "b": "e426d65f93d2",
+        "hamming": 0
+      },
+      {
+        "a": "d854b98acf24",
+        "b": "594107842046",
+        "hamming": 0
+      },
+      {
+        "a": "c6d80d02d3ec",
+        "b": "cbf11abab21a",
+        "hamming": 2
+      },
+      {
+        "a": "c6d80d02d3ec",
+        "b": "8c37bfbf6d8a",
+        "hamming": 5
+      },
+      {
+        "a": "c6d80d02d3ec",
+        "b": "be4d5b9eb0d5",
+        "hamming": 5
+      },
+      {
+        "a": "cbf11abab21a",
+        "b": "8c37bfbf6d8a",
+        "hamming": 3
+      },
+      {
+        "a": "cbf11abab21a",
+        "b": "be4d5b9eb0d5",
+        "hamming": 3
+      },
+      {
+        "a": "8c37bfbf6d8a",
+        "b": "be4d5b9eb0d5",
+        "hamming": 0
+      },
+      {
+        "a": "2cdaed4a2132",
+        "b": "520060bb2858",
+        "hamming": 0
+      },
+      {
+        "a": "6ef412aa6a54",
+        "b": "abd7e9a29112",
+        "hamming": 0
+      },
+      {
+        "a": "ae9135c994e2",
+        "b": "90c8c584ee45",
+        "hamming": 0
+      },
+      {
+        "a": "a253fe8de508",
+        "b": "0428a27243b2",
+        "hamming": 0
+      },
+      {
+        "a": "a46dab9c11de",
+        "b": "79a3a67029ef",
+        "hamming": 0
+      },
+      {
+        "a": "cc19701034bc",
+        "b": "f4a6d03959d8",
+        "hamming": 2
+      },
+      {
+        "a": "209657ae9026",
+        "b": "064de9ee051a",
+        "hamming": 0
+      },
+      {
+        "a": "533136d5e13b",
+        "b": "bc35ac15b187",
+        "hamming": 0
+      },
+      {
+        "a": "d21b47e87487",
+        "b": "3af8c91baa9f",
+        "hamming": 0
+      },
+      {
+        "a": "d45b0b1de6b0",
+        "b": "b5eae3faf2bc",
+        "hamming": 0
+      },
+      {
+        "a": "5d74fb305a9f",
+        "b": "2e9a85e7547d",
+        "hamming": 0
+      },
+      {
+        "a": "1f2fa864b4ac",
+        "b": "7c7bb59efb41",
+        "hamming": 0
+      },
+      {
+        "a": "19e929bffcbb",
+        "b": "d9c17fafc9ad",
+        "hamming": 0
+      },
+      {
+        "a": "ed4edd954bce",
+        "b": "6edc06ce8e24",
+        "hamming": 0
+      },
+      {
+        "a": "c434944891ae",
+        "b": "c60adb86e9fc",
+        "hamming": 0
+      },
+      {
+        "a": "ba55b0517986",
+        "b": "069edbda5aeb",
+        "hamming": 0
+      },
+      {
+        "a": "5a755098f64e",
+        "b": "ef5ec610fbe8",
+        "hamming": 0
+      },
+      {
+        "a": "98a176a538c8",
+        "b": "e00350e9e38f",
+        "hamming": 0
+      },
+      {
+        "a": "7c6a29d3090c",
+        "b": "2fa219ed8e19",
+        "hamming": 0
+      },
+      {
+        "a": "44ae9c1689d1",
+        "b": "95844e910972",
+        "hamming": 0
+      },
+      {
+        "a": "68d42cb46d95",
+        "b": "4d5ac72fb31e",
+        "hamming": 0
+      },
+      {
+        "a": "e36c20473a0a",
+        "b": "5b9408ced5b0",
+        "hamming": 0
+      },
+      {
+        "a": "d8cf9d1d28d6",
+        "b": "9b553da8fc3f",
+        "hamming": 0
+      },
+      {
+        "a": "53fe532f65f8",
+        "b": "1632ac770ad5",
+        "hamming": 0
+      },
+      {
+        "a": "58568e5be0d6",
+        "b": "3cf73c914a0e",
+        "hamming": 0
+      },
+      {
+        "a": "9fa2ae271d45",
+        "b": "1b60d8b450cb",
+        "hamming": 0
+      },
+      {
+        "a": "25c1d05b0f57",
+        "b": "27ea2456cae7",
+        "hamming": 0
+      },
+      {
+        "a": "001305f1edaa",
+        "b": "cd80c7fb731e",
+        "hamming": 2
+      },
+      {
+        "a": "98ee7d683a76",
+        "b": "e8ab8fea01bb",
+        "hamming": 0
+      },
+      {
+        "a": "900f7a3d0a44",
+        "b": "7984382a45b0",
+        "hamming": 0
+      },
+      {
+        "a": "900f7a3d0a44",
+        "b": "5d60b10316d7",
+        "hamming": 7
+      },
+      {
+        "a": "900f7a3d0a44",
+        "b": "db0cb8f9844b",
+        "hamming": 7
+      },
+      {
+        "a": "7984382a45b0",
+        "b": "5d60b10316d7",
+        "hamming": 7
+      },
+      {
+        "a": "7984382a45b0",
+        "b": "db0cb8f9844b",
+        "hamming": 7
+      },
+      {
+        "a": "5d60b10316d7",
+        "b": "db0cb8f9844b",
+        "hamming": 0
+      },
+      {
+        "a": "365e43c620ab",
+        "b": "3528ec968a77",
+        "hamming": 0
+      },
+      {
+        "a": "9f12895fd0b9",
+        "b": "db78bfb4feb4",
+        "hamming": 0
+      },
+      {
+        "a": "772522426492",
+        "b": "dacb199b142a",
+        "hamming": 0
+      },
+      {
+        "a": "9dd6c4e156e4",
+        "b": "078010aa84ca",
+        "hamming": 0
+      },
+      {
+        "a": "7f1020ab8c92",
+        "b": "5f734fabaac3",
+        "hamming": 0
+      },
+      {
+        "a": "0115e1eba8af",
+        "b": "0292e12806bd",
+        "hamming": 0
+      },
+      {
+        "a": "9fc40d74540b",
+        "b": "15e801df310b",
+        "hamming": 0
+      },
+      {
+        "a": "ca24eac911e4",
+        "b": "b04bb617da81",
+        "hamming": 0
+      },
+      {
+        "a": "0b5605fbb043",
+        "b": "809afc06d995",
+        "hamming": 0
+      },
+      {
+        "a": "c770d6b104ed",
+        "b": "b27327d7fc61",
+        "hamming": 1
+      },
+      {
+        "a": "453ad20b5be9",
+        "b": "db8adf9df4fb",
+        "hamming": 0
+      },
+      {
+        "a": "8637eac79232",
+        "b": "173d5f189e6f",
+        "hamming": 0
+      },
+      {
+        "a": "e1c417022e7d",
+        "b": "e5cd4f95e085",
+        "hamming": 0
+      },
+      {
+        "a": "8fd6b2e7dbe1",
+        "b": "7e2fa3224327",
+        "hamming": 0
+      },
+      {
+        "a": "a5ff4edba018",
+        "b": "2ed813b05a1c",
+        "hamming": 0
+      },
+      {
+        "a": "c309787af233",
+        "b": "a19e1a74f23c",
+        "hamming": 0
+      },
+      {
+        "a": "0411805828bb",
+        "b": "d6e2e0e5d6ab",
+        "hamming": 0
+      },
+      {
+        "a": "ea80013c14fe",
+        "b": "e07cc42c289b",
+        "hamming": 0
+      },
+      {
+        "a": "30e5af579042",
+        "b": "c0efa0e5387e",
+        "hamming": 0
+      },
+      {
+        "a": "7c8cc3ce4ab1",
+        "b": "aac279403b74",
+        "hamming": 0
+      },
+      {
+        "a": "f8361e2f7efe",
+        "b": "b68fd4fdb550",
+        "hamming": 0
+      },
+      {
+        "a": "5a0ef15b8ff5",
+        "b": "9c896a4c709c",
+        "hamming": 0
+      },
+      {
+        "a": "9aad1effc582",
+        "b": "bf1458dbf829",
+        "hamming": 0
+      },
+      {
+        "a": "f5ff680afbfb",
+        "b": "c1ad8116123e",
+        "hamming": 0
+      },
+      {
+        "a": "f5ff680afbfb",
+        "b": "6667ca1757ce",
+        "hamming": 10
+      },
+      {
+        "a": "f5ff680afbfb",
+        "b": "5bf85f9e702e",
+        "hamming": 10
+      },
+      {
+        "a": "c1ad8116123e",
+        "b": "6667ca1757ce",
+        "hamming": 10
+      },
+      {
+        "a": "c1ad8116123e",
+        "b": "5bf85f9e702e",
+        "hamming": 10
+      },
+      {
+        "a": "6667ca1757ce",
+        "b": "5bf85f9e702e",
+        "hamming": 0
+      },
+      {
+        "a": "8af1214de8f7",
+        "b": "de0d65c6b8d9",
+        "hamming": 0
+      },
+      {
+        "a": "58aa7c9d9154",
+        "b": "86c135201bb7",
+        "hamming": 0
+      },
+      {
+        "a": "2a9c973abfd1",
+        "b": "9422302bcb48",
+        "hamming": 0
+      },
+      {
+        "a": "3ae5a0be5a6b",
+        "b": "a4dc95e69045",
+        "hamming": 0
+      },
+      {
+        "a": "53f0445002a1",
+        "b": "ede16a0e1a38",
+        "hamming": 0
+      },
+      {
+        "a": "910d9485741f",
+        "b": "e7e5b55f3adf",
+        "hamming": 0
+      },
+      {
+        "a": "5c84938636cc",
+        "b": "cbc8a3c3d45e",
+        "hamming": 0
+      },
+      {
+        "a": "f766fcbf0666",
+        "b": "0737386db1ce",
+        "hamming": 0
+      },
+      {
+        "a": "07f2cd9d64f1",
+        "b": "1e53b8691be9",
+        "hamming": 0
+      },
+      {
+        "a": "c39d5511291b",
+        "b": "7411351e819f",
+        "hamming": 2
+      },
+      {
+        "a": "ce2336109ef9",
+        "b": "ddb9a196d150",
+        "hamming": 0
+      },
+      {
+        "a": "4ce83e8ee2ce",
+        "b": "44eed08125c9",
+        "hamming": 0
+      },
+      {
+        "a": "cf3f96fa5605",
+        "b": "cf1aabec2b85",
+        "hamming": 0
+      },
+      {
+        "a": "b4aca13d323e",
+        "b": "6ddffa05d8e9",
+        "hamming": 1
+      },
+      {
+        "a": "3635bf758ada",
+        "b": "ba00005bd64f",
+        "hamming": 0
+      },
+      {
+        "a": "6de12d41cd9d",
+        "b": "1ef7ef394560",
+        "hamming": 0
+      },
+      {
+        "a": "863d01292070",
+        "b": "7fba80ed717f",
+        "hamming": 0
+      },
+      {
+        "a": "7c67ce64d297",
+        "b": "30607d4e352e",
+        "hamming": 0
+      },
+      {
+        "a": "b0f52fd2ffd9",
+        "b": "3134681a825a",
+        "hamming": 2
+      },
+      {
+        "a": "b0f52fd2ffd9",
+        "b": "34b678c12d9d",
+        "hamming": 10
+      },
+      {
+        "a": "b0f52fd2ffd9",
+        "b": "52cbb743e95a",
+        "hamming": 10
+      },
+      {
+        "a": "3134681a825a",
+        "b": "34b678c12d9d",
+        "hamming": 10
+      },
+      {
+        "a": "3134681a825a",
+        "b": "52cbb743e95a",
+        "hamming": 10
+      },
+      {
+        "a": "3962cb91f9b0",
+        "b": "305e586733a6",
+        "hamming": 2
+      },
+      {
+        "a": "b053998590fc",
+        "b": "4650c611b4a8",
+        "hamming": 0
+      },
+      {
+        "a": "34b678c12d9d",
+        "b": "52cbb743e95a",
+        "hamming": 0
+      },
+      {
+        "a": "a217caf9354a",
+        "b": "3ef6142e5ad6",
+        "hamming": 0
+      },
+      {
+        "a": "a43b7ea9ec8c",
+        "b": "8db173c483d5",
+        "hamming": 0
+      },
+      {
+        "a": "c27fbf2d525e",
+        "b": "befad1b0b951",
+        "hamming": 0
+      },
+      {
+        "a": "696926b1e7c8",
+        "b": "8030d9f46cf1",
+        "hamming": 0
+      },
+      {
+        "a": "b574e3689142",
+        "b": "b03996e32f98",
+        "hamming": 0
+      },
+      {
+        "a": "a059b122ee60",
+        "b": "cd2ab6c0372c",
+        "hamming": 0
+      },
+      {
+        "a": "779328390e87",
+        "b": "079a24346a41",
+        "hamming": 0
+      },
+      {
+        "a": "4a43586064d5",
+        "b": "38f7bbc04868",
+        "hamming": 0
+      },
+      {
+        "a": "f6590c3ead79",
+        "b": "a2c75bc4bd66",
+        "hamming": 0
+      },
+      {
+        "a": "012e6dcc9487",
+        "b": "1341b98b7231",
+        "hamming": 0
+      },
+      {
+        "a": "9deacd1a7f5e",
+        "b": "beabfc222594",
+        "hamming": 0
+      },
+      {
+        "a": "79e6134f5b13",
+        "b": "37ad4a4f3e74",
+        "hamming": 0
+      },
+      {
+        "a": "8cd0d0a50178",
+        "b": "4cf761a0fe21",
+        "hamming": 0
+      },
+      {
+        "a": "4584443d04be",
+        "b": "ab7cfda0a4ef",
+        "hamming": 0
+      },
+      {
+        "a": "28447acb794f",
+        "b": "bb9b4c076b80",
+        "hamming": 0
+      },
+      {
+        "a": "0838a2b7c6c5",
+        "b": "6de7e3c1c148",
+        "hamming": 0
+      },
+      {
+        "a": "0838a2b7c6c5",
+        "b": "a03e3514689b",
+        "hamming": 8
+      },
+      {
+        "a": "0838a2b7c6c5",
+        "b": "ec074d651e93",
+        "hamming": 8
+      },
+      {
+        "a": "6de7e3c1c148",
+        "b": "a03e3514689b",
+        "hamming": 8
+      },
+      {
+        "a": "6de7e3c1c148",
+        "b": "ec074d651e93",
+        "hamming": 8
+      },
+      {
+        "a": "a03e3514689b",
+        "b": "ec074d651e93",
+        "hamming": 0
+      },
+      {
+        "a": "a887f0ace15f",
+        "b": "33cf954b1890",
+        "hamming": 0
+      },
+      {
+        "a": "76b167796920",
+        "b": "c180515121c3",
+        "hamming": 0
+      },
+      {
+        "a": "748d10ee9c18",
+        "b": "1911ea81ef1c",
+        "hamming": 0
+      },
+      {
+        "a": "86d33b418573",
+        "b": "25db6c10ef97",
+        "hamming": 0
+      },
+      {
+        "a": "4f7833a52c07",
+        "b": "f40b2e53ae58",
+        "hamming": 0
+      },
+      {
+        "a": "40cfa3c39f08",
+        "b": "4881da112463",
+        "hamming": 0
+      },
+      {
+        "a": "8f9d99827242",
+        "b": "e9f1223e8f7d",
+        "hamming": 0
+      },
+      {
+        "a": "4f35e67fdccd",
+        "b": "df33d3eb6d85",
+        "hamming": 0
+      },
+      {
+        "a": "8886cae6172a",
+        "b": "50686ef0e418",
+        "hamming": 0
+      },
+      {
+        "a": "f559301006c8",
+        "b": "313517ce9b01",
+        "hamming": 0
+      },
+      {
+        "a": "70da91ee7cbe",
+        "b": "7025238f01d3",
+        "hamming": 0
+      },
+      {
+        "a": "c51d3f0d2289",
+        "b": "044e99d5f6b4",
+        "hamming": 0
+      },
+      {
+        "a": "a1caa9a74944",
+        "b": "7d8eb32c0222",
+        "hamming": 0
+      },
+      {
+        "a": "b2b4f9839245",
+        "b": "983c4ca52516",
+        "hamming": 0
+      },
+      {
+        "a": "e80b63ab4681",
+        "b": "55675adb1a56",
+        "hamming": 0
+      },
+      {
+        "a": "0aaa1ad5e76e",
+        "b": "22ff6a0b87a9",
+        "hamming": 0
+      },
+      {
+        "a": "bc5d809c2247",
+        "b": "6403805eaf9c",
+        "hamming": 0
+      },
+      {
+        "a": "ee08a7b7c061",
+        "b": "8342b9ab15dd",
+        "hamming": 0
+      },
+      {
+        "a": "ee08a7b7c061",
+        "b": "e42c0948a65f",
+        "hamming": 7
+      },
+      {
+        "a": "ee08a7b7c061",
+        "b": "20efb68b59af",
+        "hamming": 7
+      },
+      {
+        "a": "8342b9ab15dd",
+        "b": "e42c0948a65f",
+        "hamming": 7
+      },
+      {
+        "a": "8342b9ab15dd",
+        "b": "20efb68b59af",
+        "hamming": 7
+      },
+      {
+        "a": "e42c0948a65f",
+        "b": "20efb68b59af",
+        "hamming": 0
+      },
+      {
+        "a": "2ef53d30de3d",
+        "b": "80e3e821aa27",
+        "hamming": 0
+      },
+      {
+        "a": "aad18408a258",
+        "b": "f92a7c854d2f",
+        "hamming": 0
+      },
+      {
+        "a": "d1cff4c0d447",
+        "b": "853f3bdc561d",
+        "hamming": 0
+      },
+      {
+        "a": "1ac379109a2e",
+        "b": "d7da9892f0c0",
+        "hamming": 0
+      },
+      {
+        "a": "05893ad70255",
+        "b": "749685de85f9",
+        "hamming": 0
+      },
+      {
+        "a": "35d7f71db93f",
+        "b": "5cca91975f2d",
+        "hamming": 0
+      },
+      {
+        "a": "a08766fb389a",
+        "b": "53ad0c43b3e2",
+        "hamming": 0
+      },
+      {
+        "a": "abf9dad15f8f",
+        "b": "7888e68fda5a",
+        "hamming": 0
+      },
+      {
+        "a": "604b3782279b",
+        "b": "8ea8acb6a375",
+        "hamming": 0
+      },
+      {
+        "a": "715d9650e24e",
+        "b": "f32cc58abdad",
+        "hamming": 0
+      },
+      {
+        "a": "4d436b283a35",
+        "b": "674a01dc07c6",
+        "hamming": 0
+      },
+      {
+        "a": "dc95bac85696",
+        "b": "fd774ec899e8",
+        "hamming": 0
+      },
+      {
+        "a": "72519d68d754",
+        "b": "943267307f44",
+        "hamming": 0
+      },
+      {
+        "a": "13bc2eaa04ea",
+        "b": "2419fbd53856",
+        "hamming": 0
+      },
+      {
+        "a": "fb2541d7bbd9",
+        "b": "8ece7812748c",
+        "hamming": 0
+      },
+      {
+        "a": "e7b77e98fbf7",
+        "b": "95ee2eec558e",
+        "hamming": 0
+      },
+      {
+        "a": "5630cff87df2",
+        "b": "a5f072e59a7e",
+        "hamming": 0
+      },
+      {
+        "a": "1e9eb1a9b568",
+        "b": "7186c19562cd",
+        "hamming": 2
+      },
+      {
+        "a": "5774ae746006",
+        "b": "9684d8736ee6",
+        "hamming": 0
+      },
+      {
+        "a": "1349e6e12d40",
+        "b": "1f1c8fa2dd04",
+        "hamming": 0
+      },
+      {
+        "a": "335f4e6b4676",
+        "b": "0c7c9d16687d",
+        "hamming": 0
+      },
+      {
+        "a": "7a1ed99c19e9",
+        "b": "81ab43a1a106",
+        "hamming": 0
+      },
+      {
+        "a": "cf77465f94f7",
+        "b": "dec207fbb639",
+        "hamming": 0
+      },
+      {
+        "a": "eb81dc483652",
+        "b": "2576f52f39c2",
+        "hamming": 0
+      },
+      {
+        "a": "7d4c136a6ec5",
+        "b": "92e3f9bcb54f",
+        "hamming": 0
+      },
+      {
+        "a": "d7617ea3d4ac",
+        "b": "08544b23056a",
+        "hamming": 0
+      },
+      {
+        "a": "d7617ea3d4ac",
+        "b": "b808d1f0f101",
+        "hamming": 8
+      },
+      {
+        "a": "d7617ea3d4ac",
+        "b": "633bc56deb5d",
+        "hamming": 8
+      },
+      {
+        "a": "08544b23056a",
+        "b": "b808d1f0f101",
+        "hamming": 8
+      },
+      {
+        "a": "08544b23056a",
+        "b": "633bc56deb5d",
+        "hamming": 8
+      },
+      {
+        "a": "b808d1f0f101",
+        "b": "633bc56deb5d",
+        "hamming": 0
+      },
+      {
+        "a": "b2214d01d360",
+        "b": "08a12905e797",
+        "hamming": 0
+      },
+      {
+        "a": "658ae9b04ce4",
+        "b": "f76d3478f44e",
+        "hamming": 0
+      },
+      {
+        "a": "3377c0a3e02c",
+        "b": "3a984e1d2ef3",
+        "hamming": 2
+      },
+      {
+        "a": "bec9c37599af",
+        "b": "a32dd18b15ad",
+        "hamming": 0
+      },
+      {
+        "a": "4bcc870cd491",
+        "b": "56bfdb56c13f",
+        "hamming": 0
+      },
+      {
+        "a": "bf746062049f",
+        "b": "fcb4d089cb95",
+        "hamming": 0
+      },
+      {
+        "a": "871604977b72",
+        "b": "df1b3b70a521",
+        "hamming": 0
+      },
+      {
+        "a": "871604977b72",
+        "b": "852f673b55e8",
+        "hamming": 7
+      },
+      {
+        "a": "871604977b72",
+        "b": "5d8565930cd4",
+        "hamming": 7
+      },
+      {
+        "a": "df1b3b70a521",
+        "b": "852f673b55e8",
+        "hamming": 7
+      },
+      {
+        "a": "df1b3b70a521",
+        "b": "5d8565930cd4",
+        "hamming": 7
+      },
+      {
+        "a": "852f673b55e8",
+        "b": "5d8565930cd4",
+        "hamming": 0
+      },
+      {
+        "a": "8e7286f74ba4",
+        "b": "4f2e9da7ff61",
+        "hamming": 0
+      },
+      {
+        "a": "d47eadf7ce58",
+        "b": "d3984a3aba29",
+        "hamming": 0
+      },
+      {
+        "a": "b2a15164ca3c",
+        "b": "8abdc24ea96c",
+        "hamming": 0
+      },
+      {
+        "a": "018ea70fbf28",
+        "b": "bb4081f0f452",
+        "hamming": 0
+      },
+      {
+        "a": "0cb28f2dafa0",
+        "b": "ea17af890626",
+        "hamming": 0
+      },
+      {
+        "a": "1981e4d2fe95",
+        "b": "e5602cb4a4f9",
+        "hamming": 2
+      },
+      {
+        "a": "f29f2f28fd20",
+        "b": "64ef9e9dcd6b",
+        "hamming": 0
+      },
+      {
+        "a": "cc7f1b6d5afe",
+        "b": "c5292f622083",
+        "hamming": 0
+      },
+      {
+        "a": "23bbbc80f051",
+        "b": "9b7ed9262244",
+        "hamming": 0
+      },
+      {
+        "a": "3bd50eaaf1de",
+        "b": "040e81de1de2",
+        "hamming": 0
+      },
+      {
+        "a": "3a9035c84e92",
+        "b": "b1317a53ab71",
+        "hamming": 0
+      },
+      {
+        "a": "785fbcbd0b7a",
+        "b": "a55ac46f2089",
+        "hamming": 0
+      },
+      {
+        "a": "605dbb92d763",
+        "b": "ba8abedba190",
+        "hamming": 0
+      },
+      {
+        "a": "c6cde15bc143",
+        "b": "cffcb8722543",
+        "hamming": 0
+      },
+      {
+        "a": "e0c5beb241ba",
+        "b": "6a7f423db85d",
+        "hamming": 0
+      },
+      {
+        "a": "e3e7f93a66b0",
+        "b": "ef734e09c67c",
+        "hamming": 0
+      },
+      {
+        "a": "695b868139e0",
+        "b": "6ed036f8d581",
+        "hamming": 0
+      },
+      {
+        "a": "364e694a25b1",
+        "b": "f9252acaef41",
+        "hamming": 0
+      },
+      {
+        "a": "877b3283fb06",
+        "b": "099b6cc22c8c",
+        "hamming": 0
+      },
+      {
+        "a": "5b1087979fb9",
+        "b": "5240f4e20a15",
+        "hamming": 0
+      },
+      {
+        "a": "770beb235a67",
+        "b": "ede4930503b0",
+        "hamming": 0
+      },
+      {
+        "a": "e18aa34092a4",
+        "b": "dcd42efc57bf",
+        "hamming": 0
+      },
+      {
+        "a": "cbd7d5e90447",
+        "b": "efa4de116882",
+        "hamming": 0
+      },
+      {
+        "a": "a5e8f04a0f8e",
+        "b": "4608b0be1b36",
+        "hamming": 0
+      },
+      {
+        "a": "97dcd1e200d3",
+        "b": "063e4b73c411",
+        "hamming": 0
+      },
+      {
+        "a": "707a3a7a7e60",
+        "b": "e6086bd1fe5f",
+        "hamming": 0
+      },
+      {
+        "a": "d4ce03ce20a3",
+        "b": "91d32bccdcf0",
+        "hamming": 2
+      },
+      {
+        "a": "ae185ae3b2c9",
+        "b": "864a83bf4675",
+        "hamming": 0
+      },
+      {
+        "a": "485c61b1a3f2",
+        "b": "d2d55708a1f7",
+        "hamming": 0
+      },
+      {
+        "a": "848d1787e0c8",
+        "b": "ca2837cb830e",
+        "hamming": 0
+      },
+      {
+        "a": "81e80dc510db",
+        "b": "786715144790",
+        "hamming": 0
+      },
+      {
+        "a": "41534980b0ee",
+        "b": "75e378513055",
+        "hamming": 0
+      },
+      {
+        "a": "827c98a4ffec",
+        "b": "e9643ea25497",
+        "hamming": 0
+      },
+      {
+        "a": "989c35c595a1",
+        "b": "fe2cd58bee5a",
+        "hamming": 0
+      },
+      {
+        "a": "12236436f56e",
+        "b": "dc6b92484eba",
+        "hamming": 0
+      },
+      {
+        "a": "16ac52000b0f",
+        "b": "dc642cb47935",
+        "hamming": 0
+      },
+      {
+        "a": "76d988ab7924",
+        "b": "4d556ec9f417",
+        "hamming": 0
+      },
+      {
+        "a": "56458f8193f9",
+        "b": "a2cda1769c3f",
+        "hamming": 0
+      },
+      {
+        "a": "8cc930bb578b",
+        "b": "1d2ee6b6889e",
+        "hamming": 0
+      },
+      {
+        "a": "40ce9a6124c8",
+        "b": "1cc3dbcc11a4",
+        "hamming": 0
+      },
+      {
+        "a": "4a1437f45624",
+        "b": "594ce7503401",
+        "hamming": 0
+      },
+      {
+        "a": "9f03fd910928",
+        "b": "e961e87d95b2",
+        "hamming": 0
+      },
+      {
+        "a": "e20b7cb338e3",
+        "b": "dcf6e1c3542f",
+        "hamming": 0
+      },
+      {
+        "a": "b104ed3e2de2",
+        "b": "b2c0c455319b",
+        "hamming": 0
+      },
+      {
+        "a": "0b181c0b29a5",
+        "b": "5471b7c52a76",
+        "hamming": 0
+      },
+      {
+        "a": "6d605a3a7a9c",
+        "b": "475eea1657dc",
+        "hamming": 0
+      },
+      {
+        "a": "1e5e914d1fea",
+        "b": "0539a5a8b31c",
+        "hamming": 0
+      },
+      {
+        "a": "b29f3d7a01c6",
+        "b": "26ea758209a4",
+        "hamming": 0
+      },
+      {
+        "a": "3f64c2dc9991",
+        "b": "b69bc20e7a44",
+        "hamming": 0
+      },
+      {
+        "a": "dca4898eeeab",
+        "b": "beefbd684ff5",
+        "hamming": 0
+      },
+      {
+        "a": "2f23be18badd",
+        "b": "98ddc57898e4",
+        "hamming": 0
+      },
+      {
+        "a": "e97c99a13ab8",
+        "b": "5aaaa5c523a3",
+        "hamming": 0
+      },
+      {
+        "a": "e14f9e671b5f",
+        "b": "e070bc1ce130",
+        "hamming": 0
+      },
+      {
+        "a": "33bab8992630",
+        "b": "c2d2820d2ea4",
+        "hamming": 0
+      },
+      {
+        "a": "daf5da7b5157",
+        "b": "bd77afe59181",
+        "hamming": 0
+      },
+      {
+        "a": "f082de0c0071",
+        "b": "416ff8a935de",
+        "hamming": 0
+      },
+      {
+        "a": "128bd00ad6c0",
+        "b": "32a09716b0fc",
+        "hamming": 0
+      },
+      {
+        "a": "f8e3d9f879c1",
+        "b": "155d6a3ddddc",
+        "hamming": 0
+      },
+      {
+        "a": "059b7e069757",
+        "b": "5250589e244d",
+        "hamming": 0
+      },
+      {
+        "a": "c2f31107ba1a",
+        "b": "72c7762c0b21",
+        "hamming": 0
+      },
+      {
+        "a": "bdbc5884b3f4",
+        "b": "c7fe44a31d4b",
+        "hamming": 0
+      },
+      {
+        "a": "c5cf64d963e1",
+        "b": "935b79e2bfaf",
+        "hamming": 0
+      },
+      {
+        "a": "3c8731b3abd8",
+        "b": "a3ff0e3b7973",
+        "hamming": 0
+      },
+      {
+        "a": "07d47097c6b9",
+        "b": "1820020c6790",
+        "hamming": 0
+      },
+      {
+        "a": "34281ca02b69",
+        "b": "ea4bb04a4adf",
+        "hamming": 0
+      },
+      {
+        "a": "e0e11801d190",
+        "b": "6c0af041b8ff",
+        "hamming": 0
+      },
+      {
+        "a": "bec8d3fe12ed",
+        "b": "6aa0e7e6fe31",
+        "hamming": 1
+      },
+      {
+        "a": "55a8c2195ed6",
+        "b": "b20c6c67991d",
+        "hamming": 0
+      },
+      {
+        "a": "2e5f1b2af102",
+        "b": "d88c41bb706c",
+        "hamming": 0
+      },
+      {
+        "a": "a3dbf99942f3",
+        "b": "51238b53c1c8",
+        "hamming": 0
+      },
+      {
+        "a": "5286c2130eab",
+        "b": "2f2558192ea8",
+        "hamming": 0
+      },
+      {
+        "a": "33a28372634c",
+        "b": "241990a69060",
+        "hamming": 2
+      },
+      {
+        "a": "f789ebfa4d09",
+        "b": "2ff3306a2a7c",
+        "hamming": 0
+      },
+      {
+        "a": "6c836d88872a",
+        "b": "2651f9b2d9a3",
+        "hamming": 0
+      },
+      {
+        "a": "8742b3dc445c",
+        "b": "1c896eea5713",
+        "hamming": 0
+      },
+      {
+        "a": "17e619681f8b",
+        "b": "264dff9f9df6",
+        "hamming": 0
+      },
+      {
+        "a": "2258a524bc9c",
+        "b": "8814324146ab",
+        "hamming": 0
+      },
+      {
+        "a": "a09aaf87ea78",
+        "b": "b6099d71268c",
+        "hamming": 0
+      },
+      {
+        "a": "ecdd0df50fb9",
+        "b": "b64c0e2c4fd9",
+        "hamming": 0
+      },
+      {
+        "a": "66c384246096",
+        "b": "8117a4113b3e",
+        "hamming": 0
+      },
+      {
+        "a": "2a1d7a83b5cd",
+        "b": "ce5e9b7301c4",
+        "hamming": 0
+      },
+      {
+        "a": "49479a9011f0",
+        "b": "9c8385b7e632",
+        "hamming": 0
+      },
+      {
+        "a": "e7d83c1aaafa",
+        "b": "05cdfb4d01c6",
+        "hamming": 0
+      },
+      {
+        "a": "54116baf9230",
+        "b": "67c1ce7dcd0f",
+        "hamming": 0
+      },
+      {
+        "a": "370479ba4b9b",
+        "b": "2b5f7baf484e",
+        "hamming": 0
+      },
+      {
+        "a": "48c95adaefc7",
+        "b": "dfa9fe32e74a",
+        "hamming": 0
+      },
+      {
+        "a": "a2fbb75fb005",
+        "b": "ea135ab5782a",
+        "hamming": 0
+      },
+      {
+        "a": "b0172be0caaf",
+        "b": "eaf1e38621a5",
+        "hamming": 0
+      },
+      {
+        "a": "26af80860394",
+        "b": "dcb03809f908",
+        "hamming": 0
+      },
+      {
+        "a": "b49282c56871",
+        "b": "e41cb1b9a2d1",
+        "hamming": 0
+      },
+      {
+        "a": "25cbb6438b05",
+        "b": "df0985e2bf04",
+        "hamming": 0
+      },
+      {
+        "a": "a3dd177afff4",
+        "b": "912528cc25e3",
+        "hamming": 0
+      },
+      {
+        "a": "02d9a7ef1243",
+        "b": "847a3621fba0",
+        "hamming": 0
+      },
+      {
+        "a": "e47a6cf6ce79",
+        "b": "703182ae5f82",
+        "hamming": 0
+      },
+      {
+        "a": "056fb454dcab",
+        "b": "fec2cd58967f",
+        "hamming": 0
+      },
+      {
+        "a": "08dce602d1c9",
+        "b": "4912cf4b73da",
+        "hamming": 2
+      },
+      {
+        "a": "a3430e19fc49",
+        "b": "10e6e4f62a71",
+        "hamming": 0
+      },
+      {
+        "a": "83a086bd4c0c",
+        "b": "df470ff34275",
+        "hamming": 0
+      },
+      {
+        "a": "a96ba950405f",
+        "b": "2d4f11377e20",
+        "hamming": 0
+      },
+      {
+        "a": "5cb093f93555",
+        "b": "fb68e780f84f",
+        "hamming": 0
+      },
+      {
+        "a": "53fae54d749c",
+        "b": "7cdfe715361a",
+        "hamming": 0
+      },
+      {
+        "a": "63f950e69193",
+        "b": "522466365620",
+        "hamming": 0
+      },
+      {
+        "a": "b2733ed1231c",
+        "b": "7cf0b860c89a",
+        "hamming": 0
+      },
+      {
+        "a": "c057b9f4a2d1",
+        "b": "aec9c6cbc5e4",
+        "hamming": 0
+      },
+      {
+        "a": "d6bee5d35350",
+        "b": "9133771ff879",
+        "hamming": 0
+      },
+      {
+        "a": "ba7a49c80b07",
+        "b": "98c443228847",
+        "hamming": 0
+      },
+      {
+        "a": "9de67aa51365",
+        "b": "07698e046f8a",
+        "hamming": 0
+      },
+      {
+        "a": "b5739b17c5b4",
+        "b": "1f067979f4c7",
+        "hamming": 0
+      },
+      {
+        "a": "eba8f5e1524e",
+        "b": "fa3ad27574cb",
+        "hamming": 0
+      },
+      {
+        "a": "24849168928b",
+        "b": "ff4c5bc5edcf",
+        "hamming": 0
+      },
+      {
+        "a": "08bfe2a56629",
+        "b": "e5e045d9b201",
+        "hamming": 0
+      },
+      {
+        "a": "6d440f3b5854",
+        "b": "72cc4f4f7b78",
+        "hamming": 0
+      },
+      {
+        "a": "73e8f2b5bab8",
+        "b": "9625d9149456",
+        "hamming": 0
+      },
+      {
+        "a": "8644d55b2509",
+        "b": "ca7fb1012062",
+        "hamming": 0
+      },
+      {
+        "a": "97d4f3bc1868",
+        "b": "91a8444f0f7a",
+        "hamming": 0
+      },
+      {
+        "a": "bdc0f538eef2",
+        "b": "b1f1d600ec5d",
+        "hamming": 0
+      },
+      {
+        "a": "38a32e071559",
+        "b": "15ae86c8de96",
+        "hamming": 0
+      },
+      {
+        "a": "3c34a091f487",
+        "b": "7a8b7127d79d",
+        "hamming": 0
+      },
+      {
+        "a": "52d16a788a47",
+        "b": "a88cdf645577",
+        "hamming": 0
+      },
+      {
+        "a": "ce52d074eccf",
+        "b": "80910be1dfaf",
+        "hamming": 0
+      },
+      {
+        "a": "964ccd0e0c94",
+        "b": "fc87bbb8d6d9",
+        "hamming": 0
+      },
+      {
+        "a": "1564eed6e050",
+        "b": "e2b8e3783f8c",
+        "hamming": 0
+      },
+      {
+        "a": "1689a7cf6a15",
+        "b": "b257215ab3f8",
+        "hamming": 0
+      },
+      {
+        "a": "7a2330ce6e29",
+        "b": "c092bac96ea3",
+        "hamming": 0
+      },
+      {
+        "a": "af67732546cd",
+        "b": "7a241ac3bb01",
+        "hamming": 0
+      },
+      {
+        "a": "2e05cf0eda3d",
+        "b": "de36740a8f04",
+        "hamming": 0
+      },
+      {
+        "a": "3b0b129ab8ac",
+        "b": "c7766a89d8e4",
+        "hamming": 0
+      },
+      {
+        "a": "4161d628d071",
+        "b": "7e03be1d797a",
+        "hamming": 0
+      },
+      {
+        "a": "fdb5326d0c31",
+        "b": "f13a992a88db",
+        "hamming": 0
+      },
+      {
+        "a": "e9b2ec2ef3ce",
+        "b": "b565b704d847",
+        "hamming": 2
+      },
+      {
+        "a": "1552f3d7a715",
+        "b": "73132b2e8b6b",
+        "hamming": 0
+      },
+      {
+        "a": "b12609735ec4",
+        "b": "4d58d6895170",
+        "hamming": 0
+      },
+      {
+        "a": "7dc9c0f3b4b0",
+        "b": "a45602db920a",
+        "hamming": 2
+      },
+      {
+        "a": "9553403b1b0a",
+        "b": "16a8c0812e0c",
+        "hamming": 0
+      },
+      {
+        "a": "667ce4782114",
+        "b": "f4f2f6369b27",
+        "hamming": 0
+      },
+      {
+        "a": "1ec9308dbf86",
+        "b": "d0dbaf00d1f2",
+        "hamming": 0
+      },
+      {
+        "a": "129d2732b414",
+        "b": "38186e6f4cf8",
+        "hamming": 0
+      },
+      {
+        "a": "f6553bda0632",
+        "b": "21325e4e1d66",
+        "hamming": 0
+      },
+      {
+        "a": "bc5b31cd96a6",
+        "b": "511f4263d29f",
+        "hamming": 2
+      },
+      {
+        "a": "e9e6dc13050c",
+        "b": "4217b900c8bd",
+        "hamming": 0
+      },
+      {
+        "a": "64fcdbf90d1c",
+        "b": "4e445ada2a34",
+        "hamming": 0
+      },
+      {
+        "a": "fce2af594e36",
+        "b": "a32844f66a2b",
+        "hamming": 0
+      },
+      {
+        "a": "86373add2699",
+        "b": "1455697b4c97",
+        "hamming": 0
+      },
+      {
+        "a": "8d744083009f",
+        "b": "a174b0f1ae63",
+        "hamming": 0
+      },
+      {
+        "a": "3accdafbe7c0",
+        "b": "10e559541249",
+        "hamming": 0
+      },
+      {
+        "a": "0de1c92cc839",
+        "b": "f4f4a337677f",
+        "hamming": 0
+      },
+      {
+        "a": "94a114a458c2",
+        "b": "153596a859e4",
+        "hamming": 0
+      },
+      {
+        "a": "dd3185b388e2",
+        "b": "3f0d98f231c1",
+        "hamming": 0
+      },
+      {
+        "a": "665a5085ff6d",
+        "b": "2faa4f6e5987",
+        "hamming": 0
+      },
+      {
+        "a": "8d08325c9a5f",
+        "b": "81e79f0dafc6",
+        "hamming": 0
+      },
+      {
+        "a": "78188b834d42",
+        "b": "6644c3635ca8",
+        "hamming": 0
+      },
+      {
+        "a": "ac4f4ba563e9",
+        "b": "60f831df6f33",
+        "hamming": 0
+      },
+      {
+        "a": "688e536f50fa",
+        "b": "6e2a72e53331",
+        "hamming": 0
+      },
+      {
+        "a": "e4b289f1360e",
+        "b": "c97ce7047353",
+        "hamming": 0
+      },
+      {
+        "a": "4b6671c65ca2",
+        "b": "af24be51f775",
+        "hamming": 1
+      },
+      {
+        "a": "a0ea1fc32d30",
+        "b": "8caae904f9f9",
+        "hamming": 0
+      },
+      {
+        "a": "7acf5486fa75",
+        "b": "68fed3f90c1f",
+        "hamming": 0
+      },
+      {
+        "a": "f087ee7a3a43",
+        "b": "513d965e784e",
+        "hamming": 0
+      },
+      {
+        "a": "ad855714c7f9",
+        "b": "60550175621a",
+        "hamming": 1
+      },
+      {
+        "a": "caf31caf7c28",
+        "b": "bc7cc916971f",
+        "hamming": 0
+      },
+      {
+        "a": "faf3e07319c1",
+        "b": "5cf6403a445a",
+        "hamming": 0
+      },
+      {
+        "a": "70defa27d3ea",
+        "b": "dac04c9c0fc5",
+        "hamming": 0
+      },
+      {
+        "a": "fb7c905f197b",
+        "b": "83e25cf851bd",
+        "hamming": 0
+      },
+      {
+        "a": "87cf12261c0c",
+        "b": "0009f7894941",
+        "hamming": 0
+      },
+      {
+        "a": "32f4753402fe",
+        "b": "649d51970f63",
+        "hamming": 0
+      },
+      {
+        "a": "fc250b61a34c",
+        "b": "7f9ab8b74133",
+        "hamming": 0
+      },
+      {
+        "a": "612a4c7e75cb",
+        "b": "b6282b8c1c4e",
+        "hamming": 2
+      },
+      {
+        "a": "130594215906",
+        "b": "69f32d736195",
+        "hamming": 0
+      },
+      {
+        "a": "65fc355482c6",
+        "b": "3c1633bb5f2a",
+        "hamming": 0
+      },
+      {
+        "a": "68e5cc3f67ad",
+        "b": "f2d7c46d16e1",
+        "hamming": 0
+      },
+      {
+        "a": "da3312e94bf6",
+        "b": "da77022c453c",
+        "hamming": 2
+      },
+      {
+        "a": "95f29b0530a9",
+        "b": "8dc0c5f810fd",
+        "hamming": 0
+      },
+      {
+        "a": "d1674771f5b1",
+        "b": "e634345890eb",
+        "hamming": 0
+      },
+      {
+        "a": "4e246fe7231f",
+        "b": "565ab5c68b54",
+        "hamming": 0
+      },
+      {
+        "a": "18e4a6955795",
+        "b": "dd524ed9f037",
+        "hamming": 0
+      },
+      {
+        "a": "57fedbe30ad6",
+        "b": "ca9f5c6a3704",
+        "hamming": 0
+      },
+      {
+        "a": "26d5d15208cc",
+        "b": "9bf93e164cd4",
+        "hamming": 2
+      },
+      {
+        "a": "e2ed21eade94",
+        "b": "e5bbe87e439d",
+        "hamming": 2
+      },
+      {
+        "a": "79ac0ed47d4d",
+        "b": "a9d8ef972011",
+        "hamming": 0
+      },
+      {
+        "a": "2dcf1f40345f",
+        "b": "5e889ec614aa",
+        "hamming": 0
+      },
+      {
+        "a": "7373dfa0188f",
+        "b": "9d1c9fe8764f",
+        "hamming": 0
+      },
+      {
+        "a": "2c8acbd8969d",
+        "b": "fc13f9478a25",
+        "hamming": 0
+      },
+      {
+        "a": "5ebc922decb2",
+        "b": "a8db8f03de4e",
+        "hamming": 0
+      },
+      {
+        "a": "8d9aa2014ffc",
+        "b": "05b225032931",
+        "hamming": 0
+      },
+      {
+        "a": "f7ffd4e08c05",
+        "b": "e884c9218531",
+        "hamming": 0
+      },
+      {
+        "a": "a019b30fe15a",
+        "b": "42f984510131",
+        "hamming": 0
+      },
+      {
+        "a": "a956caea4e96",
+        "b": "6825d283add2",
+        "hamming": 0
+      },
+      {
+        "a": "7d32b209ad51",
+        "b": "eb518195a083",
+        "hamming": 0
+      },
+      {
+        "a": "e3e16fce2665",
+        "b": "1a229abf8ab7",
+        "hamming": 0
+      },
+      {
+        "a": "8faed074577d",
+        "b": "66b1a251ae13",
+        "hamming": 0
+      },
+      {
+        "a": "fe289bc9e525",
+        "b": "6d70641abf43",
+        "hamming": 0
+      },
+      {
+        "a": "0dfbc0e490cf",
+        "b": "be1d2b79a7be",
+        "hamming": 0
+      },
+      {
+        "a": "c0add7466f8a",
+        "b": "f5dee4f5277d",
+        "hamming": 0
+      },
+      {
+        "a": "1cf9b61e8b69",
+        "b": "bc7c454a8bde",
+        "hamming": 0
+      },
+      {
+        "a": "99858822c933",
+        "b": "e7384dab5e0d",
+        "hamming": 0
+      },
+      {
+        "a": "97ec1726f245",
+        "b": "b28f960efc7a",
+        "hamming": 0
+      },
+      {
+        "a": "812b60c9d167",
+        "b": "0597a440e2fa",
+        "hamming": 0
+      },
+      {
+        "a": "d9e9b445f78a",
+        "b": "985b38a7651d",
+        "hamming": 0
+      },
+      {
+        "a": "b5ec39d92731",
+        "b": "81aa123ff752",
+        "hamming": 0
+      },
+      {
+        "a": "d11630b5cd12",
+        "b": "8830490dc75d",
+        "hamming": 0
+      },
+      {
+        "a": "9c74ce5a4b3b",
+        "b": "d1c3cc1ac421",
+        "hamming": 0
+      },
+      {
+        "a": "ac97e5b00f3e",
+        "b": "4d02fdd9ab36",
+        "hamming": 0
+      },
+      {
+        "a": "0fc043b68591",
+        "b": "1953f04cfc3b",
+        "hamming": 0
+      },
+      {
+        "a": "04643f008b4f",
+        "b": "3cff8c37ff0e",
+        "hamming": 0
+      },
+      {
+        "a": "95a4f31256c8",
+        "b": "0589c77dae93",
+        "hamming": 0
+      },
+      {
+        "a": "43f7ae78c4d7",
+        "b": "fcce9ff8f016",
+        "hamming": 2
+      },
+      {
+        "a": "2bde61c12c64",
+        "b": "6296a8168219",
+        "hamming": 0
+      },
+      {
+        "a": "a3b7fd1d3a5f",
+        "b": "2642793fd252",
+        "hamming": 0
+      },
+      {
+        "a": "fbde94e1646b",
+        "b": "01f93fbf977a",
+        "hamming": 0
+      },
+      {
+        "a": "7e923560c231",
+        "b": "d9a51c3330e8",
+        "hamming": 2
+      },
+      {
+        "a": "a128a6b1a1bd",
+        "b": "2ba07391ea70",
+        "hamming": 0
+      },
+      {
+        "a": "db0b0723eebe",
+        "b": "4eb8efc3300b",
+        "hamming": 0
+      },
+      {
+        "a": "da7d9b032064",
+        "b": "9331f83d5402",
+        "hamming": 0
+      },
+      {
+        "a": "c66bff03b04d",
+        "b": "7771643ec64d",
+        "hamming": 0
+      },
+      {
+        "a": "52c6a5ba517b",
+        "b": "347d850b5634",
+        "hamming": 2
+      },
+      {
+        "a": "ff4e514a0fd7",
+        "b": "5ad100513b64",
+        "hamming": 0
+      },
+      {
+        "a": "1618f83619cc",
+        "b": "3669f2f70e09",
+        "hamming": 0
+      },
+      {
+        "a": "d3e5dd11b925",
+        "b": "4aafe2d685a3",
+        "hamming": 0
+      },
+      {
+        "a": "a0ae9c938ed3",
+        "b": "bcec744f9638",
+        "hamming": 0
+      },
+      {
+        "a": "775375bae991",
+        "b": "d82b30059b38",
+        "hamming": 0
+      },
+      {
+        "a": "a8f74e4b7ec0",
+        "b": "d159a6108822",
+        "hamming": 0
+      },
+      {
+        "a": "04bc18719893",
+        "b": "1ad4c9581344",
+        "hamming": 0
+      },
+      {
+        "a": "7b9f1a4926d9",
+        "b": "d3d6aa56caa5",
+        "hamming": 0
+      },
+      {
+        "a": "5ce1114cbbb3",
+        "b": "2e114e807a77",
+        "hamming": 0
+      },
+      {
+        "a": "588762b0443f",
+        "b": "7ad671c784f0",
+        "hamming": 0
+      },
+      {
+        "a": "0ed304d1e3ab",
+        "b": "fb6b72231c1c",
+        "hamming": 0
+      },
+      {
+        "a": "da2e8bd5592b",
+        "b": "d78fe5c49543",
+        "hamming": 0
+      },
+      {
+        "a": "c3f696dfe1f6",
+        "b": "bf90a4c3568c",
+        "hamming": 0
+      },
+      {
+        "a": "9ed1a698eb71",
+        "b": "1db4092f4304",
+        "hamming": 0
+      },
+      {
+        "a": "037dec490353",
+        "b": "17c58d4d7f43",
+        "hamming": 0
+      },
+      {
+        "a": "bade96ac5d35",
+        "b": "9dbfc3351073",
+        "hamming": 2
+      },
+      {
+        "a": "d949afcda65c",
+        "b": "745a59836064",
+        "hamming": 0
+      },
+      {
+        "a": "46f070ba8e15",
+        "b": "6d48dde6a838",
+        "hamming": 0
+      },
+      {
+        "a": "692068a9c87f",
+        "b": "6a36068ce2dc",
+        "hamming": 0
+      },
+      {
+        "a": "ea58b0e46805",
+        "b": "4db496e0e318",
+        "hamming": 0
+      },
+      {
+        "a": "a7284ffe2cce",
+        "b": "22aafe85ede2",
+        "hamming": 0
+      },
+      {
+        "a": "d8a3cfca4858",
+        "b": "4643c1183a3c",
+        "hamming": 0
+      },
+      {
+        "a": "e7858181a2e6",
+        "b": "fe65417bd4df",
+        "hamming": 0
+      },
+      {
+        "a": "51ba81ed5c6e",
+        "b": "92a1279b49cc",
+        "hamming": 0
+      },
+      {
+        "a": "14342b643e6d",
+        "b": "acfee0b40f77",
+        "hamming": 0
+      },
+      {
+        "a": "de08ec879030",
+        "b": "c47c657fb3dd",
+        "hamming": 0
+      },
+      {
+        "a": "a14e60ac0ea2",
+        "b": "8d91259db542",
+        "hamming": 0
+      },
+      {
+        "a": "3b129d5a72d9",
+        "b": "4f5bdc05439f",
+        "hamming": 0
+      },
+      {
+        "a": "a1161c2b4e6f",
+        "b": "a7b9c757d185",
+        "hamming": 0
+      },
+      {
+        "a": "e020f43d4488",
+        "b": "15f7517f2eb7",
+        "hamming": 0
+      },
+      {
+        "a": "71a41cc7d4e0",
+        "b": "2810a541781f",
+        "hamming": 0
+      },
+      {
+        "a": "7687b433dd62",
+        "b": "192349bf5ef6",
+        "hamming": 0
+      },
+      {
+        "a": "80b2a000f283",
+        "b": "85584ecf9f2c",
+        "hamming": 2
+      },
+      {
+        "a": "cf99feac812f",
+        "b": "c8d93da67458",
+        "hamming": 0
+      },
+      {
+        "a": "538b294d6b53",
+        "b": "e88deb917771",
+        "hamming": 0
+      },
+      {
+        "a": "cd87217cc3a1",
+        "b": "8dc39460e5c9",
+        "hamming": 0
+      },
+      {
+        "a": "a5b2736c28c8",
+        "b": "7a9afc2a8b31",
+        "hamming": 0
+      },
+      {
+        "a": "803ac1697422",
+        "b": "9e2dbddd089e",
+        "hamming": 0
+      },
+      {
+        "a": "87c59e98b57a",
+        "b": "0d88d56a9817",
+        "hamming": 0
+      },
+      {
+        "a": "f95fa1c59bda",
+        "b": "edae39f81a28",
+        "hamming": 0
+      },
+      {
+        "a": "6b9f1f1886c0",
+        "b": "541bfaa7a528",
+        "hamming": 0
+      },
+      {
+        "a": "eab393f33f84",
+        "b": "5a61db03509c",
+        "hamming": 0
+      },
+      {
+        "a": "8a5f6328f6ec",
+        "b": "1ab825d789bc",
+        "hamming": 0
+      },
+      {
+        "a": "9f8a3783ec89",
+        "b": "d500f41825d9",
+        "hamming": 0
+      },
+      {
+        "a": "010256139ac7",
+        "b": "8423f7a8bdc6",
+        "hamming": 0
+      },
+      {
+        "a": "ba9619b3b31f",
+        "b": "07146c2ed67c",
+        "hamming": 0
+      },
+      {
+        "a": "cbeacd84f557",
+        "b": "3496b76f047f",
+        "hamming": 0
+      },
+      {
+        "a": "d42a50b28d3a",
+        "b": "8654e44ce177",
+        "hamming": 0
+      },
+      {
+        "a": "89e516407d2d",
+        "b": "3d81f350ec03",
+        "hamming": 0
+      },
+      {
+        "a": "10c76253a435",
+        "b": "746229d80de2",
+        "hamming": 0
+      },
+      {
+        "a": "5d1c533a4d2c",
+        "b": "c222c03756e7",
+        "hamming": 0
+      },
+      {
+        "a": "f97c7a95c963",
+        "b": "53d20dfc2416",
+        "hamming": 0
+      },
+      {
+        "a": "665c4fd64d54",
+        "b": "8a0ea6a1f515",
+        "hamming": 0
+      },
+      {
+        "a": "870e068fa90b",
+        "b": "5876ebf9af00",
+        "hamming": 0
+      },
+      {
+        "a": "261424ad1b40",
+        "b": "601b587710ae",
+        "hamming": 0
+      },
+      {
+        "a": "1fee249459e8",
+        "b": "24560cc8aae7",
+        "hamming": 0
+      },
+      {
+        "a": "6d22cbfd96c4",
+        "b": "90ff8ef5193c",
+        "hamming": 0
+      },
+      {
+        "a": "628886db7a65",
+        "b": "6d30fda033b1",
+        "hamming": 0
+      },
+      {
+        "a": "436c476489fa",
+        "b": "21dc3b92f170",
+        "hamming": 0
+      },
+      {
+        "a": "f206dbe02d32",
+        "b": "bee7a41d6594",
+        "hamming": 0
+      }
+    ],
+    "n_pairs": 1168
+  },
+  "summary": {
+    "exact_matches_internal": 0,
+    "exact_matches_cds": 0,
+    "perceptual_matches_internal": 1,
+    "perceptual_matches_cds": 0
+  }
+}

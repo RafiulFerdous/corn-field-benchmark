@@ -1,0 +1,16 @@
+{
+  "node_id": "s6ru5",
+  "project_title": "CD&amp;S Dataset",
+  "osf_url": "https://osf.io/s6ru5/",
+  "dataset_url": "https://osf.io/s6ru5/",
+  "paper": "https://arxiv.org/abs/2110.12084",
+  "citation": "Ahmad, A., Saraswat, D., El Gamal, A., & Johal, G. (2021). CD&S Dataset: Handheld Imagery Dataset Acquired Under Field Conditions for Corn Disease Identification and Severity Estimation. arXiv:2110.12084.",
+  "downloaded_folders": [
+    "Dataset_Original"
+  ],
+  "license_note": "The OSF project does not expose an explicit license field. Cite the CD&S paper; use for non-commercial research and verify terms with the authors before redistribution.",
+  "download_manifest": "data\\external\\cds\\download_manifest.csv",
+  "downloaded": 1522,
+  "skipped": 49,
+  "failed": 0
+}

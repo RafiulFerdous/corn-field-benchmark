@@ -1,0 +1,4 @@
+# Optional: TensorFlow/Keras pipeline (secondary; see README for caveats).
+# On native Windows, TensorFlow 2.11+ has no GPU support; use the PyTorch stack for training.
+tensorflow==2.21.0
+keras==3.15.1

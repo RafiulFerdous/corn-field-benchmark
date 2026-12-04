@@ -1,0 +1,13 @@
+model: custom_cnn
+run_name: custom_cnn_fold3
+seed: 42
+img_size: 224
+batch_size: 32
+epochs: 40
+patience: 8
+num_classes: 4
+learning_rate: 0.001
+dropout: 0.3
+augmentation: true
+split: data/splits/split_fold_3.csv
+output_dir: experiments/runs

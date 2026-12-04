@@ -1,0 +1,2400 @@
+{
+  "dataset": {
+    "name": "CD&S (Corn Disease and Severity)",
+    "manifest": "data\\external\\cds\\manifest.csv",
+    "n_images": 1571,
+    "n_excluded_leakage_flagged": 0,
+    "n_known": 1020,
+    "n_unknown": 551,
+    "class_counts": {
+      "northern_leaf_spot": 551,
+      "gray_leaf_spot": 523,
+      "northern_leaf_blight": 497
+    },
+    "by_cds_split": {
+      "train": 786,
+      "test": 785
+    },
+    "known_classes": [
+      "gray_leaf_spot",
+      "northern_leaf_blight"
+    ],
+    "unknown_class": "northern_leaf_spot",
+    "class_order": [
+      "gray_leaf_spot",
+      "common_rust",
+      "healthy",
+      "northern_leaf_blight"
+    ]
+  },
+  "n_checkpoints": 5,
+  "tta": true,
+  "seed": 42,
+  "leakage": {
+    "training_images": 4188,
+    "external_images": 1571,
+    "exact_sha256_matches": [],
+    "perceptual_matches": [],
+    "thresholds": {
+      "phash_hamming": 8,
+      "training_phash_hamming": 10
+    },
+    "summary": {
+      "exact_matches": 0,
+      "perceptual_matches": 0,
+      "external_images_with_perceptual_match": 0,
+      "training_images": 4188
+    },
+    "within_external_duplicates": {
+      "threshold": 8,
+      "pairs": [
+        {
+          "a": "aa16ddbf3d08",
+          "b": "4e78ff6060ab",
+          "hamming": 6
+        },
+        {
+          "a": "5b5f63a91b60",
+          "b": "3d88cb6b7100",
+          "hamming": 7
+        },
+        {
+          "a": "5b5f63a91b60",
+          "b": "d0c016755424",
+          "hamming": 8
+        },
+        {
+          "a": "b8e27eb7e0a0",
+          "b": "86bbf3a9081a",
+          "hamming": 6
+        },
+        {
+          "a": "23b64bac8ea8",
+          "b": "613a53ef1017",
+          "hamming": 6
+        },
+        {
+          "a": "d67b8a95a847",
+          "b": "d895241b2314",
+          "hamming": 6
+        },
+        {
+          "a": "0dd5a864091d",
+          "b": "be44d357aab0",
+          "hamming": 8
+        }
+      ],
+      "n_pairs": 7
+    }
+  },
+  "per_fold": [
+    {
+      "fold": 0,
+      "run": "efficientnet_b0_fold0_cwls",
+      "closed_set": {
+        "n": 1020,
+        "accuracy_full": 0.5166666666666667,
+        "accuracy_full_ci95": [
+          0.48723039215686276,
+          0.5470588235294118
+        ],
+        "macro_f1_full": 0.46743191940932055,
+        "macro_f1_full_ci95": [
+          0.4413110095037157,
+          0.492247351726899
+        ],
+        "accuracy_restricted": 0.5980392156862745,
+        "accuracy_restricted_ci95": [
+          0.5676225490196078,
+          0.6284313725490196
+        ],
+        "macro_f1_restricted": 0.5316615599634468,
+        "macro_f1_restricted_ci95": [
+          0.5000570970727277,
+          0.5636186432519569
+        ],
+        "per_class_restricted": {
+          "gray_leaf_spot": {
+            "precision": 1.0,
+            "recall": 0.21606118546845124,
+            "f1-score": 0.3553459119496855,
+            "support": 523.0
+          },
+          "northern_leaf_blight": {
+            "precision": 0.5479603087100331,
+            "recall": 1.0,
+            "f1-score": 0.707977207977208,
+            "support": 497.0
+          },
+          "accuracy": 0.5980392156862745,
+          "macro avg": {
+            "precision": 0.7739801543550165,
+            "recall": 0.6080305927342257,
+            "f1-score": 0.5316615599634468,
+            "support": 1020.0
+          },
+          "weighted avg": {
+            "precision": 0.779741444538124,
+            "recall": 0.5980392156862745,
+            "f1-score": 0.5271672395238803,
+            "support": 1020.0
+          }
+        },
+        "confusion_full_2x4": [
+          [
+            44,
+            220,
+            0,
+            259
+          ],
+          [
+            0,
+            14,
+            0,
+            483
+          ]
+        ],
+        "confusion_restricted_2x2": [
+          [
+            113,
+            410
+          ],
+          [
+            0,
+            497
+          ]
+        ],
+        "pred_distribution_full": {
+          "gray_leaf_spot": 44,
+          "common_rust": 234,
+          "healthy": 0,
+          "northern_leaf_blight": 742
+        },
+        "by_cds_split": {
+          "test": {
+            "n": 509,
+            "accuracy_full": 0.5206286836935167,
+            "accuracy_restricted": 0.5972495088408645
+          },
+          "train": {
+            "n": 511,
+            "accuracy_full": 0.512720156555773,
+            "accuracy_restricted": 0.598825831702544
+          }
+        }
+      },
+      "open_set": {
+        "n_known": 1020,
+        "n_unknown": 551,
+        "auroc_msp": 0.5726949218889007,
+        "auroc_msp_ci95": [
+          0.5440695656644626,
+          0.6013600370607799
+        ],
+        "aupr_msp": 0.3712817107533391,
+        "unknown_recall_at_95_known_acceptance": 0.019963702359346643,
+        "known_acceptance_at_95_unknown_recall": 0.1637254901960784,
+        "threshold_at_95_known_acceptance": 0.5710186958312988,
+        "threshold_at_95_unknown_recall": 0.10493546724319458,
+        "tnr_at_95tpr": 0.1637254901960784,
+        "known_score_mean": 0.2873939573764801,
+        "unknown_score_mean": 0.32200512290000916,
+        "unknown_as_known_rate": 0.3720508166969147,
+        "unknown_as_nlb_rate": 0.3647912885662432,
+        "unknown_as_gls_rate": 0.007259528130671506,
+        "unknown_pred_distribution": {
+          "gray_leaf_spot": 4,
+          "common_rust": 346,
+          "healthy": 0,
+          "northern_leaf_blight": 201
+        },
+        "known_pred_distribution": {
+          "gray_leaf_spot": 44,
+          "common_rust": 234,
+          "healthy": 0,
+          "northern_leaf_blight": 742
+        },
+        "risk_coverage_known": [
+          {
+            "coverage": 1.0,
+            "known_selective_accuracy": 0.5166666666666667,
+            "n_known": 1020
+          },
+          {
+            "coverage": 0.95,
+            "known_selective_accuracy": 0.5356037151702786,
+            "n_known": 969
+          },
+          {
+            "coverage": 0.9,
+            "known_selective_accuracy": 0.55119825708061,
+            "n_known": 918
+          },
+          {
+            "coverage": 0.85,
+            "known_selective_accuracy": 0.5743944636678201,
+            "n_known": 867
+          },
+          {
+            "coverage": 0.8,
+            "known_selective_accuracy": 0.5992647058823529,
+            "n_known": 816
+          },
+          {
+            "coverage": 0.75,
+            "known_selective_accuracy": 0.6222222222222222,
+            "n_known": 765
+          },
+          {
+            "coverage": 0.7,
+            "known_selective_accuracy": 0.6470588235294118,
+            "n_known": 714
+          },
+          {
+            "coverage": 0.6,
+            "known_selective_accuracy": 0.7009803921568627,
+            "n_known": 612
+          },
+          {
+            "coverage": 0.5,
+            "known_selective_accuracy": 0.7490196078431373,
+            "n_known": 510
+          }
+        ],
+        "rejection_curve": [
+          {
+            "known_coverage": 1.0,
+            "unknown_rejection_rate": 0.0,
+            "threshold_unknown_score": 0.6692880988121033
+          },
+          {
+            "known_coverage": 0.95,
+            "unknown_rejection_rate": 0.023593466424682397,
+            "threshold_unknown_score": 0.5696033239364624
+          },
+          {
+            "known_coverage": 0.9,
+            "unknown_rejection_rate": 0.0780399274047187,
+            "threshold_unknown_score": 0.533558189868927
+          },
+          {
+            "known_coverage": 0.85,
+            "unknown_rejection_rate": 0.13611615245009073,
+            "threshold_unknown_score": 0.5014041662216187
+          },
+          {
+            "known_coverage": 0.8,
+            "unknown_rejection_rate": 0.21234119782214156,
+            "threshold_unknown_score": 0.4691394567489624
+          },
+          {
+            "known_coverage": 0.75,
+            "unknown_rejection_rate": 0.26497277676951,
+            "threshold_unknown_score": 0.432620108127594
+          },
+          {
+            "known_coverage": 0.7,
+            "unknown_rejection_rate": 0.33575317604355714,
+            "threshold_unknown_score": 0.3877701163291931
+          },
+          {
+            "known_coverage": 0.6,
+            "unknown_rejection_rate": 0.484573502722323,
+            "threshold_unknown_score": 0.3194352686405182
+          },
+          {
+            "known_coverage": 0.5,
+            "unknown_rejection_rate": 0.6370235934664247,
+            "threshold_unknown_score": 0.2546119689941406
+          }
+        ],
+        "operating_point_note": "unknown_recall_at_95_known_acceptance is the deployment-relevant number: reject at most 5% of GLS/NLB images, then measure the fraction of NLS rejected. known_acceptance_at_95_unknown_recall is the opposite operating point."
+      },
+      "calibration": {
+        "ece": 0.1966005066738409,
+        "mce": 0.335368601175455,
+        "brier": 0.6363654997913003,
+        "nll": 1.1736938953399658,
+        "bins": [
+          {
+            "bin_lower": 0.0,
+            "bin_upper": 0.06666666666666667,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.06666666666666667,
+            "bin_upper": 0.13333333333333333,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.13333333333333333,
+            "bin_upper": 0.2,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "count": 2,
+            "avg_confidence": 0.3314094543457031,
+            "accuracy": 0.5
+          },
+          {
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "count": 25,
+            "avg_confidence": 0.37852755188941956,
+            "accuracy": 0.16
+          },
+          {
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "count": 76,
+            "avg_confidence": 0.4411001205444336,
+            "accuracy": 0.21052631578947367
+          },
+          {
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "count": 104,
+            "avg_confidence": 0.4988301396369934,
+            "accuracy": 0.16346153846153846
+          },
+          {
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "count": 84,
+            "avg_confidence": 0.5653533339500427,
+            "accuracy": 0.25
+          },
+          {
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "count": 104,
+            "avg_confidence": 0.6334947347640991,
+            "accuracy": 0.3557692307692308
+          },
+          {
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "count": 96,
+            "avg_confidence": 0.703441321849823,
+            "accuracy": 0.4270833333333333
+          },
+          {
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "count": 139,
+            "avg_confidence": 0.7697356343269348,
+            "accuracy": 0.5755395683453237
+          },
+          {
+            "bin_lower": 0.8,
+            "bin_upper": 0.8666666666666667,
+            "count": 152,
+            "avg_confidence": 0.8321360349655151,
+            "accuracy": 0.7039473684210527
+          },
+          {
+            "bin_lower": 0.8666666666666667,
+            "bin_upper": 0.9333333333333333,
+            "count": 179,
+            "avg_confidence": 0.9003897905349731,
+            "accuracy": 0.8379888268156425
+          },
+          {
+            "bin_lower": 0.9333333333333333,
+            "bin_upper": 1.0,
+            "count": 59,
+            "avg_confidence": 0.9454067945480347,
+            "accuracy": 0.8983050847457628
+          }
+        ],
+        "temperature_cv": {
+          "temperature_mean": 1.6492242045449523,
+          "temperature_std": 0.018052398289150205,
+          "ece_mean": 0.1321758034766889,
+          "ece_std": 0.04590925894250696,
+          "folds": [
+            {
+              "temperature": 1.6618908497165552,
+              "ece": 0.08683425816250784,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.6629558690110129,
+              "ece": 0.09116302708200381,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.6186371693685393,
+              "ece": 0.12266467234083249,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.6535784783021845,
+              "ece": 0.1820035928896829,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.6490586563264686,
+              "ece": 0.17821346690841744,
+              "n_test": 204
+            }
+          ],
+          "note": "T is fitted on 4/5 of the CD&S known set and evaluated on the held-out 1/5; this is target-domain calibration, not a source-only result."
+        }
+      }
+    },
+    {
+      "fold": 1,
+      "run": "efficientnet_b0_fold1_cwls",
+      "closed_set": {
+        "n": 1020,
+        "accuracy_full": 0.49411764705882355,
+        "accuracy_full_ci95": [
+          0.46468137254901964,
+          0.5245098039215687
+        ],
+        "macro_f1_full": 0.40247959297774794,
+        "macro_f1_full_ci95": [
+          0.38195606867862786,
+          0.42264284378549904
+        ],
+        "accuracy_restricted": 0.5774509803921568,
+        "accuracy_restricted_ci95": [
+          0.5470588235294118,
+          0.6078676470588235
+        ],
+        "macro_f1_restricted": 0.49836542575952075,
+        "macro_f1_restricted_ci95": [
+          0.46767890010363633,
+          0.5271800203399067
+        ],
+        "per_class_restricted": {
+          "gray_leaf_spot": {
+            "precision": 1.0,
+            "recall": 0.17590822179732313,
+            "f1-score": 0.2991869918699187,
+            "support": 523.0
+          },
+          "northern_leaf_blight": {
+            "precision": 0.5355603448275862,
+            "recall": 1.0,
+            "f1-score": 0.6975438596491228,
+            "support": 497.0
+          },
+          "accuracy": 0.5774509803921568,
+          "macro avg": {
+            "precision": 0.7677801724137931,
+            "recall": 0.5879541108986616,
+            "f1-score": 0.49836542575952075,
+            "support": 1020.0
+          },
+          "weighted avg": {
+            "precision": 0.7736995013522651,
+            "recall": 0.5774509803921568,
+            "f1-score": 0.49328832842507986,
+            "support": 1020.0
+          }
+        },
+        "confusion_full_2x4": [
+          [
+            19,
+            166,
+            0,
+            338
+          ],
+          [
+            0,
+            12,
+            0,
+            485
+          ]
+        ],
+        "confusion_restricted_2x2": [
+          [
+            92,
+            431
+          ],
+          [
+            0,
+            497
+          ]
+        ],
+        "pred_distribution_full": {
+          "gray_leaf_spot": 19,
+          "common_rust": 178,
+          "healthy": 0,
+          "northern_leaf_blight": 823
+        },
+        "by_cds_split": {
+          "test": {
+            "n": 509,
+            "accuracy_full": 0.4950884086444008,
+            "accuracy_restricted": 0.593320235756385
+          },
+          "train": {
+            "n": 511,
+            "accuracy_full": 0.4931506849315068,
+            "accuracy_restricted": 0.5616438356164384
+          }
+        }
+      },
+      "open_set": {
+        "n_known": 1020,
+        "n_unknown": 551,
+        "auroc_msp": 0.6434539696096224,
+        "auroc_msp_ci95": [
+          0.616842037675207,
+          0.6723809466255758
+        ],
+        "aupr_msp": 0.42996177468691477,
+        "unknown_recall_at_95_known_acceptance": 0.045372050816696916,
+        "known_acceptance_at_95_unknown_recall": 0.20980392156862748,
+        "threshold_at_95_known_acceptance": 0.5425110459327698,
+        "threshold_at_95_unknown_recall": 0.09593433141708374,
+        "tnr_at_95tpr": 0.20980392156862748,
+        "known_score_mean": 0.24572713673114777,
+        "unknown_score_mean": 0.3160702884197235,
+        "unknown_as_known_rate": 0.47731397459165154,
+        "unknown_as_nlb_rate": 0.47186932849364793,
+        "unknown_as_gls_rate": 0.0054446460980036296,
+        "unknown_pred_distribution": {
+          "gray_leaf_spot": 3,
+          "common_rust": 288,
+          "healthy": 0,
+          "northern_leaf_blight": 260
+        },
+        "known_pred_distribution": {
+          "gray_leaf_spot": 19,
+          "common_rust": 178,
+          "healthy": 0,
+          "northern_leaf_blight": 823
+        },
+        "risk_coverage_known": [
+          {
+            "coverage": 1.0,
+            "known_selective_accuracy": 0.49411764705882355,
+            "n_known": 1020
+          },
+          {
+            "coverage": 0.95,
+            "known_selective_accuracy": 0.5128998968008256,
+            "n_known": 969
+          },
+          {
+            "coverage": 0.9,
+            "known_selective_accuracy": 0.5337690631808278,
+            "n_known": 918
+          },
+          {
+            "coverage": 0.85,
+            "known_selective_accuracy": 0.5594002306805075,
+            "n_known": 867
+          },
+          {
+            "coverage": 0.8,
+            "known_selective_accuracy": 0.5894607843137255,
+            "n_known": 816
+          },
+          {
+            "coverage": 0.75,
+            "known_selective_accuracy": 0.6091503267973856,
+            "n_known": 765
+          },
+          {
+            "coverage": 0.7,
+            "known_selective_accuracy": 0.6372549019607843,
+            "n_known": 714
+          },
+          {
+            "coverage": 0.6,
+            "known_selective_accuracy": 0.6977124183006536,
+            "n_known": 612
+          },
+          {
+            "coverage": 0.5,
+            "known_selective_accuracy": 0.7450980392156863,
+            "n_known": 510
+          }
+        ],
+        "rejection_curve": [
+          {
+            "known_coverage": 1.0,
+            "unknown_rejection_rate": 0.0018148820326678765,
+            "threshold_unknown_score": 0.6369975209236145
+          },
+          {
+            "known_coverage": 0.95,
+            "unknown_rejection_rate": 0.045372050816696916,
+            "threshold_unknown_score": 0.5425351858139038
+          },
+          {
+            "known_coverage": 0.9,
+            "unknown_rejection_rate": 0.1306715063520871,
+            "threshold_unknown_score": 0.49677833914756775
+          },
+          {
+            "known_coverage": 0.85,
+            "unknown_rejection_rate": 0.2159709618874773,
+            "threshold_unknown_score": 0.45007815957069397
+          },
+          {
+            "known_coverage": 0.8,
+            "unknown_rejection_rate": 0.2849364791288566,
+            "threshold_unknown_score": 0.41334909200668335
+          },
+          {
+            "known_coverage": 0.75,
+            "unknown_rejection_rate": 0.3956442831215971,
+            "threshold_unknown_score": 0.3648814857006073
+          },
+          {
+            "known_coverage": 0.7,
+            "unknown_rejection_rate": 0.47368421052631576,
+            "threshold_unknown_score": 0.328830361366272
+          },
+          {
+            "known_coverage": 0.6,
+            "unknown_rejection_rate": 0.5862068965517241,
+            "threshold_unknown_score": 0.26419058442115784
+          },
+          {
+            "known_coverage": 0.5,
+            "unknown_rejection_rate": 0.7422867513611615,
+            "threshold_unknown_score": 0.2031330168247223
+          }
+        ],
+        "operating_point_note": "unknown_recall_at_95_known_acceptance is the deployment-relevant number: reject at most 5% of GLS/NLB images, then measure the fraction of NLS rejected. known_acceptance_at_95_unknown_recall is the opposite operating point."
+      },
+      "calibration": {
+        "ece": 0.2601552353185766,
+        "mce": 0.4187544976792684,
+        "brier": 0.679280407132454,
+        "nll": 1.2319390773773193,
+        "bins": [
+          {
+            "bin_lower": 0.0,
+            "bin_upper": 0.06666666666666667,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.06666666666666667,
+            "bin_upper": 0.13333333333333333,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.13333333333333333,
+            "bin_upper": 0.2,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "count": 12,
+            "avg_confidence": 0.3750033378601074,
+            "accuracy": 0.16666666666666666
+          },
+          {
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "count": 46,
+            "avg_confidence": 0.4394625723361969,
+            "accuracy": 0.13043478260869565
+          },
+          {
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "count": 78,
+            "avg_confidence": 0.5002470016479492,
+            "accuracy": 0.10256410256410256
+          },
+          {
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "count": 82,
+            "avg_confidence": 0.5650959610939026,
+            "accuracy": 0.14634146341463414
+          },
+          {
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "count": 78,
+            "avg_confidence": 0.6366454362869263,
+            "accuracy": 0.23076923076923078
+          },
+          {
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "count": 109,
+            "avg_confidence": 0.7009165287017822,
+            "accuracy": 0.28440366972477066
+          },
+          {
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "count": 109,
+            "avg_confidence": 0.7702381014823914,
+            "accuracy": 0.45871559633027525
+          },
+          {
+            "bin_lower": 0.8,
+            "bin_upper": 0.8666666666666667,
+            "count": 154,
+            "avg_confidence": 0.8347580432891846,
+            "accuracy": 0.6428571428571429
+          },
+          {
+            "bin_lower": 0.8666666666666667,
+            "bin_upper": 0.9333333333333333,
+            "count": 275,
+            "avg_confidence": 0.9015944004058838,
+            "accuracy": 0.7490909090909091
+          },
+          {
+            "bin_lower": 0.9333333333333333,
+            "bin_upper": 1.0,
+            "count": 77,
+            "avg_confidence": 0.9452011585235596,
+            "accuracy": 0.935064935064935
+          }
+        ],
+        "temperature_cv": {
+          "temperature_mean": 1.8180836430121148,
+          "temperature_std": 0.018242418388413863,
+          "ece_mean": 0.14924004618443693,
+          "ece_std": 0.021644630379774987,
+          "folds": [
+            {
+              "temperature": 1.8252292883270929,
+              "ece": 0.12505555708034363,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.8344631320963154,
+              "ece": 0.14040826524005215,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.8033527351888263,
+              "ece": 0.13664705729952045,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.7942426804502654,
+              "ece": 0.16955624140945136,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.8331303789980726,
+              "ece": 0.17453310989281712,
+              "n_test": 204
+            }
+          ],
+          "note": "T is fitted on 4/5 of the CD&S known set and evaluated on the held-out 1/5; this is target-domain calibration, not a source-only result."
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "run": "efficientnet_b0_fold2_cwls",
+      "closed_set": {
+        "n": 1020,
+        "accuracy_full": 0.5186274509803922,
+        "accuracy_full_ci95": [
+          0.48723039215686276,
+          0.5470833333333334
+        ],
+        "macro_f1_full": 0.44537003860272995,
+        "macro_f1_full_ci95": [
+          0.4201591119235849,
+          0.47002697227700097
+        ],
+        "accuracy_restricted": 0.5882352941176471,
+        "accuracy_restricted_ci95": [
+          0.5568382352941177,
+          0.6176470588235294
+        ],
+        "macro_f1_restricted": 0.5177304964539007,
+        "macro_f1_restricted_ci95": [
+          0.48480642513015487,
+          0.5484023425715593
+        ],
+        "per_class_restricted": {
+          "gray_leaf_spot": {
+            "precision": 0.9813084112149533,
+            "recall": 0.20076481835564053,
+            "f1-score": 0.3333333333333333,
+            "support": 523.0
+          },
+          "northern_leaf_blight": {
+            "precision": 0.5421686746987951,
+            "recall": 0.9959758551307847,
+            "f1-score": 0.7021276595744681,
+            "support": 497.0
+          },
+          "accuracy": 0.5882352941176471,
+          "macro avg": {
+            "precision": 0.7617385429568742,
+            "recall": 0.5983703367432126,
+            "f1-score": 0.5177304964539007,
+            "support": 1020.0
+          },
+          "weighted avg": {
+            "precision": 0.767335421951688,
+            "recall": 0.5882352941176471,
+            "f1-score": 0.5130301766096509,
+            "support": 1020.0
+          }
+        },
+        "confusion_full_2x4": [
+          [
+            41,
+            158,
+            0,
+            324
+          ],
+          [
+            1,
+            8,
+            0,
+            488
+          ]
+        ],
+        "confusion_restricted_2x2": [
+          [
+            105,
+            418
+          ],
+          [
+            2,
+            495
+          ]
+        ],
+        "pred_distribution_full": {
+          "gray_leaf_spot": 42,
+          "common_rust": 166,
+          "healthy": 0,
+          "northern_leaf_blight": 812
+        },
+        "by_cds_split": {
+          "test": {
+            "n": 509,
+            "accuracy_full": 0.5088408644400786,
+            "accuracy_restricted": 0.5854616895874263
+          },
+          "train": {
+            "n": 511,
+            "accuracy_full": 0.5283757338551859,
+            "accuracy_restricted": 0.5909980430528375
+          }
+        }
+      },
+      "open_set": {
+        "n_known": 1020,
+        "n_unknown": 551,
+        "auroc_msp": 0.642649727767695,
+        "auroc_msp_ci95": [
+          0.6179533667836105,
+          0.6708107758545295
+        ],
+        "aupr_msp": 0.42070164084477113,
+        "unknown_recall_at_95_known_acceptance": 0.034482758620689655,
+        "known_acceptance_at_95_unknown_recall": 0.25098039215686274,
+        "threshold_at_95_known_acceptance": 0.5551348328590393,
+        "threshold_at_95_unknown_recall": 0.10549432039260864,
+        "tnr_at_95tpr": 0.25098039215686274,
+        "known_score_mean": 0.2469155341386795,
+        "unknown_score_mean": 0.3147721588611603,
+        "unknown_as_known_rate": 0.7622504537205081,
+        "unknown_as_nlb_rate": 0.7459165154264973,
+        "unknown_as_gls_rate": 0.016333938294010888,
+        "unknown_pred_distribution": {
+          "gray_leaf_spot": 9,
+          "common_rust": 131,
+          "healthy": 0,
+          "northern_leaf_blight": 411
+        },
+        "known_pred_distribution": {
+          "gray_leaf_spot": 42,
+          "common_rust": 166,
+          "healthy": 0,
+          "northern_leaf_blight": 812
+        },
+        "risk_coverage_known": [
+          {
+            "coverage": 1.0,
+            "known_selective_accuracy": 0.5186274509803922,
+            "n_known": 1020
+          },
+          {
+            "coverage": 0.95,
+            "known_selective_accuracy": 0.5345717234262126,
+            "n_known": 969
+          },
+          {
+            "coverage": 0.9,
+            "known_selective_accuracy": 0.5522875816993464,
+            "n_known": 918
+          },
+          {
+            "coverage": 0.85,
+            "known_selective_accuracy": 0.5732410611303345,
+            "n_known": 867
+          },
+          {
+            "coverage": 0.8,
+            "known_selective_accuracy": 0.5894607843137255,
+            "n_known": 816
+          },
+          {
+            "coverage": 0.75,
+            "known_selective_accuracy": 0.6222222222222222,
+            "n_known": 765
+          },
+          {
+            "coverage": 0.7,
+            "known_selective_accuracy": 0.6526610644257703,
+            "n_known": 714
+          },
+          {
+            "coverage": 0.6,
+            "known_selective_accuracy": 0.7107843137254902,
+            "n_known": 612
+          },
+          {
+            "coverage": 0.5,
+            "known_selective_accuracy": 0.7784313725490196,
+            "n_known": 510
+          }
+        ],
+        "rejection_curve": [
+          {
+            "known_coverage": 1.0,
+            "unknown_rejection_rate": 0.0,
+            "threshold_unknown_score": 0.6617306470870972
+          },
+          {
+            "known_coverage": 0.95,
+            "unknown_rejection_rate": 0.036297640653357534,
+            "threshold_unknown_score": 0.5516058206558228
+          },
+          {
+            "known_coverage": 0.9,
+            "unknown_rejection_rate": 0.1161524500907441,
+            "threshold_unknown_score": 0.5083605051040649
+          },
+          {
+            "known_coverage": 0.85,
+            "unknown_rejection_rate": 0.21415607985480944,
+            "threshold_unknown_score": 0.46279439330101013
+          },
+          {
+            "known_coverage": 0.8,
+            "unknown_rejection_rate": 0.2867513611615245,
+            "threshold_unknown_score": 0.4230654835700989
+          },
+          {
+            "known_coverage": 0.75,
+            "unknown_rejection_rate": 0.35571687840290384,
+            "threshold_unknown_score": 0.3767693340778351
+          },
+          {
+            "known_coverage": 0.7,
+            "unknown_rejection_rate": 0.44101633393829404,
+            "threshold_unknown_score": 0.3324481248855591
+          },
+          {
+            "known_coverage": 0.6,
+            "unknown_rejection_rate": 0.6079854809437386,
+            "threshold_unknown_score": 0.25080251693725586
+          },
+          {
+            "known_coverage": 0.5,
+            "unknown_rejection_rate": 0.7459165154264973,
+            "threshold_unknown_score": 0.19357147812843323
+          }
+        ],
+        "operating_point_note": "unknown_recall_at_95_known_acceptance is the deployment-relevant number: reject at most 5% of GLS/NLB images, then measure the fraction of NLS rejected. known_acceptance_at_95_unknown_recall is the opposite operating point."
+      },
+      "calibration": {
+        "ece": 0.23445699638595768,
+        "mce": 0.505357788754748,
+        "brier": 0.649954625574959,
+        "nll": 1.2138783931732178,
+        "bins": [
+          {
+            "bin_lower": 0.0,
+            "bin_upper": 0.06666666666666667,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.06666666666666667,
+            "bin_upper": 0.13333333333333333,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.13333333333333333,
+            "bin_upper": 0.2,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "count": 25,
+            "avg_confidence": 0.37018147110939026,
+            "accuracy": 0.12
+          },
+          {
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "count": 50,
+            "avg_confidence": 0.43951597809791565,
+            "accuracy": 0.3
+          },
+          {
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "count": 72,
+            "avg_confidence": 0.49996790289878845,
+            "accuracy": 0.19444444444444445
+          },
+          {
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "count": 81,
+            "avg_confidence": 0.565223217010498,
+            "accuracy": 0.24691358024691357
+          },
+          {
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "count": 77,
+            "avg_confidence": 0.6352279186248779,
+            "accuracy": 0.12987012987012986
+          },
+          {
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "count": 79,
+            "avg_confidence": 0.7035396695137024,
+            "accuracy": 0.2911392405063291
+          },
+          {
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "count": 114,
+            "avg_confidence": 0.7677693963050842,
+            "accuracy": 0.35964912280701755
+          },
+          {
+            "bin_lower": 0.8,
+            "bin_upper": 0.8666666666666667,
+            "count": 173,
+            "avg_confidence": 0.8359362483024597,
+            "accuracy": 0.653179190751445
+          },
+          {
+            "bin_lower": 0.8666666666666667,
+            "bin_upper": 0.9333333333333333,
+            "count": 269,
+            "avg_confidence": 0.9026218056678772,
+            "accuracy": 0.8104089219330854
+          },
+          {
+            "bin_lower": 0.9333333333333333,
+            "bin_upper": 1.0,
+            "count": 80,
+            "avg_confidence": 0.9461862444877625,
+            "accuracy": 0.9
+          }
+        ],
+        "temperature_cv": {
+          "temperature_mean": 1.820928416276341,
+          "temperature_std": 0.019558543127481703,
+          "ece_mean": 0.15795581887165705,
+          "ece_std": 0.022283543049136892,
+          "folds": [
+            {
+              "temperature": 1.8553390408121484,
+              "ece": 0.1243541825051401,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.8121844114239753,
+              "ece": 0.17068450737233254,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.8066558459592181,
+              "ece": 0.15560613777123247,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.8145316447327156,
+              "ece": 0.1550762838884896,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.815931138453647,
+              "ece": 0.1840579828210906,
+              "n_test": 204
+            }
+          ],
+          "note": "T is fitted on 4/5 of the CD&S known set and evaluated on the held-out 1/5; this is target-domain calibration, not a source-only result."
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "run": "efficientnet_b0_fold3_cwls",
+      "closed_set": {
+        "n": 1020,
+        "accuracy_full": 0.542156862745098,
+        "accuracy_full_ci95": [
+          0.5098039215686274,
+          0.5725490196078431
+        ],
+        "macro_f1_full": 0.48433520906925165,
+        "macro_f1_full_ci95": [
+          0.45360365118624674,
+          0.510034457392731
+        ],
+        "accuracy_restricted": 0.5941176470588235,
+        "accuracy_restricted_ci95": [
+          0.5607843137254902,
+          0.6245098039215686
+        ],
+        "macro_f1_restricted": 0.5254513089758343,
+        "macro_f1_restricted_ci95": [
+          0.4923539824520728,
+          0.5549144877051179
+        ],
+        "per_class_restricted": {
+          "gray_leaf_spot": {
+            "precision": 1.0,
+            "recall": 0.2084130019120459,
+            "f1-score": 0.3449367088607595,
+            "support": 523.0
+          },
+          "northern_leaf_blight": {
+            "precision": 0.5455543358946213,
+            "recall": 1.0,
+            "f1-score": 0.7059659090909091,
+            "support": 497.0
+          },
+          "accuracy": 0.5941176470588235,
+          "macro avg": {
+            "precision": 0.7727771679473107,
+            "recall": 0.6042065009560229,
+            "f1-score": 0.5254513089758343,
+            "support": 1020.0
+          },
+          "weighted avg": {
+            "precision": 0.7785691224898302,
+            "recall": 0.5941176470588235,
+            "f1-score": 0.5208499564238814,
+            "support": 1020.0
+          }
+        },
+        "confusion_full_2x4": [
+          [
+            69,
+            119,
+            0,
+            335
+          ],
+          [
+            0,
+            13,
+            0,
+            484
+          ]
+        ],
+        "confusion_restricted_2x2": [
+          [
+            109,
+            414
+          ],
+          [
+            0,
+            497
+          ]
+        ],
+        "pred_distribution_full": {
+          "gray_leaf_spot": 69,
+          "common_rust": 132,
+          "healthy": 0,
+          "northern_leaf_blight": 819
+        },
+        "by_cds_split": {
+          "test": {
+            "n": 509,
+            "accuracy_full": 0.5481335952848723,
+            "accuracy_restricted": 0.5893909626719057
+          },
+          "train": {
+            "n": 511,
+            "accuracy_full": 0.5362035225048923,
+            "accuracy_restricted": 0.598825831702544
+          }
+        }
+      },
+      "open_set": {
+        "n_known": 1020,
+        "n_unknown": 551,
+        "auroc_msp": 0.6303014127611116,
+        "auroc_msp_ci95": [
+          0.6008221464973291,
+          0.6585240810069193
+        ],
+        "aupr_msp": 0.4294789262433912,
+        "unknown_recall_at_95_known_acceptance": 0.06896551724137931,
+        "known_acceptance_at_95_unknown_recall": 0.2196078431372549,
+        "threshold_at_95_known_acceptance": 0.5437106490135193,
+        "threshold_at_95_unknown_recall": 0.09905505180358887,
+        "tnr_at_95tpr": 0.2196078431372549,
+        "known_score_mean": 0.248121976852417,
+        "unknown_score_mean": 0.3147192597389221,
+        "unknown_as_known_rate": 0.8294010889292196,
+        "unknown_as_nlb_rate": 0.809437386569873,
+        "unknown_as_gls_rate": 0.019963702359346643,
+        "unknown_pred_distribution": {
+          "gray_leaf_spot": 11,
+          "common_rust": 94,
+          "healthy": 0,
+          "northern_leaf_blight": 446
+        },
+        "known_pred_distribution": {
+          "gray_leaf_spot": 69,
+          "common_rust": 132,
+          "healthy": 0,
+          "northern_leaf_blight": 819
+        },
+        "risk_coverage_known": [
+          {
+            "coverage": 1.0,
+            "known_selective_accuracy": 0.542156862745098,
+            "n_known": 1020
+          },
+          {
+            "coverage": 0.95,
+            "known_selective_accuracy": 0.5593395252837977,
+            "n_known": 969
+          },
+          {
+            "coverage": 0.9,
+            "known_selective_accuracy": 0.579520697167756,
+            "n_known": 918
+          },
+          {
+            "coverage": 0.85,
+            "known_selective_accuracy": 0.5963091118800461,
+            "n_known": 867
+          },
+          {
+            "coverage": 0.8,
+            "known_selective_accuracy": 0.6115196078431373,
+            "n_known": 816
+          },
+          {
+            "coverage": 0.75,
+            "known_selective_accuracy": 0.6339869281045751,
+            "n_known": 765
+          },
+          {
+            "coverage": 0.7,
+            "known_selective_accuracy": 0.6638655462184874,
+            "n_known": 714
+          },
+          {
+            "coverage": 0.6,
+            "known_selective_accuracy": 0.7140522875816994,
+            "n_known": 612
+          },
+          {
+            "coverage": 0.5,
+            "known_selective_accuracy": 0.7725490196078432,
+            "n_known": 510
+          }
+        ],
+        "rejection_curve": [
+          {
+            "known_coverage": 1.0,
+            "unknown_rejection_rate": 0.0018148820326678765,
+            "threshold_unknown_score": 0.6692255735397339
+          },
+          {
+            "known_coverage": 0.95,
+            "unknown_rejection_rate": 0.06896551724137931,
+            "threshold_unknown_score": 0.542224109172821
+          },
+          {
+            "known_coverage": 0.9,
+            "unknown_rejection_rate": 0.132486388384755,
+            "threshold_unknown_score": 0.5049506425857544
+          },
+          {
+            "known_coverage": 0.85,
+            "unknown_rejection_rate": 0.20326678765880218,
+            "threshold_unknown_score": 0.46962103247642517
+          },
+          {
+            "known_coverage": 0.8,
+            "unknown_rejection_rate": 0.26678765880217786,
+            "threshold_unknown_score": 0.4248802363872528
+          },
+          {
+            "known_coverage": 0.75,
+            "unknown_rejection_rate": 0.35571687840290384,
+            "threshold_unknown_score": 0.3750585913658142
+          },
+          {
+            "known_coverage": 0.7,
+            "unknown_rejection_rate": 0.44101633393829404,
+            "threshold_unknown_score": 0.33369556069374084
+          },
+          {
+            "known_coverage": 0.6,
+            "unknown_rejection_rate": 0.5789473684210527,
+            "threshold_unknown_score": 0.26696524024009705
+          },
+          {
+            "known_coverage": 0.5,
+            "unknown_rejection_rate": 0.7277676950998185,
+            "threshold_unknown_score": 0.20271626114845276
+          }
+        ],
+        "operating_point_note": "unknown_recall_at_95_known_acceptance is the deployment-relevant number: reject at most 5% of GLS/NLB images, then measure the fraction of NLS rejected. known_acceptance_at_95_unknown_recall is the opposite operating point."
+      },
+      "calibration": {
+        "ece": 0.21103336378639823,
+        "mce": 0.6692255437374115,
+        "brier": 0.6183516876745491,
+        "nll": 1.1284117698669434,
+        "bins": [
+          {
+            "bin_lower": 0.0,
+            "bin_upper": 0.06666666666666667,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.06666666666666667,
+            "bin_upper": 0.13333333333333333,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.13333333333333333,
+            "bin_upper": 0.2,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "count": 1,
+            "avg_confidence": 0.3307744562625885,
+            "accuracy": 1.0
+          },
+          {
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "count": 12,
+            "avg_confidence": 0.3739924132823944,
+            "accuracy": 0.25
+          },
+          {
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "count": 50,
+            "avg_confidence": 0.43680283427238464,
+            "accuracy": 0.2
+          },
+          {
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "count": 91,
+            "avg_confidence": 0.49887815117836,
+            "accuracy": 0.25274725274725274
+          },
+          {
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "count": 78,
+            "avg_confidence": 0.5651829838752747,
+            "accuracy": 0.3333333333333333
+          },
+          {
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "count": 74,
+            "avg_confidence": 0.6344302296638489,
+            "accuracy": 0.21621621621621623
+          },
+          {
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "count": 102,
+            "avg_confidence": 0.7012209296226501,
+            "accuracy": 0.3627450980392157
+          },
+          {
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "count": 110,
+            "avg_confidence": 0.7672709822654724,
+            "accuracy": 0.41818181818181815
+          },
+          {
+            "bin_lower": 0.8,
+            "bin_upper": 0.8666666666666667,
+            "count": 159,
+            "avg_confidence": 0.8366318941116333,
+            "accuracy": 0.6540880503144654
+          },
+          {
+            "bin_lower": 0.8666666666666667,
+            "bin_upper": 0.9333333333333333,
+            "count": 222,
+            "avg_confidence": 0.8988191485404968,
+            "accuracy": 0.7747747747747747
+          },
+          {
+            "bin_lower": 0.9333333333333333,
+            "bin_upper": 1.0,
+            "count": 121,
+            "avg_confidence": 0.953223705291748,
+            "accuracy": 0.9504132231404959
+          }
+        ],
+        "temperature_cv": {
+          "temperature_mean": 1.6911411200367823,
+          "temperature_std": 0.00586939619480082,
+          "ece_mean": 0.12292124205360225,
+          "ece_std": 0.03624211004033193,
+          "folds": [
+            {
+              "temperature": 1.692323104859288,
+              "ece": 0.06435593319874186,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.699215373728536,
+              "ece": 0.1268582794011808,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.6849343042986067,
+              "ece": 0.1262179864387886,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.693360372772862,
+              "ece": 0.13309127822810526,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.6858724445246185,
+              "ece": 0.16408273300119475,
+              "n_test": 204
+            }
+          ],
+          "note": "T is fitted on 4/5 of the CD&S known set and evaluated on the held-out 1/5; this is target-domain calibration, not a source-only result."
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "run": "efficientnet_b0_fold4_cwls",
+      "closed_set": {
+        "n": 1020,
+        "accuracy_full": 0.5137254901960784,
+        "accuracy_full_ci95": [
+          0.48137254901960785,
+          0.5431617647058823
+        ],
+        "macro_f1_full": 0.4576294270197879,
+        "macro_f1_full_ci95": [
+          0.43135335307713496,
+          0.4803670389831367
+        ],
+        "accuracy_restricted": 0.5735294117647058,
+        "accuracy_restricted_ci95": [
+          0.542156862745098,
+          0.6049264705882352
+        ],
+        "macro_f1_restricted": 0.4918218478809876,
+        "macro_f1_restricted_ci95": [
+          0.4571738966083751,
+          0.5227374897414192
+        ],
+        "per_class_restricted": {
+          "gray_leaf_spot": {
+            "precision": 1.0,
+            "recall": 0.1682600382409178,
+            "f1-score": 0.28805237315875615,
+            "support": 523.0
+          },
+          "northern_leaf_blight": {
+            "precision": 0.5332618025751072,
+            "recall": 1.0,
+            "f1-score": 0.695591322603219,
+            "support": 497.0
+          },
+          "accuracy": 0.5735294117647058,
+          "macro avg": {
+            "precision": 0.7666309012875536,
+            "recall": 0.5841300191204589,
+            "f1-score": 0.4918218478809876,
+            "support": 1020.0
+          },
+          "weighted avg": {
+            "precision": 0.7725795253723807,
+            "recall": 0.5735294117647058,
+            "f1-score": 0.48662772401551896,
+            "support": 1020.0
+          }
+        },
+        "confusion_full_2x4": [
+          [
+            40,
+            212,
+            0,
+            271
+          ],
+          [
+            0,
+            13,
+            0,
+            484
+          ]
+        ],
+        "confusion_restricted_2x2": [
+          [
+            88,
+            435
+          ],
+          [
+            0,
+            497
+          ]
+        ],
+        "pred_distribution_full": {
+          "gray_leaf_spot": 40,
+          "common_rust": 225,
+          "healthy": 0,
+          "northern_leaf_blight": 755
+        },
+        "by_cds_split": {
+          "test": {
+            "n": 509,
+            "accuracy_full": 0.5029469548133595,
+            "accuracy_restricted": 0.5697445972495089
+          },
+          "train": {
+            "n": 511,
+            "accuracy_full": 0.5244618395303327,
+            "accuracy_restricted": 0.5772994129158513
+          }
+        }
+      },
+      "open_set": {
+        "n_known": 1020,
+        "n_unknown": 551,
+        "auroc_msp": 0.5876552435856375,
+        "auroc_msp_ci95": [
+          0.5575506205478034,
+          0.6159067347730065
+        ],
+        "aupr_msp": 0.39844192018555546,
+        "unknown_recall_at_95_known_acceptance": 0.0544464609800363,
+        "known_acceptance_at_95_unknown_recall": 0.1098039215686275,
+        "threshold_at_95_known_acceptance": 0.5519770979881287,
+        "threshold_at_95_unknown_recall": 0.09687113761901855,
+        "tnr_at_95tpr": 0.1098039215686275,
+        "known_score_mean": 0.2836458384990692,
+        "unknown_score_mean": 0.3281043469905853,
+        "unknown_as_known_rate": 0.4791288566243194,
+        "unknown_as_nlb_rate": 0.46098003629764067,
+        "unknown_as_gls_rate": 0.018148820326678767,
+        "unknown_pred_distribution": {
+          "gray_leaf_spot": 10,
+          "common_rust": 287,
+          "healthy": 0,
+          "northern_leaf_blight": 254
+        },
+        "known_pred_distribution": {
+          "gray_leaf_spot": 40,
+          "common_rust": 225,
+          "healthy": 0,
+          "northern_leaf_blight": 755
+        },
+        "risk_coverage_known": [
+          {
+            "coverage": 1.0,
+            "known_selective_accuracy": 0.5137254901960784,
+            "n_known": 1020
+          },
+          {
+            "coverage": 0.95,
+            "known_selective_accuracy": 0.5232198142414861,
+            "n_known": 969
+          },
+          {
+            "coverage": 0.9,
+            "known_selective_accuracy": 0.5424836601307189,
+            "n_known": 918
+          },
+          {
+            "coverage": 0.85,
+            "known_selective_accuracy": 0.5594002306805075,
+            "n_known": 867
+          },
+          {
+            "coverage": 0.8,
+            "known_selective_accuracy": 0.5747549019607843,
+            "n_known": 816
+          },
+          {
+            "coverage": 0.75,
+            "known_selective_accuracy": 0.6013071895424836,
+            "n_known": 765
+          },
+          {
+            "coverage": 0.7,
+            "known_selective_accuracy": 0.6190476190476191,
+            "n_known": 714
+          },
+          {
+            "coverage": 0.6,
+            "known_selective_accuracy": 0.6650326797385621,
+            "n_known": 612
+          },
+          {
+            "coverage": 0.5,
+            "known_selective_accuracy": 0.707843137254902,
+            "n_known": 510
+          }
+        ],
+        "rejection_curve": [
+          {
+            "known_coverage": 1.0,
+            "unknown_rejection_rate": 0.0,
+            "threshold_unknown_score": 0.6552327871322632
+          },
+          {
+            "known_coverage": 0.95,
+            "unknown_rejection_rate": 0.056261343012704176,
+            "threshold_unknown_score": 0.5489467978477478
+          },
+          {
+            "known_coverage": 0.9,
+            "unknown_rejection_rate": 0.11796733212341198,
+            "threshold_unknown_score": 0.5124797224998474
+          },
+          {
+            "known_coverage": 0.85,
+            "unknown_rejection_rate": 0.18874773139745918,
+            "threshold_unknown_score": 0.4772597849369049
+          },
+          {
+            "known_coverage": 0.8,
+            "unknown_rejection_rate": 0.2577132486388385,
+            "threshold_unknown_score": 0.44427937269210815
+          },
+          {
+            "known_coverage": 0.75,
+            "unknown_rejection_rate": 0.3176043557168784,
+            "threshold_unknown_score": 0.41024479269981384
+          },
+          {
+            "known_coverage": 0.7,
+            "unknown_rejection_rate": 0.40834845735027225,
+            "threshold_unknown_score": 0.3747512996196747
+          },
+          {
+            "known_coverage": 0.6,
+            "unknown_rejection_rate": 0.5190562613430127,
+            "threshold_unknown_score": 0.31660720705986023
+          },
+          {
+            "known_coverage": 0.5,
+            "unknown_rejection_rate": 0.6442831215970962,
+            "threshold_unknown_score": 0.26337888836860657
+          }
+        ],
+        "operating_point_note": "unknown_recall_at_95_known_acceptance is the deployment-relevant number: reject at most 5% of GLS/NLB images, then measure the fraction of NLS rejected. known_acceptance_at_95_unknown_recall is the opposite operating point."
+      },
+      "calibration": {
+        "ece": 0.20262867098345475,
+        "mce": 0.3238184452056885,
+        "brier": 0.6575793674474245,
+        "nll": 1.1818325519561768,
+        "bins": [
+          {
+            "bin_lower": 0.0,
+            "bin_upper": 0.06666666666666667,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.06666666666666667,
+            "bin_upper": 0.13333333333333333,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.13333333333333333,
+            "bin_upper": 0.2,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.2,
+            "bin_upper": 0.26666666666666666,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.26666666666666666,
+            "bin_upper": 0.3333333333333333,
+            "count": 0,
+            "avg_confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin_lower": 0.3333333333333333,
+            "bin_upper": 0.4,
+            "count": 16,
+            "avg_confidence": 0.3757864832878113,
+            "accuracy": 0.375
+          },
+          {
+            "bin_lower": 0.4,
+            "bin_upper": 0.4666666666666667,
+            "count": 53,
+            "avg_confidence": 0.4394826591014862,
+            "accuracy": 0.2641509433962264
+          },
+          {
+            "bin_lower": 0.4666666666666667,
+            "bin_upper": 0.5333333333333333,
+            "count": 100,
+            "avg_confidence": 0.4991396963596344,
+            "accuracy": 0.25
+          },
+          {
+            "bin_lower": 0.5333333333333333,
+            "bin_upper": 0.6,
+            "count": 99,
+            "avg_confidence": 0.5659195780754089,
+            "accuracy": 0.24242424242424243
+          },
+          {
+            "bin_lower": 0.6,
+            "bin_upper": 0.6666666666666666,
+            "count": 102,
+            "avg_confidence": 0.6330938935279846,
+            "accuracy": 0.37254901960784315
+          },
+          {
+            "bin_lower": 0.6666666666666666,
+            "bin_upper": 0.7333333333333333,
+            "count": 128,
+            "avg_confidence": 0.6988184452056885,
+            "accuracy": 0.375
+          },
+          {
+            "bin_lower": 0.7333333333333333,
+            "bin_upper": 0.8,
+            "count": 144,
+            "avg_confidence": 0.7632211446762085,
+            "accuracy": 0.5902777777777778
+          },
+          {
+            "bin_lower": 0.8,
+            "bin_upper": 0.8666666666666667,
+            "count": 162,
+            "avg_confidence": 0.8338091969490051,
+            "accuracy": 0.6790123456790124
+          },
+          {
+            "bin_lower": 0.8666666666666667,
+            "bin_upper": 0.9333333333333333,
+            "count": 164,
+            "avg_confidence": 0.8960443735122681,
+            "accuracy": 0.7621951219512195
+          },
+          {
+            "bin_lower": 0.9333333333333333,
+            "bin_upper": 1.0,
+            "count": 52,
+            "avg_confidence": 0.9515292644500732,
+            "accuracy": 0.9423076923076923
+          }
+        ],
+        "temperature_cv": {
+          "temperature_mean": 1.7102978935029483,
+          "temperature_std": 0.015989541872116958,
+          "ece_mean": 0.10033059920750412,
+          "ece_std": 0.03436005649398567,
+          "folds": [
+            {
+              "temperature": 1.706854641205531,
+              "ece": 0.06463973078073239,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.7309251956266394,
+              "ece": 0.08936328703866285,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.686969257591653,
+              "ece": 0.09343043203447379,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.7167031278347058,
+              "ece": 0.15749458252799278,
+              "n_test": 204
+            },
+            {
+              "temperature": 1.7100372452562116,
+              "ece": 0.09672496365565877,
+              "n_test": 204
+            }
+          ],
+          "note": "T is fitted on 4/5 of the CD&S known set and evaluated on the held-out 1/5; this is target-domain calibration, not a source-only result."
+        }
+      }
+    }
+  ],
+  "ensemble": {
+    "closed_set": {
+      "n": 1020,
+      "accuracy_full": 0.5098039215686274,
+      "accuracy_full_ci95": [
+        0.4803921568627451,
+        0.5401960784313725
+      ],
+      "macro_f1_full": 0.426516312230598,
+      "macro_f1_full_ci95": [
+        0.40404626253430703,
+        0.44904535719315325
+      ],
+      "accuracy_restricted": 0.5686274509803921,
+      "accuracy_restricted_ci95": [
+        0.538235294117647,
+        0.5990196078431372
+      ],
+      "macro_f1_restricted": 0.4835466810279354,
+      "macro_f1_restricted_ci95": [
+        0.4509240704397478,
+        0.5119747661497385
+      ],
+      "per_class_restricted": {
+        "gray_leaf_spot": {
+          "precision": 1.0,
+          "recall": 0.1586998087954111,
+          "f1-score": 0.2739273927392739,
+          "support": 523.0
+        },
+        "northern_leaf_blight": {
+          "precision": 0.5304162219850587,
+          "recall": 1.0,
+          "f1-score": 0.6931659693165969,
+          "support": 497.0
+        },
+        "accuracy": 0.5686274509803921,
+        "macro avg": {
+          "precision": 0.7652081109925293,
+          "recall": 0.5793499043977055,
+          "f1-score": 0.4835466810279354,
+          "support": 1020.0
+        },
+        "weighted avg": {
+          "precision": 0.7711930022809551,
+          "recall": 0.5686274509803921,
+          "f1-score": 0.4782034442676362,
+          "support": 1020.0
+        }
+      },
+      "confusion_full_2x4": [
+        [
+          32,
+          153,
+          0,
+          338
+        ],
+        [
+          0,
+          9,
+          0,
+          488
+        ]
+      ],
+      "confusion_restricted_2x2": [
+        [
+          83,
+          440
+        ],
+        [
+          0,
+          497
+        ]
+      ],
+      "pred_distribution_full": {
+        "gray_leaf_spot": 32,
+        "common_rust": 162,
+        "healthy": 0,
+        "northern_leaf_blight": 826
+      },
+      "by_cds_split": {
+        "test": {
+          "n": 509,
+          "accuracy_full": 0.5127701375245579,
+          "accuracy_restricted": 0.5697445972495089
+        },
+        "train": {
+          "n": 511,
+          "accuracy_full": 0.5068493150684932,
+          "accuracy_restricted": 0.5675146771037182
+        }
+      }
+    },
+    "open_set": {
+      "n_known": 1020,
+      "n_unknown": 551,
+      "auroc_msp": 0.6725258887584071,
+      "auroc_msp_ci95": [
+        0.6465073317617288,
+        0.6985196937964316
+      ],
+      "aupr_msp": 0.44060516127503435,
+      "unknown_recall_at_95_known_acceptance": 0.029038112522686024,
+      "known_acceptance_at_95_unknown_recall": 0.28627450980392155,
+      "threshold_at_95_known_acceptance": 0.5619349479675293,
+      "threshold_at_95_unknown_recall": 0.1509329080581665,
+      "tnr_at_95tpr": 0.28627450980392155,
+      "known_score_mean": 0.28549250960350037,
+      "unknown_score_mean": 0.37795490026474,
+      "unknown_as_known_rate": 0.5716878402903811,
+      "unknown_as_nlb_rate": 0.5680580762250453,
+      "unknown_as_gls_rate": 0.003629764065335753,
+      "unknown_pred_distribution": {
+        "gray_leaf_spot": 2,
+        "common_rust": 236,
+        "healthy": 0,
+        "northern_leaf_blight": 313
+      },
+      "known_pred_distribution": {
+        "gray_leaf_spot": 32,
+        "common_rust": 162,
+        "healthy": 0,
+        "northern_leaf_blight": 826
+      },
+      "risk_coverage_known": [
+        {
+          "coverage": 1.0,
+          "known_selective_accuracy": 0.5098039215686274,
+          "n_known": 1020
+        },
+        {
+          "coverage": 0.95,
+          "known_selective_accuracy": 0.5242518059855521,
+          "n_known": 969
+        },
+        {
+          "coverage": 0.9,
+          "known_selective_accuracy": 0.5468409586056645,
+          "n_known": 918
+        },
+        {
+          "coverage": 0.85,
+          "known_selective_accuracy": 0.5720876585928489,
+          "n_known": 867
+        },
+        {
+          "coverage": 0.8,
+          "known_selective_accuracy": 0.5992647058823529,
+          "n_known": 816
+        },
+        {
+          "coverage": 0.75,
+          "known_selective_accuracy": 0.6261437908496732,
+          "n_known": 765
+        },
+        {
+          "coverage": 0.7,
+          "known_selective_accuracy": 0.665266106442577,
+          "n_known": 714
+        },
+        {
+          "coverage": 0.6,
+          "known_selective_accuracy": 0.738562091503268,
+          "n_known": 612
+        },
+        {
+          "coverage": 0.5,
+          "known_selective_accuracy": 0.796078431372549,
+          "n_known": 510
+        }
+      ],
+      "rejection_curve": [
+        {
+          "known_coverage": 1.0,
+          "unknown_rejection_rate": 0.0,
+          "threshold_unknown_score": 0.6719943284988403
+        },
+        {
+          "known_coverage": 0.95,
+          "unknown_rejection_rate": 0.030852994555353903,
+          "threshold_unknown_score": 0.5617054104804993
+        },
+        {
+          "known_coverage": 0.9,
+          "unknown_rejection_rate": 0.11433756805807622,
+          "threshold_unknown_score": 0.5281540155410767
+        },
+        {
+          "known_coverage": 0.85,
+          "unknown_rejection_rate": 0.2250453720508167,
+          "threshold_unknown_score": 0.4947834610939026
+        },
+        {
+          "known_coverage": 0.8,
+          "unknown_rejection_rate": 0.32849364791288566,
+          "threshold_unknown_score": 0.46368128061294556
+        },
+        {
+          "known_coverage": 0.75,
+          "unknown_rejection_rate": 0.4355716878402904,
+          "threshold_unknown_score": 0.42374753952026367
+        },
+        {
+          "known_coverage": 0.7,
+          "unknown_rejection_rate": 0.5190562613430127,
+          "threshold_unknown_score": 0.3878041207790375
+        },
+        {
+          "known_coverage": 0.6,
+          "unknown_rejection_rate": 0.6878402903811253,
+          "threshold_unknown_score": 0.3144662082195282
+        },
+        {
+          "known_coverage": 0.5,
+          "unknown_rejection_rate": 0.7767695099818511,
+          "threshold_unknown_score": 0.25564736127853394
+        }
+      ],
+      "operating_point_note": "unknown_recall_at_95_known_acceptance is the deployment-relevant number: reject at most 5% of GLS/NLB images, then measure the fraction of NLS rejected. known_acceptance_at_95_unknown_recall is the opposite operating point."
+    },
+    "calibration": {
+      "ece": 0.21399887227544595,
+      "mce": 0.6719943583011627,
+      "brier": 0.6206787446799431,
+      "nll": 1.1331682205200195,
+      "bins": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.06666666666666667,
+          "count": 0,
+          "avg_confidence": null,
+          "accuracy": null
+        },
+        {
+          "bin_lower": 0.06666666666666667,
+          "bin_upper": 0.13333333333333333,
+          "count": 0,
+          "avg_confidence": null,
+          "accuracy": null
+        },
+        {
+          "bin_lower": 0.13333333333333333,
+          "bin_upper": 0.2,
+          "count": 0,
+          "avg_confidence": null,
+          "accuracy": null
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.26666666666666666,
+          "count": 0,
+          "avg_confidence": null,
+          "accuracy": null
+        },
+        {
+          "bin_lower": 0.26666666666666666,
+          "bin_upper": 0.3333333333333333,
+          "count": 1,
+          "avg_confidence": 0.3280056416988373,
+          "accuracy": 1.0
+        },
+        {
+          "bin_lower": 0.3333333333333333,
+          "bin_upper": 0.4,
+          "count": 21,
+          "avg_confidence": 0.3733094036579132,
+          "accuracy": 0.19047619047619047
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.4666666666666667,
+          "count": 74,
+          "avg_confidence": 0.4403972029685974,
+          "accuracy": 0.16216216216216217
+        },
+        {
+          "bin_lower": 0.4666666666666667,
+          "bin_upper": 0.5333333333333333,
+          "count": 106,
+          "avg_confidence": 0.5019153952598572,
+          "accuracy": 0.1320754716981132
+        },
+        {
+          "bin_lower": 0.5333333333333333,
+          "bin_upper": 0.6,
+          "count": 86,
+          "avg_confidence": 0.567555844783783,
+          "accuracy": 0.13953488372093023
+        },
+        {
+          "bin_lower": 0.6,
+          "bin_upper": 0.6666666666666666,
+          "count": 95,
+          "avg_confidence": 0.6351513862609863,
+          "accuracy": 0.21052631578947367
+        },
+        {
+          "bin_lower": 0.6666666666666666,
+          "bin_upper": 0.7333333333333333,
+          "count": 111,
+          "avg_confidence": 0.7021790742874146,
+          "accuracy": 0.35135135135135137
+        },
+        {
+          "bin_lower": 0.7333333333333333,
+          "bin_upper": 0.8,
+          "count": 118,
+          "avg_confidence": 0.76800936460495,
+          "accuracy": 0.576271186440678
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.8666666666666667,
+          "count": 169,
+          "avg_confidence": 0.8354446887969971,
+          "accuracy": 0.7692307692307693
+        },
+        {
+          "bin_lower": 0.8666666666666667,
+          "bin_upper": 0.9333333333333333,
+          "count": 211,
+          "avg_confidence": 0.8981925845146179,
+          "accuracy": 0.909952606635071
+        },
+        {
+          "bin_lower": 0.9333333333333333,
+          "bin_upper": 1.0,
+          "count": 28,
+          "avg_confidence": 0.9433125257492065,
+          "accuracy": 1.0
+        }
+      ],
+      "temperature_cv": {
+        "temperature_mean": 1.58778437122489,
+        "temperature_std": 0.008762087742604672,
+        "ece_mean": 0.18747262124921765,
+        "ece_std": 0.04583941022429535,
+        "folds": [
+          {
+            "temperature": 1.597123171087732,
+            "ece": 0.12216197626263489,
+            "n_test": 204
+          },
+          {
+            "temperature": 1.5940509531733693,
+            "ece": 0.15622199823458993,
+            "n_test": 204
+          },
+          {
+            "temperature": 1.5751063589950327,
+            "ece": 0.21365321106186097,
+            "n_test": 204
+          },
+          {
+            "temperature": 1.5835281290213612,
+            "ece": 0.2220380133857914,
+            "n_test": 204
+          },
+          {
+            "temperature": 1.5891132438469557,
+            "ece": 0.22328790730121095,
+            "n_test": 204
+          }
+        ],
+        "note": "T is fitted on 4/5 of the CD&S known set and evaluated on the held-out 1/5; this is target-domain calibration, not a source-only result."
+      }
+    }
+  },
+  "aggregate": {
+    "accuracy_full": {
+      "mean": 0.5170588235294117,
+      "std": 0.017102153669369197,
+      "values": [
+        0.5166666666666667,
+        0.49411764705882355,
+        0.5186274509803922,
+        0.542156862745098,
+        0.5137254901960784
+      ]
+    },
+    "accuracy_restricted": {
+      "mean": 0.5862745098039216,
+      "std": 0.010536365323629763,
+      "values": [
+        0.5980392156862745,
+        0.5774509803921568,
+        0.5882352941176471,
+        0.5941176470588235,
+        0.5735294117647058
+      ]
+    },
+    "macro_f1_full": {
+      "mean": 0.4514492374157676,
+      "std": 0.030863047214415445,
+      "values": [
+        0.46743191940932055,
+        0.40247959297774794,
+        0.44537003860272995,
+        0.48433520906925165,
+        0.4576294270197879
+      ]
+    },
+    "macro_f1_restricted": {
+      "mean": 0.513006127806738,
+      "std": 0.01723623519513055,
+      "values": [
+        0.5316615599634468,
+        0.49836542575952075,
+        0.5177304964539007,
+        0.5254513089758343,
+        0.4918218478809876
+      ]
+    },
+    "auroc_msp": {
+      "mean": 0.6153510551225935,
+      "std": 0.03295871737306539,
+      "values": [
+        0.5726949218889007,
+        0.6434539696096224,
+        0.642649727767695,
+        0.6303014127611116,
+        0.5876552435856375
+      ]
+    },
+    "tnr_at_95tpr": {
+      "mean": 0.1907843137254902,
+      "std": 0.05501389150352996,
+      "values": [
+        0.1637254901960784,
+        0.20980392156862748,
+        0.25098039215686274,
+        0.2196078431372549,
+        0.1098039215686275
+      ]
+    },
+    "ece": {
+      "mean": 0.22097495462964564,
+      "std": 0.026203028975929594,
+      "values": [
+        0.1966005066738409,
+        0.2601552353185766,
+        0.23445699638595768,
+        0.21103336378639823,
+        0.20262867098345475
+      ]
+    },
+    "brier": {
+      "mean": 0.6483063175241374,
+      "std": 0.02284712005335075,
+      "values": [
+        0.6363654997913003,
+        0.679280407132454,
+        0.649954625574959,
+        0.6183516876745491,
+        0.6575793674474245
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "training_images": 4188,
+  "external_images": 1571,
+  "exact_sha256_matches": [],
+  "perceptual_matches": [],
+  "thresholds": {
+    "phash_hamming": 8,
+    "training_phash_hamming": 10
+  },
+  "summary": {
+    "exact_matches": 0,
+    "perceptual_matches": 0,
+    "external_images_with_perceptual_match": 0,
+    "training_images": 4188
+  },
+  "within_external_duplicates": {
+    "threshold": 8,
+    "pairs": [
+      {
+        "a": "aa16ddbf3d08",
+        "b": "4e78ff6060ab",
+        "hamming": 6
+      },
+      {
+        "a": "5b5f63a91b60",
+        "b": "3d88cb6b7100",
+        "hamming": 7
+      },
+      {
+        "a": "5b5f63a91b60",
+        "b": "d0c016755424",
+        "hamming": 8
+      },
+      {
+        "a": "b8e27eb7e0a0",
+        "b": "86bbf3a9081a",
+        "hamming": 6
+      },
+      {
+        "a": "23b64bac8ea8",
+        "b": "613a53ef1017",
+        "hamming": 6
+      },
+      {
+        "a": "d67b8a95a847",
+        "b": "d895241b2314",
+        "hamming": 6
+      },
+      {
+        "a": "0dd5a864091d",
+        "b": "be44d357aab0",
+        "hamming": 8
+      }
+    ],
+    "n_pairs": 7
+  }
+}

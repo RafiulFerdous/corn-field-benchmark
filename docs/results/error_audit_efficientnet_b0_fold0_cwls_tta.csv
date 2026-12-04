@@ -1,0 +1,24 @@
+file_id,relative_path,true_name,pred_name,confidence
+a64def574379,data\raw\corn_kaggle\Blight\Corn_Blight (203).JPG,northern_leaf_blight,gray_leaf_spot,0.98157513
+09f3a7b280fa,data\raw\corn_kaggle\Gray_Leaf_Spot\Corn_Gray_Spot (44).jpg,gray_leaf_spot,northern_leaf_blight,0.95841134
+b9be49e1dc9b,data\raw\corn_kaggle\Gray_Leaf_Spot\Corn_Gray_Spot (9).jpg,gray_leaf_spot,northern_leaf_blight,0.8969681
+ad0d5e964179,data\raw\corn_kaggle\Gray_Leaf_Spot\Corn_Gray_Spot (564).jpg,gray_leaf_spot,northern_leaf_blight,0.8814418
+d3d89639727b,data\raw\corn_kaggle\Blight\Corn_Blight (908).JPG,northern_leaf_blight,common_rust,0.8544577
+38cd0248a016,data\raw\corn_kaggle\Blight\Corn_Blight (1005).JPG,northern_leaf_blight,gray_leaf_spot,0.84676594
+6779d8a51012,data\raw\corn_kaggle\Gray_Leaf_Spot\Corn_Gray_Spot (70).JPG,gray_leaf_spot,northern_leaf_blight,0.83950126
+4e86e548f352,data\raw\corn_kaggle\Blight\Corn_Blight (64).jpg,northern_leaf_blight,common_rust,0.81115186
+66c934e2d587,data\raw\corn_kaggle\Blight\Corn_Blight (29).jpg,northern_leaf_blight,gray_leaf_spot,0.80102855
+2b91317a4020,data\raw\corn_kaggle\Common_Rust\Corn_Common_Rust (1300).jpg,common_rust,northern_leaf_blight,0.7901139
+7f2d246eb36b,data\raw\corn_kaggle\Blight\Corn_Blight (846).jpg,northern_leaf_blight,healthy,0.7711726
+6dfce3f27d87,data\raw\corn_kaggle\Blight\Corn_Blight (474).JPG,northern_leaf_blight,gray_leaf_spot,0.73002195
+471d9651705f,data\raw\corn_kaggle\Common_Rust\Corn_Common_Rust (1302).jpg,common_rust,gray_leaf_spot,0.6480192
+331ac779f90d,data\raw\corn_kaggle\Blight\Corn_Blight (82).jpg,northern_leaf_blight,gray_leaf_spot,0.60243684
+774a884ad932,data\raw\corn_kaggle\Blight\Corn_Blight (379).JPG,northern_leaf_blight,gray_leaf_spot,0.5452787
+13f05bbb9a6b,data\raw\corn_kaggle\Blight\Corn_Blight (352).JPG,northern_leaf_blight,gray_leaf_spot,0.5380633
+183798f999ea,data\raw\corn_kaggle\Common_Rust\Corn_Common_Rust (6).jpg,common_rust,northern_leaf_blight,0.52766633
+056a11c29454,data\raw\corn_kaggle\Gray_Leaf_Spot\Corn_Gray_Spot (394).JPG,gray_leaf_spot,northern_leaf_blight,0.5271833
+6ef4d1a8b69c,data\raw\corn_kaggle\Gray_Leaf_Spot\Corn_Gray_Spot (48).jpg,gray_leaf_spot,northern_leaf_blight,0.49922523
+cbad2a1ab4a0,data\raw\corn_kaggle\Blight\Corn_Blight (1116).jpg,northern_leaf_blight,common_rust,0.49550414
+268aafbdbba5,data\raw\corn_kaggle\Gray_Leaf_Spot\Corn_Gray_Spot (549).JPG,gray_leaf_spot,northern_leaf_blight,0.4852877
+c178d2c53ca5,data\raw\corn_kaggle\Blight\Corn_Blight (1).jpg,northern_leaf_blight,common_rust,0.43078536
+7822a5d51ef7,data\raw\corn_kaggle\Blight\Corn_Blight (433).jpg,northern_leaf_blight,gray_leaf_spot,0.42119598

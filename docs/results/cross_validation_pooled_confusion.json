@@ -1,0 +1,113 @@
+{
+  "custom_cnn": {
+    "accuracy": 0.9364851957975168,
+    "macro_f1": 0.9181506964228284,
+    "n_images": 4188,
+    "class_order": [
+      "gray_leaf_spot",
+      "common_rust",
+      "healthy",
+      "northern_leaf_blight"
+    ],
+    "pooled_confusion_matrix": [
+      [
+        437,
+        12,
+        2,
+        123
+      ],
+      [
+        11,
+        1264,
+        3,
+        28
+      ],
+      [
+        0,
+        2,
+        1160,
+        0
+      ],
+      [
+        62,
+        18,
+        5,
+        1061
+      ]
+    ]
+  },
+  "efficientnet_b0": {
+    "accuracy": 0.9660936007640879,
+    "macro_f1": 0.9565904425047284,
+    "n_images": 4188,
+    "class_order": [
+      "gray_leaf_spot",
+      "common_rust",
+      "healthy",
+      "northern_leaf_blight"
+    ],
+    "pooled_confusion_matrix": [
+      [
+        516,
+        8,
+        0,
+        50
+      ],
+      [
+        6,
+        1290,
+        1,
+        9
+      ],
+      [
+        0,
+        0,
+        1162,
+        0
+      ],
+      [
+        55,
+        12,
+        1,
+        1078
+      ]
+    ]
+  },
+  "mobilenetv3small": {
+    "accuracy": 0.9551098376313276,
+    "macro_f1": 0.9434831311820127,
+    "n_images": 4188,
+    "class_order": [
+      "gray_leaf_spot",
+      "common_rust",
+      "healthy",
+      "northern_leaf_blight"
+    ],
+    "pooled_confusion_matrix": [
+      [
+        492,
+        9,
+        0,
+        73
+      ],
+      [
+        9,
+        1271,
+        2,
+        24
+      ],
+      [
+        0,
+        1,
+        1161,
+        0
+      ],
+      [
+        56,
+        12,
+        2,
+        1076
+      ]
+    ]
+  }
+}

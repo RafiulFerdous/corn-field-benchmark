@@ -1,0 +1,18 @@
+# Primary stack: PyTorch. Install the torch wheels first (see requirements-torch.txt),
+# then these common dependencies:
+#   uv pip install --python .venv/Scripts/python.exe -r requirements-torch.txt --index-url https://download.pytorch.org/whl/cu128
+#   uv pip install --python .venv/Scripts/python.exe -r requirements.txt
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+opencv-python-headless==5.1.0.95
+Pillow==13.0.0
+matplotlib==3.11.2
+PyYAML==6.0.4
+tqdm==4.70.1
+kagglehub==1.0.3
+
+
+
+
+

@@ -1,0 +1,14 @@
+# 1-epoch sanity check — verifies data pipeline and model compile/fit/save.
+model: custom_cnn
+run_name: smoke_test
+seed: 42
+img_size: 224
+batch_size: 32
+epochs: 1
+patience: 2
+num_classes: 4
+learning_rate: 0.001
+dropout: 0.3
+augmentation: true
+split: data/splits/split_fold_0.csv
+output_dir: experiments/runs

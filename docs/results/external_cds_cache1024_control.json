@@ -1,0 +1,11 @@
+{
+  "n_known": 1020,
+  "cache_long_side": 1024,
+  "jpeg_quality": 95,
+  "accuracy_full": 0.5088235294117647,
+  "accuracy_restricted": 0.5686274509803921,
+  "published_full": 0.5098039215686274,
+  "published_restricted": 0.5686274509803921,
+  "delta_full_pp": -0.09803921568627416,
+  "delta_restricted_pp": 0.0
+}

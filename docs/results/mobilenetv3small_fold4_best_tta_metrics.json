@@ -1,0 +1,85 @@
+{
+  "model": "experiments/runs/mobilenetv3small_fold4/best.pt",
+  "framework": "pytorch",
+  "split": "data/splits/split_fold_4.csv",
+  "split_name": "test",
+  "n_images": 837,
+  "tta": true,
+  "accuracy": 0.965352449223417,
+  "accuracy_ci95": [
+    0.9522102747909199,
+    0.977299880525687
+  ],
+  "macro_f1": 0.9562874505071037,
+  "classification_report": {
+    "gray_leaf_spot": {
+      "precision": 0.875,
+      "recall": 0.9210526315789473,
+      "f1-score": 0.8974358974358975,
+      "support": 114.0
+    },
+    "common_rust": {
+      "precision": 0.9883720930232558,
+      "recall": 0.9770114942528736,
+      "f1-score": 0.9826589595375722,
+      "support": 261.0
+    },
+    "healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 233.0
+    },
+    "northern_leaf_blight": {
+      "precision": 0.9513274336283186,
+      "recall": 0.9388646288209607,
+      "f1-score": 0.945054945054945,
+      "support": 229.0
+    },
+    "accuracy": 0.965352449223417,
+    "macro avg": {
+      "precision": 0.9536748816628936,
+      "recall": 0.9592321886631955,
+      "f1-score": 0.9562874505071037,
+      "support": 837.0
+    },
+    "weighted avg": {
+      "precision": 0.9660323758422398,
+      "recall": 0.965352449223417,
+      "f1-score": 0.9655905175204077,
+      "support": 837.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      105,
+      2,
+      0,
+      7
+    ],
+    [
+      2,
+      255,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      233,
+      0
+    ],
+    [
+      13,
+      1,
+      0,
+      215
+    ]
+  ],
+  "class_order": [
+    "gray_leaf_spot",
+    "common_rust",
+    "healthy",
+    "northern_leaf_blight"
+  ]
+}

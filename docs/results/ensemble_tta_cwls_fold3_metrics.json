@@ -1,0 +1,88 @@
+{
+  "model": "efficientnet_b0+mobilenetv3small+custom_cnn",
+  "framework": "pytorch-ensemble",
+  "fold": 3,
+  "n_images": 837,
+  "weights": {
+    "efficientnet_b0": 0.3333333333333333,
+    "mobilenetv3small": 0.3333333333333333,
+    "custom_cnn": 0.3333333333333333
+  },
+  "accuracy": 0.959378733572282,
+  "accuracy_ci95": [
+    0.946236559139785,
+    0.9713261648745519
+  ],
+  "macro_f1": 0.9513624091005297,
+  "classification_report": {
+    "gray_leaf_spot": {
+      "precision": 0.9107142857142857,
+      "recall": 0.8869565217391304,
+      "f1-score": 0.8986784140969163,
+      "support": 115.0
+    },
+    "common_rust": {
+      "precision": 0.984251968503937,
+      "recall": 0.9578544061302682,
+      "f1-score": 0.970873786407767,
+      "support": 261.0
+    },
+    "healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 232.0
+    },
+    "northern_leaf_blight": {
+      "precision": 0.9163179916317992,
+      "recall": 0.9563318777292577,
+      "f1-score": 0.9358974358974359,
+      "support": 229.0
+    },
+    "accuracy": 0.959378733572282,
+    "macro avg": {
+      "precision": 0.9528210614625054,
+      "recall": 0.9502857013996641,
+      "f1-score": 0.9513624091005297,
+      "support": 837.0
+    },
+    "weighted avg": {
+      "precision": 0.9599267941700746,
+      "recall": 0.959378733572282,
+      "f1-score": 0.9594582899570913,
+      "support": 837.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      102,
+      2,
+      0,
+      11
+    ],
+    [
+      2,
+      250,
+      0,
+      9
+    ],
+    [
+      0,
+      0,
+      232,
+      0
+    ],
+    [
+      8,
+      2,
+      0,
+      219
+    ]
+  ],
+  "class_order": [
+    "gray_leaf_spot",
+    "common_rust",
+    "healthy",
+    "northern_leaf_blight"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "runs": [
+    "custom_cnn",
+    "efficientnet_b0",
+    "mobilenetv3small"
+  ],
+  "probs_tag": "base",
+  "weighting": "uniform",
+  "folds": 5,
+  "mean_accuracy": 0.9682420737775268,
+  "std_accuracy": 0.007294484626295069,
+  "ci95_mean": [
+    0.9591847748316054,
+    0.9772993727234482
+  ],
+  "mean_macro_f1": 0.9596805550436968,
+  "std_macro_f1": 0.009793008653770295,
+  "pooled_accuracy": 0.9682425978987583,
+  "pooled_macro_f1": 0.959775716262866,
+  "pooled_per_class": {
+    "gray_leaf_spot": {
+      "precision": 0.9240506329113924,
+      "recall": 0.8902439024390244,
+      "f1": 0.9068322981366461
+    },
+    "common_rust": {
+      "precision": 0.9877017678708686,
+      "recall": 0.9839203675344563,
+      "f1": 0.985807441503644
+    },
+    "healthy": {
+      "precision": 0.9982817869415808,
+      "recall": 1.0,
+      "f1": 0.999140154772141
+    },
+    "northern_leaf_blight": {
+      "precision": 0.9376068376068376,
+      "recall": 0.9572425828970331,
+      "f1": 0.9473229706390329
+    }
+  },
+  "per_fold": [
+    {
+      "model": "ensemble_base",
+      "fold": 0,
+      "n_test": 838,
+      "accuracy": 0.9761336515513126,
+      "ci_low": 0.9653937947494033,
+      "ci_high": 0.9856801909307876,
+      "macro_f1": 0.9721743374465016
+    },
+    {
+      "model": "ensemble_base",
+      "fold": 1,
+      "n_test": 838,
+      "accuracy": 0.9701670644391408,
+      "ci_low": 0.9570405727923628,
+      "ci_high": 0.9809069212410502,
+      "macro_f1": 0.9588154153367299
+    },
+    {
+      "model": "ensemble_base",
+      "fold": 2,
+      "n_test": 838,
+      "accuracy": 0.9606205250596659,
+      "ci_low": 0.9474940334128878,
+      "ci_high": 0.9725536992840096,
+      "macro_f1": 0.9476715892865386
+    },
+    {
+      "model": "ensemble_base",
+      "fold": 3,
+      "n_test": 837,
+      "accuracy": 0.9605734767025089,
+      "ci_low": 0.9474313022700119,
+      "ci_high": 0.973715651135006,
+      "macro_f1": 0.9534488232726119
+    },
+    {
+      "model": "ensemble_base",
+      "fold": 4,
+      "n_test": 837,
+      "accuracy": 0.973715651135006,
+      "ci_low": 0.9629629629629629,
+      "ci_high": 0.984468339307049,
+      "macro_f1": 0.9662926098761015
+    }
+  ]
+}

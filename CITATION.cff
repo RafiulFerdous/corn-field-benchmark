@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Leakage-Safe Maize Leaf Disease Benchmark and Cross-Country Field Validation"
+message: "If you use this benchmark, protocol, or result files, please cite this repository."
+type: software
+authors:
+  - family-names: "Ferdous"
+    given-names: "Rafiul"
+    affiliation: "Daffodil International University"
+    email: "RafiulFerdous@users.noreply.github.com"
+repository-code: "https://github.com/RafiulFerdous/corn-field-benchmark"
+url: "https://github.com/RafiulFerdous/corn-field-benchmark"
+abstract: >-
+  A leakage-controlled five-fold benchmark on 4,188 maize leaf images,
+  zero-shot external validation on CD&S (US) and BD-SC (Bangladesh) field
+  imagery with SHA-256 and pHash audits, post-hoc few-shot adaptation,
+  explicit unknown-class rejection, calibration analysis, and a dataset-quality
+  audit.
+keywords:
+  - maize
+  - plant disease
+  - leakage-safe evaluation
+  - domain shift
+  - open-set recognition
+  - calibration
+  - smart agriculture
+version: "1.0.0"
+date-released: "2026-12-04"

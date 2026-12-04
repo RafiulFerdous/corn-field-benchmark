@@ -1,0 +1,155 @@
+{
+  "note": "Post-hoc robustness views. The pre-specified BD-SC result is full_set. high_res_only drops 200x200 PNGs that contradict the dataset description.",
+  "n_clusters_within_bd": 1824,
+  "views": {
+    "full_set": {
+      "n": 2942,
+      "n_known": 2663,
+      "n_unknown": 279,
+      "accuracy_full": 0.10965076980848668,
+      "accuracy_full_ci95": [
+        0.09725873075478783,
+        0.12166729252722494
+      ],
+      "accuracy_restricted": 0.24596319939917385,
+      "accuracy_restricted_ci95": [
+        0.22905557641757415,
+        0.2628708223807736
+      ],
+      "macro_f1_restricted": 0.24569585595199037,
+      "macro_f1_classes": [
+        "gray_leaf_spot",
+        "common_rust",
+        "healthy"
+      ],
+      "per_class": {
+        "gray_leaf_spot": {
+          "n": 1497,
+          "recall_full": 0.026052104208416832,
+          "recall_restricted": 0.24315297261189045
+        },
+        "common_rust": {
+          "n": 128,
+          "recall_full": 0.921875,
+          "recall_restricted": 0.9765625
+        },
+        "healthy": {
+          "n": 1038,
+          "recall_full": 0.13005780346820808,
+          "recall_restricted": 0.1599229287090559
+        }
+      },
+      "pred_distribution": {
+        "0": 42,
+        "1": 662,
+        "2": 218,
+        "3": 1741
+      },
+      "auroc_msp_all": 0.6593340036098021,
+      "unknown_recall_at_95_known": 0.1111111111111111,
+      "known_acceptance_at_95_unknown": 0.17949680811115287,
+      "accuracy_full_cluster_weighted": 0.17313915857605178,
+      "accuracy_restricted_cluster_weighted": 0.30717367853290184,
+      "auroc_cluster_weighted": 0.6705958415427042
+    },
+    "high_res_only": {
+      "n": 1632,
+      "n_known": 1353,
+      "n_unknown": 279,
+      "accuracy_full": 0.10125646711012565,
+      "accuracy_full_ci95": [
+        0.08573540280857354,
+        0.11603843311160385
+      ],
+      "accuracy_restricted": 0.30007390983000737,
+      "accuracy_restricted_ci95": [
+        0.2756836659275684,
+        0.3244641537324464
+      ],
+      "macro_f1_restricted": 0.4734692053276124,
+      "macro_f1_classes": [
+        "gray_leaf_spot",
+        "healthy"
+      ],
+      "per_class": {
+        "gray_leaf_spot": {
+          "n": 1209,
+          "recall_full": 0.009925558312655087,
+          "recall_restricted": 0.228287841191067
+        },
+        "common_rust": {
+          "n": 0,
+          "recall_full": NaN,
+          "recall_restricted": NaN
+        },
+        "healthy": {
+          "n": 144,
+          "recall_full": 0.8680555555555556,
+          "recall_restricted": 0.9027777777777778
+        }
+      },
+      "pred_distribution": {
+        "0": 12,
+        "1": 221,
+        "2": 207,
+        "3": 913
+      },
+      "auroc_msp_all": 0.6431983088159328,
+      "unknown_recall_at_95_known": 0.08602150537634409,
+      "known_acceptance_at_95_unknown": 0.16038433111603845,
+      "accuracy_full_cluster_weighted": 0.1744340878828229,
+      "accuracy_restricted_cluster_weighted": 0.35685752330226367,
+      "auroc_cluster_weighted": 0.6507667196426269
+    },
+    "small_200px_only": {
+      "n": 1310,
+      "n_known": 1310,
+      "n_unknown": 0,
+      "accuracy_full": 0.1183206106870229,
+      "accuracy_full_ci95": [
+        0.10076335877862595,
+        0.13437022900763357
+      ],
+      "accuracy_restricted": 0.1900763358778626,
+      "accuracy_restricted_ci95": [
+        0.17020992366412213,
+        0.21068702290076335
+      ],
+      "macro_f1_restricted": 0.21758491152853388,
+      "macro_f1_classes": [
+        "gray_leaf_spot",
+        "common_rust",
+        "healthy"
+      ],
+      "per_class": {
+        "gray_leaf_spot": {
+          "n": 288,
+          "recall_full": 0.09375,
+          "recall_restricted": 0.3055555555555556
+        },
+        "common_rust": {
+          "n": 128,
+          "recall_full": 0.921875,
+          "recall_restricted": 0.9765625
+        },
+        "healthy": {
+          "n": 894,
+          "recall_full": 0.011185682326621925,
+          "recall_restricted": 0.040268456375838924
+        }
+      },
+      "pred_distribution": {
+        "0": 30,
+        "1": 441,
+        "2": 11,
+        "3": 828
+      },
+      "auroc_msp_all": null,
+      "unknown_recall_at_95_known": null,
+      "known_acceptance_at_95_unknown": null,
+      "accuracy_full_cluster_weighted": 0.17191435768261965,
+      "accuracy_restricted_cluster_weighted": 0.26018052057094876,
+      "auroc_cluster_weighted": null
+    }
+  }
+}

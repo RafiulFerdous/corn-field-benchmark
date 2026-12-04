@@ -1,0 +1,92 @@
+{
+  "tag": "tta",
+  "n_images": 4188,
+  "models": {
+    "efficientnet_b0_cwls": {
+      "accuracy": 0.9691977077363897
+    },
+    "efficientnet_b0": {
+      "accuracy": 0.9672874880611271
+    },
+    "mobilenetv3small": {
+      "accuracy": 0.957497612225406
+    },
+    "custom_cnn": {
+      "accuracy": 0.9350525310410697
+    }
+  },
+  "pairwise": {
+    "efficientnet_b0_cwls_vs_efficientnet_b0": {
+      "accuracy_a": 0.9691977077363897,
+      "accuracy_b": 0.9672874880611271,
+      "delta": 0.0019102196752626144,
+      "delta_ci95": [
+        -0.0014326647564469914,
+        0.0052531041069723014
+      ],
+      "n_a_only_correct": 30,
+      "n_b_only_correct": 22,
+      "mcnemar_p": 0.33168506805685966
+    },
+    "efficientnet_b0_cwls_vs_mobilenetv3small": {
+      "accuracy_a": 0.9691977077363897,
+      "accuracy_b": 0.957497612225406,
+      "delta": 0.011700095510983721,
+      "delta_ci95": [
+        0.0066857688634192934,
+        0.016953199617956063
+      ],
+      "n_a_only_correct": 86,
+      "n_b_only_correct": 37,
+      "mcnemar_p": 1.5045973945099993e-05
+    },
+    "efficientnet_b0_cwls_vs_custom_cnn": {
+      "accuracy_a": 0.9691977077363897,
+      "accuracy_b": 0.9350525310410697,
+      "delta": 0.03414517669532002,
+      "delta_ci95": [
+        0.027220630372492838,
+        0.04130850047755492
+      ],
+      "n_a_only_correct": 194,
+      "n_b_only_correct": 51,
+      "mcnemar_p": 1.1680145889915133e-19
+    },
+    "efficientnet_b0_vs_mobilenetv3small": {
+      "accuracy_a": 0.9672874880611271,
+      "accuracy_b": 0.957497612225406,
+      "delta": 0.009789875835721107,
+      "delta_ci95": [
+        0.004775549188156638,
+        0.01504297994269341
+      ],
+      "n_a_only_correct": 80,
+      "n_b_only_correct": 39,
+      "mcnemar_p": 0.0002456105109653582
+    },
+    "efficientnet_b0_vs_custom_cnn": {
+      "accuracy_a": 0.9672874880611271,
+      "accuracy_b": 0.9350525310410697,
+      "delta": 0.03223495702005741,
+      "delta_ci95": [
+        0.025071633237822348,
+        0.03987583572110793
+      ],
+      "n_a_only_correct": 198,
+      "n_b_only_correct": 63,
+      "mcnemar_p": 1.0914219474359911e-16
+    },
+    "mobilenetv3small_vs_custom_cnn": {
+      "accuracy_a": 0.957497612225406,
+      "accuracy_b": 0.9350525310410697,
+      "delta": 0.022445081184336302,
+      "delta_ci95": [
+        0.01504297994269341,
+        0.029847182425978988
+      ],
+      "n_a_only_correct": 174,
+      "n_b_only_correct": 80,
+      "mcnemar_p": 5.36813140243274e-09
+    }
+  }
+}

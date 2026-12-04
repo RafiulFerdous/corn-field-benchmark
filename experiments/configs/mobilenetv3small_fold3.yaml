@@ -1,0 +1,13 @@
+model: mobilenetv3small
+run_name: mobilenetv3small_fold3
+seed: 42
+img_size: 224
+batch_size: 32
+epochs: 30
+patience: 8
+num_classes: 4
+learning_rate: 0.0001
+dropout: 0.3
+augmentation: true
+split: data/splits/split_fold_3.csv
+output_dir: experiments/runs
