@@ -201,8 +201,8 @@ python src/evaluate_torch.py --model experiments/runs/custom_cnn_fold0/best.pt -
 # python src/export_tflite.py --model experiments/runs/custom_cnn_fold0/best.keras
 ```
 
-My card has 4 GB, so the configs use small batches. If your GPU has more memory,
-raise the batch size; if you only have CPU, stick to the smoke test or use a
+My card has 4 GB, so the configs use small batches. If you have a bigger card,
+raise the batch size; if you only have a CPU, stick to the smoke test or use a
 cloud GPU.
 
 Outputs:
