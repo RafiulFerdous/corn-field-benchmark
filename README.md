@@ -1,46 +1,54 @@
-# Maize (Corn) Leaf Disease Detection — Rebuild from Scratch
+# Maize leaf disease: what survives a leakage-safe evaluation
 
-**Author:** Rafiul Ferdous · BSc in CSE, Daffodil International University (2021) · [GitHub](https://github.com/RafiulFerdous) · [LinkedIn](https://www.linkedin.com/in/rafiul-ferdous-70b08a174)
+**Author:** Rafiul Ferdous · BSc in CSE, Daffodil International University (2021)
+· [GitHub](https://github.com/RafiulFerdous) · [LinkedIn](https://www.linkedin.com/in/rafiul-ferdous-70b08a174)
 
-**Goal:** rebuild the 2020 undergraduate project as a **rigorous, reproducible research portfolio** that can be presented as prior research experience for a **research-based M.S. (thesis) program**.
+This started as a 2020 undergraduate project that reported 99.68% accuracy. I
+don't believe that number anymore. The model had the wrong loss for a softmax
+head, the split was not documented well, and near-duplicate leaves were probably
+on both sides of it.
 
-**Current status (December 2026):**
-- Old model files (`.h5`, `.model`, `.pkl`, `.json`) and `.idea/` were **deleted** on 2026-11-30.
-- A free Kaggle dataset (4,188 images, 4 classes) has been downloaded into `data/raw/corn_kaggle/`.
-- Python 3.12 environment with **PyTorch 2.11 + CUDA 12.8** (primary) and TensorFlow 2.21 (optional) at `.venv/`.
-- **Completed:** leakage-safe 5-fold benchmark of 3 models (15 runs) **and** Stage A improvements
-  (class weights, label smoothing, TTA, ensembles, paired significance tests, label-noise audit).
-- **Completed:** Stage B 288 px fine-tune, which did **not** significantly beat Stage A
-  (+0.10 pp, McNemar p = 0.70) and is therefore reported as a negative result.
-- Final result: **EfficientNet-B0 + class weights + label smoothing + TTA = 96.92% ± 0.33%**
-  (95% CI 96.51–97.33%, macro-F1 96.03%).
-- **Completed:** zero-shot CD&S field validation (50.98% full), a post-hoc
-  adaptation study (20-shot field probe: 87.1% GLS/NLB, 83.9% GLS recall; open-set
-  rejection still ~8%), and a post-hoc explicit unknown-class study (with 20–275
-  NLS examples, rejection rises to 83.2–91.0% at 95% known acceptance while
-  accepted known accuracy stays 86.1–86.2%; known-unknown setting only).
-- The old B.Sc. report remains outside this folder at `C:\Users\DFIT\Downloads\Final project report.pdf` (use it only as background; do not present its 99.68% number as a current result).
+So I rebuilt the whole thing. I deduplicated the images with pHash, made grouped
+5-fold splits, and trained three models under the same conditions. On that
+benchmark the best model gets 96.92% ± 0.33%. Then I froze it and ran it on field
+images from the US and Bangladesh without any retraining. Accuracy dropped to
+50.98% and 10.97%. That drop is what this repo is about.
 
----
+**Status (Dec 2026).** The old Keras files are gone. The training set is the
+Kaggle corn dataset (4,188 images, 4 classes). Everything runs in a Python 3.12
+venv with PyTorch 2.11 + CUDA 12.8; TensorFlow is optional and only used for the
+old Keras path and TFLite export.
 
-## 1. Why this rebuild matters for a research-based M.S.
+The main run is a 5-fold benchmark of three models. EfficientNet-B0 with class
+weights, label smoothing, and 4-view TTA is the final model: 96.92% ± 0.33%
+(95% CI 96.51–97.33%, macro-F1 96.03%). A 288 px fine-tune added +0.10 pp and was
+not significant (McNemar p = 0.70), so I kept the simpler model.
 
-Thesis-based M.S. admission is **lab-driven**. A professor cares about:
-
-- Can you do rigorous, independent research (not just follow a tutorial)?
-- Is your work reproducible (code, data provenance, seeds, real metrics)?
-- Does your interest fit their lab (CV, smart farm, edge AI, domain adaptation)?
-- Can you communicate it in English?
-
-The old project reported 99.68% accuracy, but had a mismatched architecture, an incorrect loss function (`binary_crossentropy` with softmax), ambiguous splits, and likely near-duplicate leakage. **The rebuild turns that into a strength:**
-
-> "I found flaws in my own earlier work and rebuilt it with leakage-safe evaluation and proper metrics."
+The external results are 50.98% on CD&S and 10.97% on BD-SC. With 20 labelled
+field images per class, restricted accuracy comes back to 87.1%. Adding an
+explicit unknown class raises NLS rejection to 83.2–91.0% at 95% known
+acceptance, but that is a known-unknown setting, not open-world OOD.
 
 ---
 
-## 2. Environment (important)
+## 1. Why I rebuilt it
 
-Your system Python is **3.15**, which has no TensorFlow wheels. Use the bundled Python 3.12 venv:
+The old project was a Keras model with a softmax output and binary
+cross-entropy. The split wasn't documented well, and I couldn't rule out
+near-duplicates. It reported 99.68%, which is the kind of number that falls
+apart the moment someone else runs it.
+
+I wanted to know how much of that accuracy was real. That meant checking for
+duplicates before splitting, grouping images by source, and testing on field
+images that were never part of training. The rebuild took longer than the
+original project, but it answers a question I can actually defend.
+
+---
+
+## 2. Environment
+
+I ran this on Windows with Python 3.12 in `.venv`. The system Python on my
+machine is 3.15, which has no TensorFlow wheels, so everything stays in the venv:
 
 ```powershell
 # from this folder
@@ -49,7 +57,7 @@ python --version        # 3.12.x
 python src/check_gpu.py
 ```
 
-If you move the project to another machine:
+If you clone this on another machine:
 
 ```bash
 uv python install 3.12
@@ -63,15 +71,21 @@ runs CPU-only; all training here uses PyTorch.
 
 ---
 
-## 2b. GPU training on your GTX 1650 Super
+## 2b. GPU training on my GTX 1650 Super
 
-**Important fact:** TensorFlow 2.11+ has **no GPU support on native Windows**, even with CUDA installed. PyTorch, however, works natively. PyTorch 2.11 + CUDA 12.8 is already installed in `.venv` and your GPU is verified:
+I trained on a 4 GB GTX 1650 Super. That is a small card, so the configs use
+small batches and fp16 AMP. A different GPU is fine; nothing here is tied to
+this model. If you have more memory, raise the batch size.
+
+TensorFlow 2.11+ has no GPU support on native Windows, even with CUDA installed.
+PyTorch works natively, so PyTorch is the training path here. This is the card I
+actually used:
 
 ```
 torch 2.11.0+cu128 | cuda available True | NVIDIA GeForce GTX 1650 SUPER
 ```
 
-### Option A — PyTorch on native Windows (RECOMMENDED — working now)
+### Option A — PyTorch on native Windows (what I used)
 
 Same configs, splits, class order and metrics as the TensorFlow pipeline; uses fp16 AMP so 4 GB VRAM is enough.
 
@@ -89,9 +103,10 @@ Outputs go to `experiments/runs/<run_name>/` (`best.pt`, `last.pt`, `history.csv
 
 If VRAM runs out, set `batch_size: 16` or `img_size: 192` in the config.
 
-### Option B — WSL2 + TensorFlow (keeps the original TF/Keras code)
+### Option B — WSL2 + TensorFlow (only if you need the old TF code)
 
-Only needed if you specifically want TensorFlow/TFLite. Your driver (621.40) supports WSL CUDA.
+I only used this path when I needed TensorFlow/TFLite. My driver supports WSL
+CUDA; check yours before spending time here.
 
 ```powershell
 wsl --install -d Ubuntu
@@ -101,7 +116,7 @@ Then in Ubuntu:
 
 ```bash
 sudo apt update && sudo apt install -y python3.12-venv
-cd /mnt/c/Users/DFIT/Downloads/corn
+cd /mnt/c/path/to/corn
 python3 -m venv .venv-wsl
 source .venv-wsl/bin/activate
 python -m pip install --upgrade pip
@@ -110,7 +125,7 @@ python src/check_gpu.py
 python src/train.py --config configs/baseline_cnn.yaml
 ```
 
-### Option C — DirectML (older TensorFlow; not recommended)
+### Option C — DirectML (older TensorFlow; I don't recommend it)
 
 Paused/pre-alpha, Python ≤3.10, may need Keras 2 code edits:
 
@@ -120,9 +135,11 @@ uv venv --python 3.10 .venv-dml --seed
 uv pip install --python .venv-dml\Scripts\python.exe "tensorflow-cpu==2.12.0" "tensorflow-directml-plugin==0.4.0.dev230202" numpy==1.24.4 pandas scikit-learn opencv-python-headless pillow matplotlib kagglehub pyyaml
 ```
 
-### Framework choice for your MS application
+### Why PyTorch
 
-Old report = Keras + TensorFlow backend. Recommended now: **PyTorch for training/research** (native GPU, modern research standard in CV/AI labs); TensorFlow/Keras only if you need TFLite mobile export. In your SOP: "used Keras/TensorFlow in undergrad, moved to PyTorch for research" — a positive growth story.
+My old code was Keras + TensorFlow. PyTorch was the better fit for this rebuild:
+native GPU on Windows, easier AMP, and a simpler research loop. I kept
+TensorFlow only for the optional TFLite export.
 
 ---
 
@@ -151,9 +168,11 @@ python src/download_data.py --dest data/raw/corn_kaggle
 
 ---
 
-## 4. Quick start — full pipeline
+## 4. Running the pipeline
 
-Run from the project root with the venv activated.
+Run these from the project root with `.venv` active. Steps 1–3 build the
+manifest, remove near-duplicates, and make the 5-fold splits. Step 4 is a quick
+smoke test so you can check the GPU before starting a full run.
 
 ```bash
 # 1) manifest: hashes, labels, image sizes
@@ -168,7 +187,7 @@ python src/make_splits.py --n-splits 5 --seed 42
 # 4) GPU smoke test (1 epoch, 200 images per split)
 python src/train_torch.py --config configs/smoke.yaml --limit 200
 
-# 5) real training runs on your GTX 1650 Super
+# 5) real training runs on my GTX 1650 Super
 python src/train_torch.py --config configs/baseline_cnn.yaml
 python src/train_torch.py --config configs/efficientnet_b0.yaml
 python src/train_torch.py --config configs/mobilenetv3.yaml
@@ -181,6 +200,10 @@ python src/evaluate_torch.py --model experiments/runs/custom_cnn_fold0/best.pt -
 # python src/evaluate.py --model experiments/runs/custom_cnn_fold0/best.keras --split data/splits/split_fold_0.csv
 # python src/export_tflite.py --model experiments/runs/custom_cnn_fold0/best.keras
 ```
+
+My card has 4 GB, so the configs use small batches. If your GPU has more memory,
+raise the batch size; if you only have CPU, stick to the smoke test or use a
+cloud GPU.
 
 Outputs:
 - `data/manifest.csv`, `data/groups.csv`, `data/splits/*.csv`
@@ -402,7 +425,7 @@ NLB is absent. The archive has no augmented copies.
 \*High-resolution macro-F1 is over GLS and healthy only; rust occurs exclusively
 in the 200 px subset.
 
-Key points:
+What stands out:
 
 - The aggregate drop is largely **class composition**: CD&S known images are
   ~49% NLB (recall ≈ 100%), BD-SC has no NLB and is 56% GLS. Balanced recall is
@@ -429,45 +452,43 @@ Results: `docs/results/external_bd_sc_summary.md`,
 
 ---
 
-## 5. Roadmap
+## 5. What I've done and what's left
 
-### Phase 1 — Data foundation *(done)*
-- [x] Download public dataset
-- [x] Create venv (PyTorch CUDA + TensorFlow)
+### Data
+- [x] Download the public dataset
+- [x] Create the venv (PyTorch CUDA + optional TensorFlow)
 - [x] Run `build_manifest.py`, `dedup.py`, `make_splits.py`
-- [x] Inspect leakage report: 67 duplicate pairs, 4,123 groups, largest group 6
+- [x] Check the leakage report: 67 duplicate pairs, 4,123 groups, largest group 6
 
-### Phase 2 — Correct benchmark *(done)*
+### Benchmark
 - [x] Smoke test, then train 3 models × 5 folds
-- [x] Metrics: accuracy + bootstrap 95% CI, macro-F1, per-class P/R, confusion matrix
-- [x] Stage A: class weights, label smoothing, TTA, ensembles
-- [x] Stage B: 288 px fine-tune (negative result, not promoted)
-- [x] Paired bootstrap + McNemar significance tests
+- [x] Accuracy + bootstrap 95% CI, macro-F1, per-class P/R, confusion matrix
+- [x] Class weights, label smoothing, TTA, ensembles
+- [x] 288 px fine-tune (negative result, not promoted)
+- [x] Paired bootstrap + McNemar tests
 - [x] Label-noise audit (`docs/findings_label_noise.md`)
-- [ ] Add HOG + SVM classical baseline
-- [x] Fill comparison table and write `paper/draft.md`
+- [ ] HOG + SVM baseline
+- [x] Comparison table and `paper/draft.md`
 
-### Phase 3 — Research contribution
-- [x] External validation on CD&S field images (no retraining, 0 leakage matches)
-- [ ] Collect 300–500 real smartphone field images (consent, anonymized GPS)
-- [ ] Add severity estimation (segmentation/detection) **or** calibrated OOD rejection
-- [x] Quantify the lab-to-field accuracy gap (96.92% → 50.98%)
-- [x] Post-hoc adaptation study: BN + 5/10/20-shot field probes (87.1% at 20 shots)
-- [x] Post-hoc explicit unknown-class study (NLS rejection 83.2–91.0%, known-unknown)
-- [x] Post-hoc cross-country field test on BD-SC (10.97% / 24.60%; archive quality audit)
+### Field work
+- [x] CD&S external validation (no retraining, 0 leakage matches)
+- [x] Quantify the lab-to-field gap (96.92% → 50.98%)
+- [x] Post-hoc adaptation: BN + 5/10/20-shot probes (87.1% at 20 shots)
+- [x] Post-hoc explicit unknown-class study (83.2–91.0% NLS rejection)
+- [x] Post-hoc BD-SC field test (10.97% / 24.60%; archive quality audit)
+- [ ] Collect 300–500 new field images with consent
+- [ ] Severity estimation **or** better calibrated OOD rejection
 
-### Phase 4 — Deployment
+### Deployment
 - [ ] Quantized TFLite model (<10 MB, <100 ms)
 - [ ] Minimal Android/Flutter demo, Bengali + English labels
-- [ ] 60–90 s demo video, screenshots
+- [ ] 60–90 s demo video and screenshots
 
-### Phase 5 — Writing and application assets
-- [x] Complete `docs/model_card.md`
+### Writing
+- [x] `docs/model_card.md`
 - [x] Final comparison table + statistical tests (`docs/results/final_comparison.md`)
-- [x] Report draft (`paper/draft.md`)
-- [ ] Add real citations, then format for the target program
-- [ ] Write SOP paragraph, CV bullet, 1-page research summary for POIs
-- [ ] Email 4–6 potential advisors working on CV / smart farm / edge AI
+- [x] Paper draft (`paper/draft.md`)
+- [ ] Finish citations and format as a short paper
 
 ---
 
@@ -482,7 +503,6 @@ corn/
 ├── CITATION.cff
 ├── .gitignore
 ├── .venv/                    # Python 3.12 + PyTorch (local, not for git)
-├── application/              # one-pager, email templates, CV bullets, SOP, Q&A
 ├── data/
 │   ├── README.md
 │   ├── raw/corn_kaggle/      # untouched images
@@ -533,13 +553,16 @@ corn/
 
 ---
 
-## 7. Application notes
+## 7. Practical notes
 
-- **Advisor fit matters most.** Email professors with a 1-page summary + GitHub link before applying.
-- Use **English** materials unless the program requires another language.
-- Useful keywords: *smart farm, precision agriculture, plant disease detection, edge AI, on-device inference, domain adaptation, uncertainty calibration, data-centric AI*.
-- Verify intake and funding deadlines on each official university site. Do not rely on old blog posts.
-- If the lab is general CV/ML (not agriculture), emphasize transferable methods: leakage-safe evaluation, grouped CV, calibration, edge deployment.
+- All test numbers are from frozen folds. I did not tune on a test split after
+  seeing it.
+- BD-SC is a stress test, not a clean benchmark. Its 200×200 px files and
+  near-duplicates are part of the result, not a detail to hide.
+- Fold SD is not an independent-sample CI because the five checkpoints share
+  training data.
+- Configs and seeds are in the repo. Small differences across GPUs and drivers
+  are normal.
 
 ---
 
@@ -551,25 +574,21 @@ corn/
 | Class imbalance (`gray_leaf_spot` smallest) | Use macro-F1 and per-class recall |
 | Near-duplicates inflate accuracy | pHash dedup + grouped splits |
 | External datasets are messy or inconsistent | Audit resolution, duplicates, and cross-class pairs before trusting a headline (BD-SC case) |
-| CPU training is slow | Use `--epochs 1 --limit 200` smoke tests; consider Colab/Kaggle GPU for full runs |
-| Deadline pressure | Phases 1–2 + paper/SOP assets are the minimum viable portfolio |
+| CPU training is slow | Use `--epochs 1 --limit 200` smoke tests; full runs need a GPU (I used a 4 GB card) |
 
 ---
 
-## 9. Next action
+## 9. What I'd do next
 
-The benchmark, Stage A, Stage B, the CD&S external validation, the post-hoc
-adaptation study, the post-hoc explicit unknown-class study, and the
-cross-country BD-SC field test are complete.
+The benchmark, CD&S validation, adaptation study, open-set study, and BD-SC
+field test are done. What I'd do next, in order:
 
-Remaining high-value work, in order:
-
-1. **Validate rejection on truly held-out unknowns:** the open-set result uses a
-   *seen* unknown (NLS) from the same site; BD-SC adds BLS/MCMV from a different
-   country but only 11.1% are rejected at 95% known acceptance, and the archive
-   is not a clean benchmark. A held-out target-country field set is still the
-   missing piece.
-2. **Turn the draft into an application packet:** add citations to
-   `paper/draft.md`, then write the SOP paragraph, CV bullet, and 1-page summary.
-3. **Optional:** add the HOG + SVM classical baseline and deploy a quantized
-   TFLite demo if a portfolio demo is needed.
+1. **Test rejection on truly held-out unknowns.** The open-set result uses a
+   *seen* unknown (NLS) from the same site. BD-SC adds BLS/MCMV from a different
+   country, but only 11.1% are rejected at 95% known acceptance and the archive
+   is not clean. A held-out field set is still the missing piece.
+2. **Add the HOG + SVM baseline and a quantized TFLite demo.** The first makes
+   the deep models easier to judge; the second makes the project usable without
+   a workstation.
+3. **Write it up as a short paper.** The draft is mostly there; it needs the
+   remaining citations and a final pass on the tables.
