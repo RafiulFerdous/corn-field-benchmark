@@ -98,12 +98,20 @@ CD&S `train` and `test` folders were used because the model is frozen.
 | Metric | In-distribution | CD&S field |
 |---|---|---|
 | Accuracy (full 4-class argmax) | 96.92% | **50.98%** [95% CI 48.0–54.0] |
-| Accuracy (restricted to GLS/NLB) | — | **56.86%** |
+| Accuracy (restricted to GLS/NLB) | n/a | **56.86%** |
 | Macro-F1 (restricted) | 96.03% (4-class) | 48.35% |
 | GLS recall | 89.9% | **15.9%** |
 | NLB recall | 95.1% | **100.0%** |
-| ECE (15 bins) | — | 21.4% (MCE 67.2%) |
-| Open-set AUROC (NLS unknown) | — | 0.673 |
+| ECE (15 bins) | 7.9% (MCE 9.3%) | 21.4% (MCE 67.2%) |
+| Brier / NLL | 0.057 / 0.167 | 0.621 / 1.133 |
+| Open-set AUROC (NLS unknown) | n/a | 0.673 |
+
+`n/a` = undefined for that column (restricted accuracy needs missing classes;
+open-set AUROC needs unknown-disease images). The in-distribution ECE/Brier/NLL are
+computed from the same 4,188 held-out TTA predictions (per-fold ECE 8.4 ± 0.6 pp;
+`docs/results/indomain_calibration.md`). The lab error is **under**-confidence
+(median confidence ≈ 0.90 at 99.5% accuracy in that bin), the field error is
+over-confidence — calibration flips direction, not just magnitude.
 
 Failure structure: the model predicts **NLB for 81% of all known images**
 (826/1,020), GLS for only 3%, and `common_rust` for 16% even though CD&S has no
@@ -222,7 +230,8 @@ validated on CD&S (−0.10 pp full, 0.00 pp restricted).
 | ECE | 21.4% | 50.6% | — |
 
 \*High-resolution macro-F1 is over GLS and healthy only; rust occurs exclusively
-in the 200 px subset.
+in the 200 px subset. A dash in the high-res column means the metric was not
+computed for that view.
 
 The aggregate drop is mostly class composition, not a uniform collapse: CD&S
 known images are ~49% NLB (recall ≈ 100%) while BD-SC has no NLB at all and is

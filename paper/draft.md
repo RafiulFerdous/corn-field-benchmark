@@ -307,12 +307,19 @@ its laboratory accuracy (Table 4).
 | Metric | In-distribution | CD&S field |
 |---|---|---|
 | Accuracy, full 4-class argmax | 96.92% | **50.98%** (95% CI 48.0–54.0) |
-| Accuracy, restricted GLS/NLB | — | **56.86%** |
+| Accuracy, restricted GLS/NLB | n/a | **56.86%** |
 | Macro-F1, restricted | 96.03% (4-class) | 48.35% |
 | Gray leaf spot recall | 89.9% | **15.9%** (83/523) |
 | Northern leaf blight recall | 95.1% | **100.0%** (497/497) |
-| ECE (15 bins) / MCE | — | 21.4% / 67.2% |
-| Open-set AUROC (NLS unknown) | — | 0.673 (95% CI 0.647–0.699) |
+| ECE (15 bins) / MCE | 7.9% / 9.3% | 21.4% / 67.2% |
+| Brier / NLL | 0.057 / 0.167 | 0.621 / 1.133 |
+| Open-set AUROC (NLS unknown) | n/a | 0.673 (95% CI 0.647–0.699) |
+
+`n/a`: not defined for the in-distribution column — restricted accuracy requires an
+external set with absent classes, and open-set AUROC requires unknown-disease
+images, neither of which the internal test contains. In-distribution calibration is
+computed from the same 4,188 held-out TTA predictions used for the 96.92% headline
+(per-fold ECE 8.4 ± 0.6 pp).
 
 The failure is structured, not diffuse. The model predicts NLB for 826 of 1,020
 known images (81%), GLS for 32 (3%), and `common_rust` for 162 (16%), although
@@ -320,6 +327,12 @@ CD&S contains no rust. Of 523 GLS images, 153 are called rust and 338 NLB; only
 83 are correct. NLB recall is 100% only because almost everything is called NLB.
 The original CD&S `test` and `train` halves behave almost identically (51.3% vs
 50.7%), so the result is not a split artefact.
+
+Calibration shifts direction as well as magnitude. In distribution the model is
+**under**-confident (ECE 7.9%): label smoothing and four-view averaging place 73%
+of predictions in a 0.87–0.93 confidence bin where accuracy is 99.5%. On CD&S it is
+over-confident (ECE 21.4%), and temperature scaling moves ECE only to 18.7%, so the
+error is per-class structure rather than a single scale factor.
 
 Open-set behaviour is equally weak. NLS is an unseen class visually similar to
 NLB: 56.8% of NLS images are called NLB and 42.8% `common_rust`. AUROC is 0.673,
@@ -439,7 +452,8 @@ NLB attractor seen on CD&S is not site-specific.
 | ECE (15 bins) | 21.4% | 50.6% | — |
 
 \*High-resolution macro-F1 is over GLS and healthy only; rust occurs exclusively
-in the 200 px subset.
+in the 200 px subset. A dash in the high-res column means the metric was not
+computed for that view.
 
 The aggregate drop from 56.86% to 24.60% is mostly class composition, not a
 uniform collapse. CD&S known images are ~49% NLB, a class the model detects

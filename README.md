@@ -312,11 +312,18 @@ training or selection.
 | Metric | In-distribution | CD&S field |
 |---|---|---|
 | Accuracy (full 4-class) | 96.92% | **50.98%** |
-| Accuracy (restricted GLS/NLB) | — | **56.86%** |
+| Accuracy (restricted GLS/NLB) | n/a | **56.86%** |
 | GLS recall | 89.9% | **15.9%** |
 | NLB recall | 95.1% | **100.0%** |
-| ECE (15 bins) | — | 21.4% |
-| Open-set AUROC (NLS unknown) | — | 0.673 |
+| ECE (15 bins) | 7.9% | 21.4% |
+| Open-set AUROC (NLS unknown) | n/a | 0.673 |
+
+`n/a` means the metric is undefined in that column, not missing: restricted accuracy
+needs an external set whose classes differ from training, and open-set AUROC needs
+unknown-disease images, which the internal test does not contain. The in-distribution
+ECE comes from the same 4,188 held-out TTA predictions (8.4 ± 0.6 pp across folds,
+Brier 0.057, NLL 0.167; `docs/results/indomain_calibration.md`). Its error is
+**under**-confidence, whereas the field error is over-confidence.
 
 The model collapses toward NLB on field images (826/1,020 known images predicted
 NLB), misses GLS almost entirely, and calls 16% of known images `common_rust`
@@ -423,7 +430,8 @@ NLB is absent. The archive has no augmented copies.
 | ECE | 21.4% | 50.6% | — |
 
 \*High-resolution macro-F1 is over GLS and healthy only; rust occurs exclusively
-in the 200 px subset.
+in the 200 px subset. A dash in the high-res column means the metric was not
+computed for that view, not that it is zero.
 
 What stands out:
 
